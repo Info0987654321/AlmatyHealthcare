@@ -1,0 +1,37 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Sample Type",
+  "modified": "2026-11-24 20:18:35.035112",
+  "name": "Blood",
+  "sample_type": "Blood"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sample Type",
+  "modified": "2026-11-24 20:18:35.491457",
+  "name": "Urine",
+  "sample_type": "Urine"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sample Type",
+  "modified": "2026-11-24 20:18:35.495355",
+  "name": "Swab",
+  "sample_type": "Swab"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sample Type",
+  "modified": "2026-11-24 20:18:35.501513",
+  "name": "Stool",
+  "sample_type": "Stool"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Sample Type",
+  "modified": "2026-11-24 20:18:35.505895",
+  "name": "Sputum",
+  "sample_type": "Sputum"
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "allow_booking_for": "Practitioner",
+  "appointment_type": "Primary Consultation",
+  "codification_table": [],
+  "color": null,
+  "default_duration": 30,
+  "docstatus": 0,
+  "doctype": "Appointment Type",
+  "items": [],
+  "modified": "2026-11-24 19:41:30.754690",
+  "name": "Primary Consultation",
+  "price_list": null
+ },
+ {
+  "allow_booking_for": "Practitioner",
+  "appointment_type": "Follow-up Consultation",
+  "codification_table": [],
+  "color": null,
+  "default_duration": 20,
+  "docstatus": 0,
+  "doctype": "Appointment Type",
+  "items": [],
+  "modified": "2026-11-24 19:41:31.050063",
+  "name": "Follow-up Consultation",
+  "price_list": null
+ },
+ {
+  "allow_booking_for": "Practitioner",
+  "appointment_type": "OSMS / GOBMP Consultation",
+  "codification_table": [],
+  "color": null,
+  "default_duration": 30,
+  "docstatus": 0,
+  "doctype": "Appointment Type",
+  "items": [],
+  "modified": "2026-11-24 19:41:31.056762",
+  "name": "OSMS / GOBMP Consultation",
+  "price_list": null
+ },
+ {
+  "allow_booking_for": "Practitioner",
+  "appointment_type": "Preventive Checkup",
+  "codification_table": [],
+  "color": null,
+  "default_duration": 20,
+  "docstatus": 0,
+  "doctype": "Appointment Type",
+  "items": [],
+  "modified": "2026-11-24 19:41:31.062405",
+  "name": "Preventive Checkup",
+  "price_list": null
+ }
+]

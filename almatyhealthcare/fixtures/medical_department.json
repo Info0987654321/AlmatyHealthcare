@@ -1,0 +1,392 @@
+[
+ {
+  "department": "Accident And Emergency Care",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.342899",
+  "name": "Accident And Emergency Care",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Anaesthetics",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.345946",
+  "name": "Anaesthetics",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Biochemistry",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.348079",
+  "name": "Biochemistry",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Cardiology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.356228",
+  "name": "Cardiology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Diabetology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.358398",
+  "name": "Diabetology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Dermatology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.360123",
+  "name": "Dermatology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Diagnostic Imaging",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.362508",
+  "name": "Diagnostic Imaging",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "ENT",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.364580",
+  "name": "ENT",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Gastroenterology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.367837",
+  "name": "Gastroenterology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "General Surgery",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.370114",
+  "name": "General Surgery",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Gynaecology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.372291",
+  "name": "Gynaecology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Haematology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.374450",
+  "name": "Haematology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Maternity",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.376706",
+  "name": "Maternity",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Microbiology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.379621",
+  "name": "Microbiology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Nephrology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.382738",
+  "name": "Nephrology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Neurology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.385699",
+  "name": "Neurology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Oncology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.388618",
+  "name": "Oncology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Orthopaedics",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.392704",
+  "name": "Orthopaedics",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Pathology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.395705",
+  "name": "Pathology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Physiotherapy",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.398343",
+  "name": "Physiotherapy",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Rheumatology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.400427",
+  "name": "Rheumatology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Serology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.403274",
+  "name": "Serology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Urology",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 10:18:15.406341",
+  "name": "Urology",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Хирургия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:06:29.207496",
+  "name": "Хирургия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Неврология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:16.266244",
+  "name": "Неврология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Кардиология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:16.864076",
+  "name": "Кардиология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Урология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:17.420198",
+  "name": "Урология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Сосудистая хирургия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:18.069864",
+  "name": "Сосудистая хирургия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Терапия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:18.796114",
+  "name": "Терапия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Гематология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:20.280566",
+  "name": "Гематология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Нефрология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:20.867923",
+  "name": "Нефрология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Хозрасчетное отделение",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:21.421484",
+  "name": "Хозрасчетное отделение",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Педиатрия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:22.701205",
+  "name": "Педиатрия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Реанимация и интенсивная терапия (ОАРИТ)",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:23.304996",
+  "name": "Реанимация и интенсивная терапия (ОАРИТ)",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Оперблок и Анестезиология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:23.514791",
+  "name": "Оперблок и Анестезиология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Приемный покой",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:14:05.920036",
+  "name": "Приемный покой",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Поликлиника",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:14:05.924011",
+  "name": "Поликлиника",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Отделение диагностики",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:14:05.927730",
+  "name": "Отделение диагностики",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Гинекология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:22.022052",
+  "name": "Гинекология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ }
+]

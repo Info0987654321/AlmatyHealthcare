@@ -308,11 +308,27 @@ doc_events = {
 # ignore_translatable_strings_from = []
 
 fixtures = [
+    # 1. Весь ваш интерфейс, поля и скрипты
     {"dt": "Workspace", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Custom Field", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Property Setter", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Client Script", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Server Script", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Print Format", "filters": [["standard", "=", "No"]]},
+
+    # 2. Права и роли (если вы настраивали доступ для врачей, медсестер, лаборантов)
+    {"dt": "Custom DocPerm"},
+
+    # 3. Обезличенные медицинские справочники
+    "Medical Department",
+    "Healthcare Service Unit Type",
+    "Sample Type",
+    "Appointment Type",
+    {"dt": "Item Group", "filters": [["name", "in", ["Services", "Laboratory", "Diagnostics"]]]},
+    {"dt": "Item", "filters": [["is_stock_item", "=", 0]]},
+    "Lab Test Template"
 ]
+
 
 #------------------
 after_migrate = ["almatyhealthcare.seed_rk.run"]
