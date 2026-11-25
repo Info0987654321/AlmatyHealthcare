@@ -315,7 +315,8 @@ fixtures = [
     {"dt": "Client Script", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Server Script", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Print Format", "filters": [["standard", "=", "No"]]},
-    {"dt": "Workspace Sidebar", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Sidebar", "filters": [["app", "=", "almatyhealthcare"]]},
+
 
 
     # 2. Права и роли (если вы настраивали доступ для врачей, медсестер, лаборантов)
