@@ -78,9 +78,14 @@ def run():
                 "item_group": "Services",
                 "medical_department": dept,
                 "is_billable": 1,
+                "item": pr["code"] if frappe.db.exists("Item", pr["code"]) else None,
                 "rate": pr["rate"],
             })
-            tpl.insert(ignore_permissions=True)
+            if frappe.db.exists("Item", pr["code"]):
+                tpl.db_insert()
+                frappe.db.set_value("Clinical Procedure Template", tpl.name, "item", pr["code"])
+            else:
+                tpl.insert(ignore_permissions=True)
 
     # 3. РЕАБИЛИТАЦИЯ И ФИЗИОТЕРАПИЯ (стандарты мед. реабилитации РК)
     therapies = [
@@ -100,9 +105,14 @@ def run():
                 "medical_department": dept,
                 "default_duration": th["mins"],
                 "is_billable": 1,
+                "item": th["code"] if frappe.db.exists("Item", th["code"]) else None,
                 "rate": th["rate"],
             })
-            tt.insert(ignore_permissions=True)
+            if frappe.db.exists("Item", th["code"]):
+                tt.db_insert()
+                frappe.db.set_value("Therapy Type", tt.name, "item", th["code"])
+            else:
+                tt.insert(ignore_permissions=True)
 
     frappe.db.commit()
     print("RK Healthcare master data seeded successfully!")
