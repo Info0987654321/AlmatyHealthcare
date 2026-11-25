@@ -12,6 +12,9 @@ def run():
 	expense_acc = frappe.db.get_value("Company", company, "default_expense_account") or frappe.db.get_value(
 		"Account", {"company": company, "root_type": "Expense", "is_group": 0}, "name"
 	)
+        if not frappe.db.exists("Company", company) or not receivable_acc or not expense_acc:
+                print("Company or Accounts not ready yet. Skipping RK seed until Setup Wizard completes.")
+                return
 
 	# 1. СТРАХОВАНИЕ И ОСМС (РК)
 	payors = [
