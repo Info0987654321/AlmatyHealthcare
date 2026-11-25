@@ -1,0 +1,878 @@
+[
+ {
+  "charts": [],
+  "content": "[{\"id\": \"50ea8503ce\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Emergency Onboarding\", \"col\": 12}}, {\"id\": \"ed_header\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eEmergency Department\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"ed_sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Active Emergencies\", \"col\": 3}}, {\"id\": \"ed_sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Triage Queue\", \"col\": 3}}, {\"id\": \"ed_sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Emergency Beds\", \"col\": 3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "heartbeat",
+  "indicator_color": "red",
+  "is_hidden": 0,
+  "label": "Almaty Emergency",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.341872",
+  "module": "Almaty Emergency",
+  "module_onboarding": null,
+  "name": "Almaty Emergency",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 20.0,
+  "shortcuts": [
+   {
+    "color": "Red",
+    "doc_view": "List",
+    "format": "{} Active",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Active Emergencies",
+    "link_to": "Emergency Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Emergency Record\",\"status\",\"=\",\"In Treatment\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Triage Queue",
+    "link_to": "Emergency Triage Queue",
+    "report_ref_doctype": "Emergency Record",
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Report",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "List",
+    "format": "{} Vacant",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Emergency Beds",
+    "link_to": "Healthcare Service Unit",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Healthcare Service Unit\",\"occupancy_status\",\"=\",\"Vacant\"]]",
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Emergency",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Service Unit Type wise Status",
+    "label": "Admission Status"
+   },
+   {
+    "chart_name": "Inpatient Occupancy",
+    "label": "Inpatient Occupancy"
+   }
+  ],
+  "content": "[{\"id\": \"0cab3cdc7a\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Inpatient Onboarding\", \"col\": 12}}, {\"id\": \"WQ_OdhhnRD\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Admission Status\", \"col\": 6}}, {\"id\": \"qMxTiQTBT6\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Inpatient Occupancy\", \"col\": 6}}, {\"id\": \"C53FVzk5H7\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"-8cLwG57tE\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total IP Records\", \"col\": 3}}, {\"id\": \"gFM5r4K3y2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Admitted Patients\", \"col\": 3}}, {\"id\": \"RMlQTL0meV\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending IP Medications\", \"col\": 3}}, {\"id\": \"nAL4q8j3LC\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"In-Process IP Orders\", \"col\": 3}}, {\"id\": \"vjMnjTr0FO\", \"type\": \"paragraph\", \"data\": {\"text\": \"Your Shortcuts\", \"col\": 12}}, {\"id\": \"BtngFAzJ0X\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient Record\", \"col\": 3}}, {\"id\": \"7vvONujQ2W\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Medication Order\", \"col\": 3}}, {\"id\": \"-qLrAm9jo8\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Medication Entry\", \"col\": 3}}, {\"id\": \"6qdaeMOZpI\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "bed",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Inpatient",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.347432",
+  "module": "Almaty Inpatient",
+  "module_onboarding": null,
+  "name": "Almaty Inpatient",
+  "number_cards": [
+   {
+    "label": "Admitted Patients",
+    "number_card_name": "Total Patients Admitted"
+   },
+   {
+    "label": "Pending IP Medications",
+    "number_card_name": "Pending IP Medications"
+   },
+   {
+    "label": "In-Process IP Orders",
+    "number_card_name": "In-Process IP Orders"
+   },
+   {
+    "label": "Total IP Records",
+    "number_card_name": "Total IP Records"
+   }
+  ],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 15.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "format": "{} Admitted",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Inpatient Record",
+    "link_to": "Inpatient Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Inpatient Record\",\"status\",\"=\",\"Admitted\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Medication Order",
+    "link_to": "Inpatient Medication Order",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Inpatient Medication Order\",\"status\",\"=\",\"Pending\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Medication Entry",
+    "link_to": "Inpatient Medication Entry",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History",
+    "link_to": "patient_history",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Page",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Inpatient",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\": \"d8cab45e92\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Healthcare Setup Onboarding\", \"col\": 12}}, {\"id\": \"GtXhnj2swW\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cb\\u003eYour Shortcuts\\u003c/b\\u003e\", \"col\": 12}}, {\"id\": \"EXFC_Q2fxp\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Settings\", \"col\": 4}}, {\"id\": \"ScDzGn33Bs\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History Settings\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 1,
+  "icon": "setting",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Setup",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.377002",
+  "module": "Almaty Setup",
+  "module_onboarding": null,
+  "name": "Almaty Setup",
+  "number_cards": [],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 19.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Healthcare Settings",
+    "link_to": "Healthcare Settings",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History Settings",
+    "link_to": "Patient History Settings",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Setup",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Insurance Claim Status",
+    "label": "Insurance Claim Status"
+   }
+  ],
+  "content": "[{\"id\": \"6987cdde46\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Insurance Onboarding\", \"col\": 12}}, {\"id\": \"xD5yV5M01A\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Insurance Claim Status\", \"col\": 12}}, {\"id\": \"QPKJARhNlP\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"7R5geM0eiC\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Outstanding Claims\", \"col\": 3}}, {\"id\": \"7tV1Skv4y5\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Outstanding Claims Value\", \"col\": 3}}, {\"id\": \"wJURP86-v3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Paid Claims\", \"col\": 3}}, {\"id\": \"-b4MdATviZ\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Paid Claims Value\", \"col\": 3}}, {\"id\": \"4cQDF7WK7s\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"X5YMfgIhuK\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Insurance Claim\", \"col\": 3}}, {\"id\": \"U6WaTxAcSl\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Coverage\", \"col\": 3}}, {\"id\": \"rTiJyM7gp6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Eligibility Plan\", \"col\": 3}}, {\"id\": \"ZlXP-idVZh\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Invoice\", \"col\": 3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "heart-handshake",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Insurance",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.368397",
+  "module": "Almaty Insurance",
+  "module_onboarding": null,
+  "name": "Almaty Insurance",
+  "number_cards": [
+   {
+    "label": "Outstanding Claims Value",
+    "number_card_name": "Outstanding Claims Value"
+   },
+   {
+    "label": "Paid Claims Value",
+    "number_card_name": "Paid Claims Value"
+   },
+   {
+    "label": "Paid Claims",
+    "number_card_name": "Paid Claims"
+   },
+   {
+    "label": "Outstanding Claims",
+    "number_card_name": "Outstanding Claims"
+   }
+  ],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 18.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Eligibility Plan",
+    "link_to": "Insurance Payor Eligibility Plan",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Insurance Payor Eligibility Plan\",\"is_active\",\"=\",1]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Insurance Claim",
+    "link_to": "Insurance Claim",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Insurance Claim\",\"status\",\"in\",[\"Draft\",\"Submitted\",null]],[\"Insurance Claim\",\"docstatus\",\"=\",\"1\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Coverage",
+    "link_to": "Patient Insurance Coverage",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Patient Insurance Coverage\",\"docstatus\",\"=\",\"1\"],[\"Patient Insurance Coverage\",\"status\",\"in\",[\"Draft\",\"Approved\",\"Partly Invoiced\",null]]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Sales Invoice",
+    "link_to": "Sales Invoice",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Sales Invoice\",\"docstatus\",\"=\",\"1\"],[\"Sales Invoice\",\"total_insurance_coverage_amount\",\"is\",\"set\"]]",
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Insurance",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Observations",
+    "label": "Observations"
+   }
+  ],
+  "content": "[{\"id\": \"1490502802\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Diagnostics Onboarding\", \"col\": 12}}, {\"id\": \"HSlLOJpmAY\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Observations\", \"col\": 12}}, {\"id\": \"svg8yn8WQc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Diagnostic Reports\", \"col\": 3}}, {\"id\": \"3qxtkG85zc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Draft Observations\", \"col\": 3}}, {\"id\": \"IP9QdvUaX3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Service Requests\", \"col\": 3}}, {\"id\": \"DDv2Arm_nd\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Sample Collection\", \"col\": 3}}, {\"id\": \"RUdamDpLck\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"Y4JXpBH8b0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Diagnostic Report\", \"col\": 3}}, {\"id\": \"LfY6HIGIwx\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Observation\", \"col\": 3}}, {\"id\": \"NSI3pNuG0c\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sample Collection\", \"col\": 3}}, {\"id\": \"tlxVe5EZak\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 3}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "flask-conical",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Diagnostics",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.328369",
+  "module": "Almaty Diagnostics",
+  "module_onboarding": null,
+  "name": "Almaty Diagnostics",
+  "number_cards": [
+   {
+    "label": "Open Diagnostic Reports",
+    "number_card_name": "Total Diagnostic Reports"
+   },
+   {
+    "label": "Active Service Requests",
+    "number_card_name": "Active Service Requests"
+   },
+   {
+    "label": "Pending Sample Collection",
+    "number_card_name": "Pending Sample Collection"
+   },
+   {
+    "label": "Draft Observations",
+    "number_card_name": "Total Observations"
+   }
+  ],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": "Healthcare",
+  "roles": [],
+  "sequence_id": 17.0,
+  "shortcuts": [
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Diagnostic Report",
+    "link_to": "Diagnostic Report",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Diagnostic Report\",\"status\",\"=\",\"Open\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Observation",
+    "link_to": "Observation",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Observation\",\"docstatus\",\"=\",\"0\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": "{}",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Sample Collection",
+    "link_to": "Sample Collection",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Sample Collection\",\"status\",\"!=\",\"Collected\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History",
+    "link_to": "patient_history",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Page",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Diagnostics",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Therapy Sessions",
+    "label": "Therapy Sessions"
+   }
+  ],
+  "content": "[{\"id\": \"22f426f041\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Rehabilitation Onboarding\", \"col\": 12}}, {\"id\": \"jzerjL-IqP\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Therapy Sessions\", \"col\": 12}}, {\"id\": \"7mcT8wrpDg\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"3KFdO2Fwp0\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Therapy Plans\", \"col\": 3}}, {\"id\": \"bc-Hqr8YSW\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Planned Sessions\", \"col\": 3}}, {\"id\": \"AV5F0PlKNK\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Sessions\", \"col\": 3}}, {\"id\": \"owXdMv-dlZ\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Sessions to Bill\", \"col\": 3}}, {\"id\": \"ZtNMHNX_E8\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"EZ6eAZVBPM\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Therapy Plan\", \"col\": 4}}, {\"id\": \"4g-2RZu19w\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Therapy Session\", \"col\": 4}}, {\"id\": \"QJcnnt2c6L\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "hand-heart",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Rehabilitation",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.356687",
+  "module": "Almaty Rehabilitation",
+  "module_onboarding": null,
+  "name": "Almaty Rehabilitation",
+  "number_cards": [
+   {
+    "label": "Pending Sessions",
+    "number_card_name": "Pending Sessions"
+   },
+   {
+    "label": "Pending Therapy Plans",
+    "number_card_name": "Total Therapy Plans"
+   },
+   {
+    "label": "Planned Sessions",
+    "number_card_name": "Planned Sessions"
+   },
+   {
+    "label": "Total Sessions to Bill",
+    "number_card_name": "Total Sessions to Bill"
+   }
+  ],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 16.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "List",
+    "format": "{} Pending",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Therapy Plan",
+    "link_to": "Therapy Plan",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Therapy Plan\",\"status\",\"in\",[\"Not Started\",\"In Progress\",null]]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "format": "{} Draft",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Therapy Session",
+    "link_to": "Therapy Session",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Therapy Session\",\"docstatus\",\"=\",\"0\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History",
+    "link_to": "patient_history",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Page",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Rehabilitation",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Patient Appointments OP",
+    "label": "Patient Appointments"
+   }
+  ],
+  "content": "[{\"id\": \"3edf8e2a12\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Outpatient Onboarding\", \"col\": 12}}, {\"id\": \"pxdw7O75CN\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Patient Appointments\", \"col\": 12}}, {\"id\": \"u3Sclf-QiQ\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"gFM5r4K3y2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 4}}, {\"id\": \"RMlQTL0meV\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 4}}, {\"id\": \"G41EJQwZox\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments To Bill\", \"col\": 4}}, {\"id\": \"bEnAyCZSMA\", \"type\": \"paragraph\", \"data\": {\"text\": \"Your Shortcuts\", \"col\": 12}}, {\"id\": \"4-OtW2OYnu\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"gzToa2CVJ7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vital Signs\", \"col\": 4}}, {\"id\": \"mz6BTyIeXY\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Encounter\", \"col\": 4}}, {\"id\": \"8FLib33wDK\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Invoice\", \"col\": 4}}, {\"id\": \"HnORuYex3I\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"6qdaeMOZpI\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "users",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Outpatient",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.336195",
+  "module": "Almaty Outpatient",
+  "module_onboarding": null,
+  "name": "Almaty Outpatient",
+  "number_cards": [
+   {
+    "label": "Open Appointments",
+    "number_card_name": "Open Appointments OP"
+   },
+   {
+    "label": "Total Patients",
+    "number_card_name": "Total Out Patients"
+   },
+   {
+    "label": "Appointments To Bill",
+    "number_card_name": "Appointments To Bill OP"
+   }
+  ],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 14.0,
+  "shortcuts": [
+   {
+    "color": "Orange",
+    "doc_view": "List",
+    "format": "{} Open",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Patient Appointment\",\"status\",\"=\",\"Open\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Encounter",
+    "link_to": "Patient Encounter",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Patient Encounter\",\"inpatient_record\",\"is\",\"not set\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "List",
+    "format": "{} Active",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Patient\",\"status\",\"=\",\"Active\"],[\"Patient\",\"inpatient_record\",\"is\",\"not set\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Sales Invoice",
+    "link_to": "Sales Invoice",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Vital Signs",
+    "link_to": "Vital Signs",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Vital Signs\",\"inpatient_record\",\"is\",\"not set\"]]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History",
+    "link_to": "patient_history",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Page",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Outpatient",
+  "type": "Workspace"
+ },
+ {
+  "charts": [
+   {
+    "chart_name": "Department wise Patient Appointments",
+    "label": "Department wise Patient Appointments"
+   }
+  ],
+  "content": "[{\"id\": \"22de3095e6\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Healthcare Setup Onboarding\", \"col\": 12}}, {\"id\": \"K_7_NMF8in\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Department wise Patient Appointments\", \"col\": 12}}, {\"id\": \"B0ieP_wv7A\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 3}}, {\"id\": \"Mr6_fkNNSj\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients Admitted\", \"col\": 3}}, {\"id\": \"A3Zmu5gbXC\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 3}}, {\"id\": \"voXYkDJQ9i\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments to Bill\", \"col\": 3}}, {\"id\": \"8uG-9LNI7O\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ExWEBG_jka\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"En_j_WzPsv\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"s2NQX3pIbg\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"Zz-9W-sYbO\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Service Unit\", \"col\": 4}}, {\"id\": \"AwZgbqYj8Z\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Practitioner\", \"col\": 4}}, {\"id\": \"9K0olJ6xx0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}, {\"id\": \"QjWQWuBZS2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 4}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "healthcare",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Healthcare",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.318707",
+  "module": "Almaty Healthcare",
+  "module_onboarding": null,
+  "name": "Almaty Healthcare",
+  "number_cards": [
+   {
+    "label": "Total Patients",
+    "number_card_name": "Total Patients"
+   },
+   {
+    "label": "Total Patients Admitted",
+    "number_card_name": "Total Patients Admitted"
+   },
+   {
+    "label": "Open Appointments",
+    "number_card_name": "Open Appointments"
+   },
+   {
+    "label": "Appointments to Bill",
+    "number_card_name": "Appointments to Bill"
+   }
+  ],
+  "parent_page": "",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": "Healthcare",
+  "roles": [],
+  "sequence_id": 13.0,
+  "shortcuts": [
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": "{} Open",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\n    \"status\": \"Open\",\n    \"company\": [\"like\", '%' + frappe.defaults.get_global_default(\"company\") + '%']\n}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": "{} Active",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\n    \"status\": \"Active\"\n}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "format": "{} Vacant",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Healthcare Service Unit",
+    "link_to": "Healthcare Service Unit",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\n    \"occupancy_status\": \"Vacant\",\n    \"is_group\": 0,\n    \"company\": [\"like\", \"%\" + frappe.defaults.get_global_default(\"company\") + \"%\"]\n}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Healthcare Practitioner",
+    "link_to": "Healthcare Practitioner",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient History",
+    "link_to": "patient_history",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Page",
+    "url": null
+   },
+   {
+    "color": null,
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Dashboard",
+    "link_to": "Healthcare",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "Dashboard",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Almaty Healthcare",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": null,
+  "hide_custom": 0,
+  "icon": "scissors",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Almaty Surgery",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [],
+  "modified": "2026-11-24 16:25:22.382229",
+  "module": "Almaty Surgery",
+  "module_onboarding": null,
+  "name": "Almaty Surgery",
+  "number_cards": [],
+  "parent_page": null,
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [],
+  "sequence_id": 0.0,
+  "shortcuts": [],
+  "standard": 0,
+  "title": "Оперблок и Анестезиология",
+  "type": "Workspace"
+ }
+]

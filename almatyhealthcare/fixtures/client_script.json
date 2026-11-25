@@ -1,0 +1,24 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Inpatient Record",
+  "enabled": 1,
+  "modified": "2026-11-25 10:03:15.649269",
+  "module": "Almaty Healthcare",
+  "name": "Inpatient Record Auto Ward",
+  "script": "\nfrappe.ui.form.on('Inpatient Record', {\n    service_unit(frm) {\n        if (frm.doc.service_unit) {\n            frappe.db.get_value('Healthcare Service Unit', frm.doc.service_unit, 'service_unit_type', (r) => {\n                if (r && r.service_unit_type) {\n                    frm.set_value('admission_service_unit_type', r.service_unit_type);\n                }\n            });\n        }\n    }\n});\n",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Patient",
+  "enabled": 1,
+  "modified": "2026-11-25 10:03:44.786072",
+  "module": "Almaty Healthcare",
+  "name": "Patient IIN Validation & AutoFill",
+  "script": "\nfunction check_kz_iin(iin) {\n    if (!/^\\d{12}$/.test(iin)) return { valid: false, msg: 'IIN must be 12 digits' };\n    const d = iin.split('').map(Number);\n    const c = d.at(6);\n    if (!Array.of(1, 2, 3, 4, 5, 6).includes(c)) return { valid: false, msg: 'Invalid 7th digit in IIN' };\n\n    const century = { 1: 1800, 2: 1800, 3: 1900, 4: 1900, 5: 2000, 6: 2000 }[c];\n    const year = century + parseInt(iin.slice(0, 2), 10);\n    const month = parseInt(iin.slice(2, 4), 10);\n    const day = parseInt(iin.slice(4, 6), 10);\n    const dt = new Date(year, month - 1, day);\n    if (dt.getFullYear() !== year || dt.getMonth() !== month - 1 || dt.getDate() !== day) {\n        return { valid: false, msg: 'Invalid date in IIN' };\n    }\n\n    const w1 = Array.of(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11);\n    const w2 = Array.of(3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2);\n    let ctrl = w1.reduce((acc, w, idx) => acc + d.at(idx) * w, 0) % 11;\n    if (ctrl === 10) {\n        ctrl = w2.reduce((acc, w, idx) => acc + d.at(idx) * w, 0) % 11;\n    }\n    if (ctrl === 10 || ctrl !== d.at(11)) {\n        return { valid: false, msg: 'Invalid IIN checksum' };\n    }\n\n    const dob = `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;\n    const sex = Array.of(1, 3, 5).includes(c) ? 'Male' : 'Female';\n    return { valid: true, dob, sex };\n}\n\nfrappe.ui.form.on('Patient', {\n    no_iin(frm) {\n        if (frm.doc.no_iin) {\n            frm.set_value('uid', '');\n        }\n    },\n    uid(frm) {\n        if (frm.doc.no_iin || !frm.doc.uid) return;\n        const val = frm.doc.uid.trim();\n        if (val.length === 12) {\n            const res = check_kz_iin(val);\n            if (!res.valid) {\n                frappe.msgprint({ title: 'IIN Error', message: res.msg, indicator: 'red' });\n            } else {\n                if (!frm.doc.dob) frm.set_value('dob', res.dob);\n                if (!frm.doc.sex) frm.set_value('sex', res.sex);\n            }\n        }\n    }\n});\n",
+  "view": "Form"
+ }
+]

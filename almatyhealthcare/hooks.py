@@ -5,30 +5,53 @@ app_description = "Almatyhealthcare"
 app_email = "info@almaty.one"
 app_license = "gpl-3.0"
 
-# Apps
-# ------------------
+required_apps = ["frappe", "erpnext", "healthcare"]
 
+# Подключаем свои стили и JS для редиректа и брендинга
+app_include_css = "/assets/almatyhealthcare/css/almatyhealthcare.css"
+app_include_js = "/assets/almatyhealthcare/js/almatyhealthcare.js"
+
+
+# Apps
+#---------------------------
+override_doctype_class = {
+	"Diagnostic Report": "almatyhealthcare.overrides.CustomDiagnosticReport"
+}
+
+# ------------------
+add_to_apps_screen = [
+	{
+		"name": "almatyhealthcare",
+		"logo": "/assets/healthcare/images/healthcare.svg",
+		"title": "Almaty Healthcare",
+		"route": "/desk/almaty-healthcare",
+	}
+]
+
+#------------------
 # required_apps = []
 
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "almatyhealthcare",
-# 		"logo": "/assets/almatyhealthcare/logo.png",
-# 		"title": "Almatyhealthcare",
-# 		"route": "/almatyhealthcare",
-# 		"has_permission": "almatyhealthcare.api.permission.has_app_permission",
+# Each item in the list will be shown as an app in the apps page 
+#add_to_apps_screen = [
+# 	{ "name": "almatyhealthcare", "logo": 
+# 		"/assets/almatyhealthcare/logo.png", "title": 
+# 		"Almatyhealthcare", "route": "/almatyhealthcare", 
+# 		"has_permission": 
+# 		"almatyhealthcare.api.permission.has_app_permission",
 # 	}
 # ]
 
-# The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
-# Manage Dock on a developer-mode site and press Export to App, and it is written to
-# `almatyhealthcare/dock/almatyhealthcare/almatyhealthcare.json` for git to carry. An app that ships none has no
-# rail: its sidebar gets a switcher in the header instead.
+# The dock, the rail down the left of the desk, is a document rather 
+# than a hook. Author it in Manage Dock on a developer-mode site and 
+# press Export to App, and it is written to 
+# `almatyhealthcare/dock/almatyhealthcare/almatyhealthcare.json` for git 
+# to carry. An app that ships none has no rail: its sidebar gets a 
+# switcher in the header instead.
 #
-# A companion app, one that extends a host app rather than standing on its own, says so with
-# `mount_on` on that same record, and its entries are appended to the host's rail. Mounting keeps
-# the companion off the apps screen, so it takes precedence over any add_to_apps_screen above.
+# A companion app, one that extends a host app rather than standing on 
+# its own, says so with `mount_on` on that same record, and its entries 
+# are appended to the host's rail. Mounting keeps the companion off the 
+# apps screen, so it takes precedence over any add_to_apps_screen above.
 
 # Includes in <head>
 # ------------------
@@ -57,6 +80,11 @@ app_license = "gpl-3.0"
 # doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
+doc_events = {
+    "Patient": {
+        "validate": "almatyhealthcare.patient_validation.validate_patient_iin"
+    }
+}
 
 # Svg Icons
 # ------------------
@@ -278,4 +306,14 @@ app_license = "gpl-3.0"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+fixtures = [
+    {"dt": "Workspace", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Custom Field", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Property Setter", "filters": [["module", "like", "Almaty%"]]},
+    {"dt": "Client Script", "filters": [["module", "like", "Almaty%"]]},
+]
+
+#------------------
+after_migrate = ["almatyhealthcare.seed_rk.run"]
 

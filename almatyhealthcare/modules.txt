@@ -1,1 +1,10 @@
 Almatyhealthcare
+Almaty Healthcare
+Almaty Diagnostics
+Almaty Outpatient
+Almaty Emergency
+Almaty Inpatient
+Almaty Rehabilitation
+Almaty Insurance
+Almaty Setup
+Almaty Surgery

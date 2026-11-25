@@ -1,0 +1,79 @@
+{
+ "app": "almatyhealthcare",
+ "creation": "2026-11-24 11:58:57.565140",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "heart-pulse",
+   "link_to": "Almaty Healthcare",
+   "link_type": "Sidebar",
+   "title": "Healthcare"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "flask-conical",
+   "link_to": "Almaty Diagnostics",
+   "link_type": "Sidebar",
+   "title": "Diagnostics"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "users",
+   "link_to": "Almaty Outpatient",
+   "link_type": "Sidebar",
+   "title": "Outpatient"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "siren",
+   "link_to": "Almaty Emergency",
+   "link_type": "Sidebar",
+   "title": "Almaty Emergency"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "bed",
+   "link_to": "Almaty Inpatient",
+   "link_type": "Sidebar",
+   "title": "Inpatient"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "hand-heart",
+   "link_to": "Almaty Rehabilitation",
+   "link_type": "Sidebar",
+   "title": "Rehabilitation"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "heart-handshake",
+   "link_to": "Almaty Insurance",
+   "link_type": "Sidebar",
+   "title": "Insurance"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "settings",
+   "link_to": "Almaty Setup",
+   "link_type": "Sidebar",
+   "title": "Setup"
+  }
+ ],
+ "modified": "2026-11-24 17:13:36.733893",
+ "modified_by": "Administrator",
+ "name": "almatyhealthcare",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}
