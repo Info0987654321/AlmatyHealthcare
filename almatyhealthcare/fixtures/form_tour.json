@@ -1,0 +1,150 @@
+[
+ {
+  "doctype": "Form Tour",
+  "name": "Patient Registration Tour",
+  "title": "Patient Registration Tour",
+  "reference_doctype": "Patient",
+  "module": "Almaty Outpatient",
+  "save_on_complete": 1,
+  "steps": [
+   {
+    "fieldname": "first_name",
+    "title": "First Name",
+    "description": "Enter the patient's legal first name.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "last_name",
+    "title": "Last Name",
+    "description": "Enter the patient's legal last name.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "sex",
+    "title": "Gender",
+    "description": "Select the patient's gender.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "dob",
+    "title": "Date of Birth",
+    "description": "Specify date of birth to auto-calculate age.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "mobile",
+    "title": "Mobile Number",
+    "description": "Enter mobile phone for SMS reminders and contact.",
+    "position": "Bottom"
+   }
+  ]
+ },
+ {
+  "doctype": "Form Tour",
+  "name": "Appointment Booking Tour",
+  "title": "Appointment Booking Tour",
+  "reference_doctype": "Patient Appointment",
+  "module": "Almaty Outpatient",
+  "save_on_complete": 1,
+  "steps": [
+   {
+    "fieldname": "patient",
+    "title": "Patient",
+    "description": "Select an existing patient or create a new one.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "department",
+    "title": "Medical Department",
+    "description": "Select the target medical department.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "practitioner",
+    "title": "Healthcare Practitioner",
+    "description": "Select the doctor to load available slots.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "appointment_date",
+    "title": "Date & Time Slot",
+    "description": "Pick a date and click an available time slot.",
+    "position": "Top"
+   }
+  ]
+ },
+ {
+  "doctype": "Form Tour",
+  "name": "Clinical Encounter Tour",
+  "title": "Clinical Encounter Tour",
+  "reference_doctype": "Patient Encounter",
+  "module": "Almaty Outpatient",
+  "save_on_complete": 0,
+  "steps": [
+   {
+    "fieldname": "patient",
+    "title": "Patient",
+    "description": "Verify the patient's record.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "symptoms",
+    "title": "Symptoms",
+    "description": "Record chief complaints and symptoms.",
+    "position": "Top"
+   },
+   {
+    "fieldname": "diagnosis",
+    "title": "Diagnosis (ICD-10)",
+    "description": "Select primary or provisional diagnosis.",
+    "position": "Top"
+   },
+   {
+    "fieldname": "drug_prescription",
+    "title": "Medications",
+    "description": "Prescribe drugs, dosage, and duration.",
+    "position": "Top"
+   },
+   {
+    "fieldname": "lab_test_prescription",
+    "title": "Lab & Diagnostics",
+    "description": "Order laboratory tests or diagnostic procedures.",
+    "position": "Top"
+   }
+  ]
+ },
+ {
+  "doctype": "Form Tour",
+  "name": "Service Unit Setup Tour",
+  "title": "Service Unit Setup Tour",
+  "reference_doctype": "Healthcare Service Unit",
+  "module": "Almaty Setup",
+  "save_on_complete": 1,
+  "steps": [
+   {
+    "fieldname": "healthcare_service_unit_name",
+    "title": "Room / Bed Name",
+    "description": "Enter room or bed label (e.g., Ward 201 - Bed 1).",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "parent_healthcare_service_unit",
+    "title": "Department / Floor",
+    "description": "Select the parent department or wing.",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "service_unit_type",
+    "title": "Unit Type",
+    "description": "Select unit type (Inpatient Bed, ICU, OR, etc.).",
+    "position": "Bottom"
+   },
+   {
+    "fieldname": "occupancy_status",
+    "title": "Occupancy Status",
+    "description": "Keep as Vacant for a new available bed.",
+    "position": "Bottom"
+   }
+  ]
+ }
+]

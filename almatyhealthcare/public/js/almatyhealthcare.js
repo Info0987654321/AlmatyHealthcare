@@ -19,3 +19,23 @@ frappe.router.on("change", () => {
         }
     }
 });
+
+
+const ALMATY_TOURS = {
+    "Patient": "Patient Registration Tour",
+    "Patient Appointment": "Appointment Booking Tour",
+    "Patient Encounter": "Clinical Encounter Tour",
+    "Healthcare Service Unit": "Service Unit Setup Tour"
+};
+
+Object.keys(ALMATY_TOURS).forEach(dt => {
+    frappe.ui.form.on(dt, {
+        refresh(frm) {
+            frm.add_custom_button(__("Help Tour"), () => {
+                frm.tour.init({ tour_name: ALMATY_TOURS[dt] }).then(() => {
+                    frm.tour.start();
+                });
+            }).addClass("btn-info");
+        }
+    });
+});

@@ -309,6 +309,7 @@ doc_events = {
 
 fixtures = [
     # 1. Весь ваш интерфейс, поля и скрипты
+    {"dt": "Form Tour", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Workspace", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Custom Field", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Property Setter", "filters": [["module", "like", "Almaty%"]]},
@@ -332,6 +333,7 @@ fixtures = [
     "Lab Test Template"
 ]
 
+app_include_js = "/assets/almatyhealthcare/js/almatyhealthcare.js"
 
 #------------------
 after_migrate = ["almatyhealthcare.seed_rk.run"]
