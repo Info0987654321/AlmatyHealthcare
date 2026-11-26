@@ -123,3 +123,43 @@ def import_medications(filepath):
                     print("Ошибка на первой записи:", e)
 
     print(f"Итого добавлено препаратов в справочник: {count}")
+
+def create_role_profiles():
+    profiles = {
+        "Клиника: Главврач / Администратор": [
+            "Healthcare Administrator",
+            "Accounts Manager",
+            "Stock Manager",
+            "HR Manager",
+            "Report Manager",
+        ],
+        "Клиника: Врач": [
+            "Healthcare Practitioner",
+            "Physician",
+        ],
+        "Клиника: Регистратор (Ресепшен)": [
+            "Healthcare User",
+            "Accounts User",
+        ],
+        "Клиника: Медсестра / Лаборант": [
+            "Nursing User",
+            "Laboratory User",
+        ],
+    }
+
+    created = 0
+    for profile_name, roles in profiles.items():
+        if frappe.db.exists("Role Profile", profile_name):
+            continue
+        valid_roles = [{"role": r} for r in roles if frappe.db.exists("Role", r)]
+        if valid_roles:
+            doc = frappe.get_doc({
+                "doctype": "Role Profile",
+                "role_profile": profile_name,
+                "roles": valid_roles,
+            })
+            doc.insert(ignore_permissions=True)
+            created += 1
+
+    frappe.db.commit()
+    print(f"Создано профилей ролей: {created}")
