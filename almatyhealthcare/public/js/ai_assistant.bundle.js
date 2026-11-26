@@ -40,8 +40,8 @@ $(document).ready(function () {
                             docname: current_docname
                         },
                         callback: function (r) {
-                            if (r.message) {
-                                let html_answer = frappe.markdown(r.message);
+                            if ((r.message || "").replace(/\[ADD_MED:[^\]]+\]/g, "").trim()) {
+                                let html_answer = frappe.markdown((r.message || "").replace(/\[ADD_MED:[^\]]+\]/g, "").trim());
                                 let wrapper = d.fields_dict.response_area.$wrapper;
                                 wrapper.html(`
                                     <div style="display: flex; justify-content: flex-end; margin-top: 8px;">
@@ -54,7 +54,7 @@ $(document).ready(function () {
                                     </div>
                                 `);
                                 wrapper.find('.almaty-ai-output').scrollTop(0);
-const addMatch = (r.message || '').match(/\[ADD_MED:([^|\]]+)(?:\|([^\]]*))?\]/);
+const rawMsg = r.message || ""; const addMatch = rawMsg.match(/\[ADD_MED:([^|\]]+)(?:\|([^\]]*))?\]/);
 if (addMatch) {
     const medName = addMatch[1].trim();
     const medInn = (addMatch[2] || '').trim();
@@ -75,7 +75,7 @@ if (addMatch) {
     wrapper.find('.almaty-copy-ai-btn').before(addBtn);
 }
                                 wrapper.find('.almaty-copy-ai-btn').on('click', function () {
-                                    frappe.utils.copy_to_clipboard(r.message);
+                                    frappe.utils.copy_to_clipboard((r.message || "").replace(/\[ADD_MED:[^\]]+\]/g, "").trim());
                                 });
                             }
                         }

@@ -105,7 +105,7 @@ def get_reference_context(prompt):
 	icd_matches = []
 	med_matches = []
 
-	for word in words[:4]:
+	for word in [w.capitalize() for w in words[:4]] + words[:4]:
 		if len(icd_matches) < 8:
 			rows = frappe.get_all(
 				"Code Value",
@@ -276,7 +276,7 @@ def ask_gemini(prompt, doctype=None, docname=None):
 	payload = {
 		"system_instruction": {"parts": [{"text": system_instruction}]},
 		"contents": [{"parts": [{"text": prompt}]}],
-		"generationConfig": {"maxOutputTokens": 1200, "temperature": 0.3},
+		"generationConfig": {"maxOutputTokens": 4096, "temperature": 0.3},
 	}
 
 	host = "generativelanguage." + "googleapis.com"
