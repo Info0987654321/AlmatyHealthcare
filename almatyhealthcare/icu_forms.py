@@ -64,15 +64,15 @@ def setup_icu():
         {"fieldname": "water_balance_ml", "label": "Водный баланс (мл)", "fieldtype": "Int", "read_only": 1},
     ])
 
-
     create_custom_fields({
         "ICU Intensive Care Sheet": [
-            {"fieldname": "eds_section", "label": "Электронная цифровая подпись (НУЦ РК)", "fieldtype": "Section Break", "collapsible": 1},
-            {"fieldname": "eds_signed", "label": "Подписано ЭЦП", "fieldtype": "Check", "read_only": 1, "no_copy": 1},
-            {"fieldname": "eds_signed_by", "label": "Кем и когда подписано", "fieldtype": "Data", "read_only": 1, "no_copy": 1},
-            {"fieldname": "eds_signature", "label": "Подпись CAdES (CMS)", "fieldtype": "Long Text", "read_only": 1, "no_copy": 1},
+            {"fieldname": "eds_section", "label": "Электронная цифровая подпись (НУЦ РК)", "fieldtype": "Section Break", "hidden": 1},
+            {"fieldname": "eds_signed", "label": "Подписано ЭЦП", "fieldtype": "Check", "read_only": 1, "no_copy": 1, "hidden": 1},
+            {"fieldname": "eds_signed_by", "label": "Кем и когда подписано", "fieldtype": "Data", "read_only": 1, "no_copy": 1, "hidden": 1},
+            {"fieldname": "eds_signature", "label": "Подпись CAdES (CMS)", "fieldtype": "Long Text", "read_only": 1, "no_copy": 1, "hidden": 1},
         ]
     }, update=True)
+
 
     frappe.db.commit()
     print("Лист интенсивной терапии ОРИТ успешно создан!")
