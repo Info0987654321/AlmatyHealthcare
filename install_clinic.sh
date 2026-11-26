@@ -45,7 +45,9 @@ sudo service nginx reload
 sudo -H $(which bench) setup lets-encrypt "$SITE_NAME"
 bench --site "$SITE_NAME" enable-scheduler
 
+bench --site "$SITE_NAME" execute almatyhealthcare.seed_loader.load_all
 echo "============================================================"
 echo "Готово! Откройте https://$SITE_NAME и пройдите Setup Wizard."
 echo "После мастера настройки выполните: bench --site $SITE_NAME migrate"
+bench --site "$SITE_NAME" execute almatyhealthcare.seed_loader.load_all
 echo "============================================================"
