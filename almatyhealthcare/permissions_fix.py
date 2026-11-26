@@ -37,5 +37,47 @@ def apply():
         }).insert(ignore_permissions=True)
 
     frappe.db.commit()
-    print("Готово: права и профиль модулей врача созданы!")
+    print("Права врача и профиль медицинских модулей настроены!")
 
+def setup_staff_profiles():
+    staff_roles = {
+        "Клиника: Регистратор (Ресепшен)": ["Healthcare User", "Accounts User"],
+        "Клиника: Медсестра": ["Nursing User", "Healthcare User"],
+        "Клиника: Лаборант": ["Laboratory User", "Healthcare User"],
+    }
+
+    for profile_name, roles in staff_roles.items():
+        if not frappe.db.exists("Role Profile", profile_name):
+            valid_roles = [{"role": r} for r in roles if frappe.db.exists("Role", r)]
+            if valid_roles:
+                frappe.get_doc({
+                    "doctype": "Role Profile",
+                    "role_profile": profile_name,
+                    "roles": valid_roles,
+                }).insert(ignore_permissions=True)
+
+    module_profiles = {
+        "Модули: Регистратура (Ресепшен)": {
+            "Almaty Healthcare", "Almaty Outpatient", "Healthcare", "Accounts", "Contacts"
+        },
+        "Модули: Медсестра": {
+            "Almaty Healthcare", "Almaty Inpatient", "Almaty Outpatient",
+            "Almaty Emergency", "Almaty Surgery", "Healthcare", "Contacts"
+        },
+        "Модули: Лаборант": {
+            "Almaty Healthcare", "Almaty Diagnostics", "Healthcare", "Contacts"
+        },
+    }
+
+    all_mods = frappe.get_all("Module Def", pluck="name")
+    for mp_name, allowed in module_profiles.items():
+        if not frappe.db.exists("Module Profile", mp_name):
+            blocked = [{"module": m} for m in all_mods if m not in allowed]
+            frappe.get_doc({
+                "doctype": "Module Profile",
+                "module_profile_name": mp_name,
+                "block_modules": blocked,
+            }).insert(ignore_permissions=True)
+
+    frappe.db.commit()
+    print("Профили для Регистратуры, Медсестер и Лаборантов созданы!")
