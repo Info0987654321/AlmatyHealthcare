@@ -12,7 +12,7 @@ app_include_css = "/assets/almatyhealthcare/css/almatyhealthcare.css"
 #app_include_js = "/assets/almatyhealthcare/js/almatyhealthcare.js"
 app_include_js = [
     "/assets/almatyhealthcare/js/almatyhealthcare.js",
-    "/assets/almatyhealthcare/js/ai_assistant.bundle.js",
+    "/assets/almatyhealthcare/js/ai_assistant.bundle.js", "ncalayer.bundle.js",
 #    "/assets/almatyhealthcare/js/lang_switcher.js",
 ]
 

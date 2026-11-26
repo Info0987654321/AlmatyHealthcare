@@ -1,3 +1,4 @@
+from almatyhealthcare.api.eds import setup_eds_fields
 import os
 import zipfile
 import xml.etree.ElementTree as ET
@@ -124,7 +125,8 @@ def import_medications(filepath):
 
     print(f"Итого добавлено препаратов в справочник: {count}")
 
-def create_role_profiles():
+def create_role_profiles()
+    setup_eds_fields():
     profiles = {
         "Клиника: Главврач / Администратор": [
             "Healthcare Administrator",
