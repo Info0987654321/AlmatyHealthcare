@@ -1,0 +1,2516 @@
+ Quantity, Количество
+ out of {0}, из {0}
+", Mobile {}",", Моб. телефон {}"
+5.0.0,5.0.0
+<b><a href='/app/Form/Healthcare Settings'>Healthcare Settings</a></b>,<b><a href='/app/Form/Healthcare Settings'>Настройки здравоохранения</a></b>
+<b>Expiry Date of Patient's Insurance Policy</b> (via Patient Insurance Policy) or <b>Validity End Date of Coverage</b> (via Item Insurance Eligibility),<b>Дата окончания срока действия страхового полиса пациента</b> (через Страховой полис пациента) или <b>Дата окончания действия покрытия</b> (через Право на страхование позиции)
+"<b>Reason for Claim Rejection / Error</b> is required, please update row #{}","Требуется указать <b>Причину отклонения претензии / Ошибку</b>, пожалуйста, обновите строку #{}"
+"<b>Single</b>: Results which require only a single input.\n<br>\n<b>Compound</b>: Results which require multiple event inputs.\n<br>\n<b>Descriptive</b>: Tests which have multiple result components with manual result entry.\n<br>\n<b>Grouped</b>: Test templates which are a group of other test templates.\n<br>\n<b>No Result</b>: Tests with no results, can be ordered and billed but no Lab Test will be created. e.g.. Sub Tests for Grouped results","<b>Одиночный</b>: Результаты, требующие ввода только одного значения.\n<br>\n<b>Составной</b>: Результаты, требующие ввода нескольких значений событий.\n<br>\n<b>Описательный</b>: Тесты, имеющие несколько компонентов результата с ручным вводом данных.\n<br>\n<b>Групповой</b>: Шаблоны тестов, представляющие собой группу других шаблонов.\n<br>\n<b>Без результата</b>: Тесты без результатов, могут быть заказаны и оплачены, но лабораторный тест создан не будет. Например, подтесты для групповых результатов."
+<b>Valid From</b> date cannot be after <b>Valid Till</b> date,Дата в поле <b>Действителен с</b> не может быть позже даты <b>Действителен до</b>
+<b>Your Shortcuts</b>,<b>Ваши ярлыки</b>
+"<br><br><br>Creating Health ID <br>\n\t\t\t\t\t\t\t\t<small>Please note, this may take a while</small>","<br><br><br>Создание Health ID <br>\n\t\t\t\t\t\t\t\t<small>Пожалуйста, подождите, это может занять некоторое время</small>"
+<br><br><br>Getting Health ID,<br><br><br>Получение Health ID
+<br><br>Resending Aadhaar OTP...,<br><br>Повторная отправка Aadhaar OTP...
+<br><br>Searching...,<br><br>Поиск...
+"<br><br>Verifying OTP... <br>\n\t\t\t\t\t<small>Please note, this may take a while</small>","<br><br>Проверка OTP... <br>\n\t\t\t\t\t<small>Пожалуйста, подождите, это может занять некоторое время</small>"
+<br><br>Verifying...,<br><br>Проверка...
+<br>Please check email / mobile or disable 'Invite as User' to skip creating User,"<br>Пожалуйста, проверьте email / мобильный телефон или отключите опцию 'Пригласить как пользователя', чтобы пропустить создание Пользователя"
+"<p>Notes:</p>\n\n<ol>\n<li>Keywords Available : \n<code>age</code></li>\n<li>Tables Available : <code>Patient, Healthcare Settings, Observation, Observation Template</code></li>\n</ol>","<p>Примечания:</p>\n\n<ol>\n<li>Доступные ключевые слова: \n<code>age</code></li>\n<li>Доступные таблицы: <code>Patient, Healthcare Settings, Observation, Observation Template</code></li>\n</ol>"
+A Negative,A (II) Rh- (Вторая отрицательная)
+A Positive,A (II) Rh+ (Вторая положительная)
+A Sales Invoice already exists for this Emergency Record,Счет на оплату для этой карты экстренной помощи уже существует
+A booked slot for a patient with a practitioner or service unit.,Забронированное время приема пациента у медицинского специалиста или в отделении.
+A chart entry cannot be filed under {0},Запись в медицинской карте не может быть сохранена под категорией {0}
+A claim to the payor for the covered services billed to patients.,"Требование к плательщику (страховой компании) об оплате оказанных услуг, выставленное пациентам."
+"A clinical department, such as Cardiology, that groups practitioners and services.","Клиническое отделение (например, Кардиология), объединяющее специалистов и медицинские услуги."
+"A consultation record with findings, diagnosis, prescriptions and orders.","Запись приема/консультации, содержащая результаты осмотра, диагноз, рецепты и назначения."
+"A doctor or clinician, with their department and consultation charges.",Врач или медицинский специалист с указанием его отделения и стоимости консультаций.
+A dose due at 14:00 with 30 minutes here appears on the round at 13:30,"Прием препарата, назначенный на 14:00, при значении 30 минут появится в плане обхода в 13:30"
+A dose is scheduled from an Inpatient Medication Order,Прием дозы запланирован на основании назначения лекарств стационара
+A group holds narrower classes. Interactions and allergies recorded against a group apply to every class under it,"Группа содержит более узкие классы. Лекарственные взаимодействия и аллергии, зафиксированные для группы, применяются к каждому входящему в неё классу"
+A handover for this patient is already waiting on {0},Передача смены по этому пациенту уже ожидает на {0}
+"A kind of room or bed, such as an OPD room or ward bed, and how it is billed.","Тип помещения или койко-места (например, кабинет амбулаторного приема или койка в палате) и порядок расчета стоимости."
+"A kind of specimen, such as Blood, Urine or Swab.","Тип биоматериала (образца), например: кровь, моча или мазок."
+"A lab test or other investigation, with its sample, reference ranges and price.","Лабораторный тест или другое исследование с указанием биоматериала, референсных значений и цены."
+A medication alert log cannot be changed,Журнал предупреждений о лекарственных средствах нельзя изменить
+A medication alert log cannot be deleted,Журнал предупреждений о лекарственных средствах нельзя удалить
+A medication alert that was raised when an order was placed,"Предупреждение о лекарственном средстве, созданном при оформлении назначения"
+A new Observation cannot carry a Stock Entry,Новое наблюдение/исследование не может содержать складскую операцию
+"A patient's demographics, contact details and medical history.","Демографические и контактные данные пациента, а также его медицинская карта."
+"A patient's emergency visit, from arrival and triage to disposition.","Экстренный визит пациента, от прибытия и медицинской сортировки до выписки или госпитализации."
+"A patient's insurance policy, linked to a payor and eligibility plan.","Страховой полис пациента, связанный со страховщиком и тарифным планом."
+"A patient's temperature, pulse, blood pressure and other vitals.","Температура, пульс, артериальное давление и другие показатели жизнедеятельности пациента."
+"A physical location, such as a consulting room, ward or bed, arranged as a tree.","Физическое местоположение (кабинет врача, палата или койка), организованное в виде иерархического дерева."
+A result for an investigation. Approved results make up the Diagnostic Report.,Результат исследования. Утвержденные результаты формируют диагностический отчет.
+A reusable set of therapies and session counts.,"Шаблон многократного использования, содержащий перечень процедур и количество сеансов терапии."
+"A service unit type with inpatient occupancy, such as a General Ward bed.","Тип медицинского места для размещения стационарных больных, например, койка в общей палате."
+"A specimen with its sample type, unit and container colour, used by observation templates.","Спецификация образца с указанием типа биоматериала, единицы измерения и цвета контейнера, используемая в шаблонах исследований."
+"A therapy with its default duration, exercises and charges.","Вид терапии с указанием её продолжительности по умолчанию, упражнений и стоимости."
+AB Negative,AB (IV) Rh- (Четвертая отрицательная)
+AB Positive,AB (IV) Rh+ (Четвертая положительная)
+ABDM Request,Запрос ABDM
+ABDM Settings,Настройки ABDM
+ABHA Address is required to search,Для поиска требуется указать адрес ABHA
+ABHA Addressent Required,Требуется адрес ABHA
+ABHA ID created successfully,Идентификатор ABHA ID успешно создан
+ABHA ID not Created,Идентификатор ABHA ID не создан
+AGE,ВОЗРАСТ
+ASAP,Cito (Как можно скорее)
+Aadhaar Consent Template,Шаблон согласия Aadhaar
+Abbr,Сокр.
+Abbreviation already used for {0},Аббревиатура уже используется для {0}
+Abbreviation is mandatory,Аббревиатура является обязательным полем
+Abdomen,Живот / Брюшная полость
+About when and how to obtain urgent work care,"О том, когда и как получить неотложную медицинскую помощь"
+Accept Handover,Принять смену
+Acceptance,Приемка смены
+Accepted,Принято
+Accepted At,Время приемки
+Accepted By,Кто принял
+Account Details,Реквизиты счета
+Accounts,Счета / Бухгалтерия
+Accounts Manager,Менеджер по бухгалтерскому учету
+Accounts User,Пользователь бухгалтерии
+Action,Действие
+Action — what you did,Действие — что вы предприняли
+Actions,Действия
+"Actions implied by the request are to be permanently halted, before all of the administrations occurred. This should not be used if the original order was entered in error","Действия, предусмотренные запросом, должны быть окончательно прекращены до выполнения всех процедур введения. Это не должно использоваться, если первоначальное назначение было введено ошибочно"
+Actions implied by the request are to be temporarily halted. The request might or might not be resumed. May also be called 'suspended'.,"Действия, предусмотренные запросом, должны быть временно приостановлены. Выполнение запроса может быть возобновлено или нет. Также может называться 'приостановлено'."
+Active,Активно
+Active Assist,Активное содействие
+Active Emergencies,Текущие экстренные случаи
+Active Orders,Действующие назначения
+Active Service Requests,Активные запросы на услуги
+Active Treatment Counselling {0} already exist for encounter {1},Активное консультирование по лечению {0} уже существует для приема {1}
+Activity,Активность / Мероприятие
+Activity Duration,Продолжительность мероприятия
+Actual End Datetime,Фактические дата и время окончания
+Actual Qty,Фактическое кол-во
+Actual Qty (at source/target),Фактическое кол-во (в источнике/цели)
+Actual Start Datetime,Фактические дата и время начала
+Acuity,Острота состояния / Тяжесть
+Add,Добавить
+Add / Edit Fields,Добавить / Редактировать поля
+Add Clinical Note,Добавить клиническую заметку
+Add Exercise Step,Добавить этап упражнения
+Add Exercises,Добавить упражнения
+Add Goal,Добавить цель
+Add Item,Добавить позицию
+Add Medication Orders,Добавить назначения лекарств
+Add Multiple,Добавить несколько
+Add Multiple Service Units,Добавить несколько медицинских подразделений
+Add New Line,Добавить новую строку
+Add Note,Добавить примечание
+Add Row,Добавить строку
+Add Test,Добавить тест
+Add Time Slots,Добавить временные интервалы
+Add Video Conferencing,Добавить видеоконференцию
+Add a department,Добавить отделение
+Add a goal,Добавить цель
+Add a practitioner,Добавить практикующего врача
+Add a service unit,Добавить медицинское подразделение
+Add an insurance payor,Добавить страховщика
+Add at least one item,Добавьте как минимум одну позицию
+Add at least one row,Добавьте как минимум одну строку
+Add patient coverage,Добавить страховое покрытие пациента
+Add to Worklist,Добавить в рабочий список
+Adding Order Entries,Добавление позиций назначения
+Adding items...,Добавление позиций...
+Additional Discount,Дополнительная скидка
+Additional information regarding the patient,Дополнительная информация о пациенте
+Address & Contact,Адрес и контакты
+Address HTML,Адрес в формате HTML
+Address Line 1,Адресная строка 1
+Address Line 2,Адресная строка 2
+Address and Contact,Адрес и контактная информация
+Address and Contacts,Адреса и контакты
+Administered By,Препарат ввел
+Administered Time,Время введения препарата
+Administration,Введение лекарственных средств
+Admission Encounter,Прием при госпитализации
+Admission Instructions,Инструкции по госпитализации
+Admission Note,Запись о госпитализации
+Admission Nursing Checklist Template,Шаблон сестринского чек-листа при приеме
+Admission Order,Направление на госпитализацию
+Admission Ordered For,Госпитализация назначена на
+Admission Schedule Date,Планируемая дата госпитализации
+Admission Scheduled,Госпитализация запланирована
+Admission Service Unit Type,Тип отделения для госпитализации
+Admission Status,Статус госпитализации
+Admission {0} is not {1}'s,Случай госпитализации {0} не принадлежит пациенту {1}
+Admissions,Случаи госпитализации
+Admit,Госпитализировать
+Admit a patient,Госпитализировать пациента
+Admitted,Госпитализирован
+Admitted Datetime,Дата и время госпитализации
+Admitted Patients,Госпитализированные пациенты
+Adults' pulse rate is anywhere between 50 and 80 beats per minute.,Пульс у взрослых в норме составляет от 50 до 80 ударов в минуту.
+Advice,Рекомендация / Консультация
+Advice on Discharge,Рекомендации при выписке
+Against Inpatient Medication Order,На основании стационарного назначения лекарств
+Against Inpatient Medication Order Entry,На основании позиции стационарного назначения лекарств
+Age,Возраст
+Age From,Возраст с
+Age To,Возраст до
+Age: ,Возраст: 
+Alcohol Consumption (Past),Употребление алкоголя (в прошлом)
+Alcohol Consumption (Present),Употребление алкоголя (в настоящее время)
+Alcohol past use,Употребление алкоголя в прошлом
+Alcohol use,Употребление алкоголя
+Alert,Предупреждение
+Alert Message,Сообщение предупреждения
+Alerts,Предупреждения
+All,Все
+All Item Groups,Все группы позиций
+All actions that are implied by the request have occurred.,"Все действия, предусмотренные запросом, были выполнены."
+All published FHIR Versions.,Все опубликованные версии FHIR.
+All the drugs are available with sufficient qty to process this Inpatient Medication Entry.,Все лекарственные препараты имеются в достаточном количестве для обработки этой записи стационара.
+Allergies,Аллергические реакции
+"Allergies, Medical and Surgical History","Аллергологический, соматический и хирургический анамнез"
+Allergy,Аллергия
+Allergy Name,Наименование аллергии
+Allergy recorded,Аллергия зафиксирована
+Allerigies,Аллергические реакции
+Allocated Amount (via Journal Entry),Распределенная сумма (через журнал операций)
+Allow Appointments,Разрешить запись на прием
+Allow Blank,Разрешить пустое значение
+Allow Booking For,Разрешить бронирование для
+Allow Discharge Despite Pending Healthcare Services,"Разрешить выписку, несмотря на незавершенные медицинские услуги"
+Allow Discharge Despite Unbilled Healthcare Services,"Разрешить выписку, несмотря на неоплаченные медицинские услуги"
+Allow Overlap,Разрешить пересечение времени
+Allow Stock Consumption,Разрешить списание со склада
+Allow Video Conferencing,Разрешить видеоконференции
+Allowed Options,Допустимые варианты
+Already Exist,Уже существует
+Ambulance,Скорая помощь
+Amended,Изменено
+Amended From,Изменено из
+Amount,Сумма
+Amount with GST,Сумма с учетом НДС (GST)
+An Inpatient Medication Order {0} against Patient Encounter {1} already exists.,Стационарное назначение лекарств {0} для приема пациента {1} уже существует.
+An active contract for this Insurance Payor already exists: {0},Активный договор для этого страховщика уже существует: {0}
+"An admission, which tracks bed occupancy, orders and discharge.","Случай госпитализации, отслеживающий занятость коек, назначения и выписку."
+"An exercise with its steps and difficulty, for use in therapies.","Упражнение с указанием его этапов и уровня сложности, используемое в терапии."
+An expected range in an individual during the follicular stage of the cycle.,Ожидаемый диапазон значений в фолликулярной фазе менструального цикла.
+An expected range in an individual during the luteal stage of the cycle.,Ожидаемый диапазон значений в лютеиновой фазе менструального цикла.
+An expected range in an individual during the midcycle stage of the cycle.,Ожидаемый диапазон значений в середине менструального цикла.
+An expected range in an individual post-menopause.,Ожидаемый диапазон значений в период постменопаузы.
+An expected range in an individual prior to puberty.,Ожидаемый диапазон значений до наступления половой зрелости.
+An insurance company or third-party administrator that settles claims.,"Страховая компания или сторонний администратор, урегулирующий претензии по страховым случаям."
+An interaction needs two different interactants,Для фиксации лекарственного взаимодействия требуются два различных препарата
+An order created in fulfillment of a broader order that represents the authorization for a single activity occurrence. E.g. The administration of a single dose of a drug.,"Назначение, созданное во исполнение более общего распоряжения и дающее право на однократное проведение манипуляции. Например, введение разовой дозы препарата."
+An order entry needs its order,Позиция назначения должна быть привязана к самому назначению
+Antibiotic,Антибиотик
+Antibiotic Name,Наименование антибиотика
+Applies To,Применяется к
+Apply Free Follow-ups on Encounters,Применять бесплатные повторные приемы
+Apply free follow ups to Patient Encounters created without an Appointment,"Применять бесплатные повторные приемы для визитов пациентов, созданных без предварительной записи"
+Appointment,Запись на прием
+Appointment Based On Check In,Запись по факту прибытия (Check In)
+Appointment Booked,Прием забронирован
+Appointment Cancelled.,Запись на прием отменена.
+Appointment Cancelled. Please review and cancel the invoice {0},"Запись на прием отменена. Пожалуйста, проверьте и отмените счет {0}"
+Appointment Confirmation,Подтверждение записи на прием
+Appointment Confirmation Message Not Sent,Сообщение с подтверждением записи на прием не отправлено
+Appointment Date and Time are required.,Требуется указать дату и время приема.
+Appointment Datetime,Дата и время приема
+Appointment Details,Детали записи на прием
+Appointment Duration (mins),Длительность приема (мин)
+Appointment End Datetime,Дата и время окончания приема
+Appointment For,Назначение приема для
+Appointment Notes,Примечания к приему
+Appointment Reminder,Напоминание о приеме
+Appointment Status,Статус приема
+Appointment Type,Тип приема
+Appointment Type Service Item,Медицинская услуга для типа приема
+Appointment Type Service Items,Медицинские услуги для типа приема
+Appointment date and Healthcare Practitioner are Mandatory,Дата приема и лечащий врач являются обязательными полями
+Appointment end must be after start.,Время окончания приема должно быть позже времени его начала.
+Appointment for service units with Inpatient Occupancy can only be created against the unit where patient is admitted.,"Запись на прием в подразделениях стационара может быть создана только для того отделения, в которое госпитализирован пациент."
+Appointment {0} and Sales Invoice {1} cancelled,Запись на прием {0} и счет на оплату {1} отменены
+Appointments,Записи на прием
+Appointments To Bill,Приемы к оплате (выставлению счета)
+Appointments and Encounters,Записи и приемы пациентов
+Appointments to Bill,Приемы к оплате
+Approve,Утвердить
+Approve All,Утвердить всё
+Approved,Утверждено
+"Approved / Rejected / Paid Amount connot be more than Claim Amount, please update row #{}","Утвержденная / отклоненная / выплаченная сумма не может превышать сумму претензии, пожалуйста, обновите строку #{}"
+Approved Amount,Утвержденная сумма
+Approved Date,Дата утверждения
+Approved {0} Observation(s),Утверждено результатов наблюдений: {0}
+Approving Observations,Утверждение результатов наблюдений
+Are you sure you want to approve all Observations in this report?,"Вы уверены, что хотите утвердить все результаты наблюдений в этом отчете?"
+Are you sure you want to authorise Observation <b></b>,"Вы уверены, что хотите санкционировать наблюдение <b></b>?"
+Are you sure you want to cancel this appointment?,"Вы уверены, что хотите отменить эту запись на прием?"
+Are you sure you want to mark {0} sample(s) as Collected?,"Вы уверены, что хотите отметить образцы ({0} шт.) как собранные?"
+Arrival,Прибытие
+Arrival Date and Time,Дата и время прибытия
+Arrival Mode,Способ прибытия
+Assessment,Оценка состояния
+Assessment Datetime,Дата и время оценки
+Assessment Description,Описание оценки
+Assessment Name,Наименование оценки (тестирования)
+Assessment Parameter,Параметр оценки
+Assessment Parameters,Параметры оценки
+Assessment Scale,Шкала оценки
+Assessment Sheet,Лист оценки
+Assessment Template,Шаблон оценки
+"Assessment tool/survey instrument observations (e.g., Apgar Scores, Montreal Cognitive Assessment (MoCA)).","Результаты оценки шкал/опросников/тестов (например, шкала Апгар, Монреальская шкала оценки когнитивных функций (MoCA))."
+Assessment — what you think is going on,Оценка — ваше заключение о текущем состоянии пациента
+Assessments,Оценки / Тестирования
+Assign Bed,Назначить койко-место
+Assigned To,Назначено
+Assistance Level,Уровень содействия / поддержки
+Attach,Прикрепить
+Attach Medical Record,Прикрепить медицинскую карту / запись
+Attending,Лечащий / Дежурный
+Attending Practitioner,Лечащий врач
+Authorization,Авторизация
+Auto Name,Автоматическое наименование
+Automatic,Автоматически
+Automatically Generate Billable,Автоматически генерировать позиции к оплате
+Automatically Schedule Medication Doses,Автоматически распределять дозы лекарств по расписанию
+Available,Доступно
+Available Qty,Доступное кол-во
+Available slots,Доступные интервалы
+Average Score,Средний балл
+Avoid Confirmation,Пропускать подтверждение
+Awaiting Disposition,Ожидание дальнейших действий / маршрутизации
+Awaiting {0},Ожидание {0}
+B Negative,B (III) Rh- (Третья отрицательная)
+B Positive,B (III) Rh+ (Третья положительная)
+BMI,ИМТ (Индекс массы тела)
+BP Diastolic,АД Диастолическое
+BP Systolic,АД Систолическое
+Background,Анамнез / Контекст
+Background — what they need to know,"Анамнез — то, что принимающему смену необходимо знать"
+Balance,Баланс
+Barcode,Штрихкод
+Base URL,Базовый URL
+Based on Condition and Formula,На основании условия и формулы
+Based on Consumption,По факту потребления
+Basic Details,Основная информация
+Batch,Партия / Серия
+Bed,Койка
+Bed Occupancy,Занятость коек
+Bed Warehouses Ready,Склады коечного фонда готовы
+Billables,Позиции к оплате
+Billed,Счет выставлен
+Billing,Выставление счетов
+Billing & Accounts,Счета и бухгалтерия
+Billing & Payments,Счета и платежи
+Billing Currency,Валюта расчета
+Billing Item,Услуга для выставления счета
+Billing Status,Статус выставления счета
+Billing Summary,Сводка по счетам
+Billing Type,Тип расчета
+Billing and Insurance,Выставление счетов и страхование
+Billing and Payments,Счета и платежи
+Biologic,Биологическая
+Birth Date,Дата рождения
+Bloated,Вздут / Метеоризм
+Block,Блокировать
+Block refuses the order. Warn shows the alert and saves. Notify is an indicator only,Режим 'Блокировать' отклоняет назначение. 'Предупредить' выводит оповещение и сохраняет его. 'Уведомить' служит только в качестве индикатора
+Blood,Кровь
+Blood Group,Группа крови
+Blood Loss,Кровопотеря
+Blood Pressure,Артериальное давление
+Blood Pressure (diastolic),Артериальное давление (диастолическое)
+Blood Pressure (systolic),Артериальное давление (систолическое)
+Blood Product,Компонент крови / Препарат крови
+Body Part,Часть тела
+Body Part Link,Связь части тела
+Body Parts,Части тела
+Body Temperature,Температура тела
+Bold,Полужирный
+Book,Записать / Забронировать
+Book an appointment,Записать на прием
+Boolean,Логическое (Да/Нет)
+Boolean Value,Логическое значение
+Both,Оба (Сверху и снизу)
+Both the reference document type and name are needed,"Требуется указать как тип, так и имя ссылочного документа"
+Bottom,Снизу
+Brand,Торговое наименование / Бренд
+Break,Перерыв
+Browse Medication,Обзор лекарственных средств
+Cancel,Отменить
+Cancel Admission,Отменить госпитализацию
+Cancelled,Отменено
+"Cannot Cancel, Insurance Claim already Completed / Partly Paid","Невозможно отменить, страховое требование уже завершено или частично оплачено"
+"Cannot Submit, not all samples are marked as 'Collected'.","Невозможно провести, не все образцы отмечены как 'Собраны'."
+"Cannot cancel, {0} taken against Fee Validity {1}. Cancel {2} first.","Невозможно отменить, {0} оформлен по сроку действия оплаты {1}. Сначала отмените {2}."
+Cannot check in a {0} appointment,Невозможно зарегистрировать прибытие для приема со статусом {0}
+Cannot create Unavailable block: it conflicts with existing Patient Appointment(s): ,Невозможно создать блок недоступности: он конфликтует с существующими записями пациентов на прием: 
+Cannot create an active care plan for a {0} admission,Невозможно создать активный план ухода для госпитализации со статусом {0}
+"Cannot link existing Item Code {}, UOM {} does not match with Item Stock UOM","Невозможно привязать существующий код номенклатуры {}, ед. изм. {} не совпадает со складской единицей измерения номенклатуры"
+Cannot mark Inpatient Record as Discharged since there are unbilled services. ,"Невозможно отметить карту стационара как выписанную, так как имеются неоплаченные услуги. "
+Cannot set the status of {0},Невозможно установить статус для {0}
+Canonical Mapping,Каноническое сопоставление
+Captured,Заблокировано / Списано
+Care,Медицинский уход / Помощь
+Care Goal,Цель ухода
+Care Plan,План ухода
+Carried Forward,Перенесено вперед
+Category,Категория
+Center,В медицинском центре
+Change In Item,Связать с изменением номенклатуры
+Change Item Code,Изменить код позиции
+Change Template Code,Изменить код шаблона
+Change in Item,Связать с изменением номенклатуры
+Charge,Стоимость / Тариф
+Charges,Стоимость услуг / Расценки
+Check Availability,Проверить доступность
+Check In,Зарегистрировать прибытие (Check In)
+Check Out,Оформить выбытие (Check Out)
+Check allergies and interactions when medication is ordered. Off until a site has reviewed its interaction rules,"Проверять наличие аллергических реакций и межлекарственных взаимодействий при назначении лекарственных средств. Опция отключена, пока на сайте не будут проверены правила лекарственных взаимодействий"
+Check if you consume Alcohol,"Отметьте, если вы употребляете алкоголь"
+Check if you consume Tobacco,"Отметьте, если вы употребляете табак"
+Check if you have a history of Alcohol Consumption,"Отметьте, если у вас в анамнезе есть употребление алкоголя"
+Check if you have a history of Tobacco Consumption,"Отметьте, если у вас в анамнезе есть употребление табака"
+Check this if the Clinical Procedure is billable and also set the rate.,"Отметьте, если за клиническую процедуру взимается плата, и установите тариф."
+Check this if the Clinical Procedure utilises consumables. Click <a href='https://frappehealth.com/docs/v13/user/manual/en/healthcare/clinical_procedure_template#22-manage-procedure-consumables' target='_blank'>here</a> to know more,"Отметьте, если при выполнении клинической процедуры используются расходные материалы. Нажмите <a href='https://frappehealth.com/docs/v13/user/manual/en/healthcare/clinical_procedure_template#22-manage-procedure-consumables' target='_blank'>здесь</a>, чтобы узнать больше"
+Check this if you want the Name and Designation of the Employee associated with the User who submits the document to be printed in the Lab Test Report.,"Отметьте, если вы хотите, чтобы имя и должность сотрудника, связанного с пользователем, отправившим документ, выводились на печать в отчете о лабораторном исследовании."
+Check-in time cannot be after current time,Время регистрации прибытия не может быть позже текущего времени
+Check-in time cannot be greater than the current time,Время регистрации прибытия не может превышать текущее время
+Checked In,Прибыл (Зарегистрирован)
+Checked Out,Выбыл (Выписан)
+Checking this option will prompt for Appointment invoicing and payment,Включение этой опции активирует запрос на выставление счета и оплату при записи на прием
+Checking this will create Lab Test(s) specified in the Sales Invoice on submission.,"Включение этой опции приведет к автоматическому созданию лабораторных тестов, указанных в счете на оплату, при его проведении."
+Checking this will create a Sample Collection document  every time you create a Lab Test,Включение этой опции будет автоматически генерировать документ забора образцов (биоматериала) при каждом создании лабораторного теста
+Checking this will create new Patients with a Disabled status by default and will only be enabled after invoicing the Registration Fee.,Включение этой опции будет по умолчанию создавать новых пациентов со статусом 'Отключен'. Карточка активируется только после выставления счета и оплаты регистрационного взноса.
+Checking this will popup to invoice appointment,Включение этой опции вызовет всплывающее окно для выставления счета за прием
+Checking this will restrict printing and emailing of Lab Test documents unless they have the status as Approved.,"Включение этой опции запретит печать и отправку по email результатов лабораторных тестов, пока они не перейдут в статус 'Утверждено'."
+Checklist,Чек-лист
+Chief Complaint,Основная жалоба
+Child nodes can be only created under 'Group' type nodes,Дочерние элементы могут быть созданы только внутри узлов с типом 'Группа'
+Choose a note type,Выберите тип заметки
+Choose a patient,Выберите пациента
+Choose the ward store the consumables go back to,"Выберите склад отделения, на который возвращаются расходные материалы"
+Circular reference detected: '{0}' is already a component (directly or indirectly) of '{1}',Обнаружена циклическая ссылка: '{0}' уже является компонентом (напрямую или косвенно) для '{1}'
+City,Город
+Claim Amount,Сумма требования / претензии
+Claim Coverage %,% покрытия по претензии
+Claim Details,Детали страхового требования
+Claim Error / Reject Reason,Ошибка требования / Причина отклонения
+Claim Mode of Approval,Режим утверждения страховых претензий
+Claim Status,Статус требования
+Claim Validity End Date,Дата окончания действия требования
+Claim already created for all Inpatient Occupancies,Страховое требование уже сформировано для всех периодов размещения в стационаре
+Claims,Страховые требования / Претензии
+Claims Receivable Account,Счет дебиторской задолженности по претензиям
+Claims Receivable Account is mandatory for Company {},Счет дебиторской задолженности по претензиям обязателен для компании {}
+Client ID,Идентификатор клиента (Client ID)
+Client Secret,Секрет клиента (Client Secret)
+Clinical,Клинический
+Clinical Note,Клиническая заметка
+Clinical Note Type,Тип клинической заметки
+Clinical Notes,Клинические заметки
+Clinical Procedure,Клиническая процедура
+Clinical Procedure ({0}):,Клиническая процедура ({0}):
+Clinical Procedure Consumable Item,Расходный материал для клинической процедуры
+Clinical Procedure Item,Элемент клинической процедуры
+Clinical Procedure Rate,Тариф на клиническую процедуру
+Clinical Procedure Template,Шаблон клинической процедуры
+Clinical Procedure is already created,Клиническая процедура уже создана
+Clinical Procedure {0} already created from service request {1},Клиническая процедура {0} уже создана на основании запроса на услугу {1}
+Clinical Procedures,Клинические процедуры
+Clinical Setup,Клинические настройки
+"Clinical observations measure the body's basic functions such as blood pressure, heart rate, respiratory rate, height, weight, body mass index, head circumference, pulse oximetry, temperature, and body surface area.","Клинические наблюдения измеряют основные функции организма, такие как артериальное давление, частота сердечных сокращений, частота дыхания, рост, вес, индекс массы тела, окружность головы, пульсоксиметрия, температура и площадь поверхности тела."
+Close,Закрыть
+Closed,Закрыто
+Closed On,Закрыто
+Closure Color,Цвет крышки контейнера
+Coated,Обложен (о языке)
+Code,Код
+Code Description,Описание кода
+Code System,Система кодирования
+Code Value,Значение кода
+Code Value Description,Описание значения кода
+Code Value Set,Набор значений кодов
+Codes indicating the degree of authority/intentionality associated with a request.,"Коды, указывающие на уровень полномочий или намеренности, связанных с запросом/назначением."
+Codes providing the status of an observation.,"Коды, определяющие текущий статус наблюдения/результата."
+Codification Table,Таблица кодификации
+Collapse All,Свернуть все
+Collect Action,Действие при сборе / заборе
+Collect Fee for Patient Registration,Взимать плату за регистрацию пациента
+Collect Payment on Portal,Принимать оплату на портале пациента
+Collect Registration Fee,Взимать регистрационный взнос
+Collect a sample,Собрать образец биоматериала
+Collected,Собрано (Биоматериал взят)
+Collected By,Кто собрал / взял биоматериал
+Collected On,Дата и время забора
+Collected User,"Пользователь, выполнивший забор"
+Collection Date Time,Дата и время забора биоматериала
+Collection Details,Детали забора биоматериала
+Collection Details:,Детали забора биоматериала:
+Collection Point,Пункт забора биоматериала
+Colony Population,Популяция колонии (КОЕ)
+Colony UOM,Ед. изм. колонии (КОЕ)
+Color,Цвет
+Combinations,Комбинации / Сочетания
+Comment,Комментарий
+Comments,Комментарии
+Company,Компания
+Company and Insurance Provider are mandatory,Указание Компании и Страхового провайдера обязательно
+Complaint,Жалоба / Симптом
+Complaints,Жалобы
+Complete,Завершить
+Complete and Consume,Завершить и списать со склада
+Complete {0} and Consume Stock?,Завершить {0} и списать ТМЦ со склада?
+Complete {0}?,Завершить {0}?
+Completed,Завершено
+Completed Orders,Выполненные назначения
+Component Observation Parent,Родительский компонент наблюдения
+Component Observations,Компоненты результатов наблюдений
+Components,Компоненты
+Compound,Составной
+Compound Test Result,Результат составного теста
+Condition,Условие
+Conditions,Условия
+Configure a service Item for {0},Настройте номенклатуру услуги для {0}
+Confirm,Подтвердить
+Confirm and Approve,Подтвердить и утвердить
+Confirm and Collect,Подтвердить и забрать
+Confirm and Submit,Подтвердить и провести
+Confirm to Schedule Admission,Подтвердите планирование госпитализации
+Confirmation Message,Сообщение подтверждения
+Confirmed,Подтверждено
+Conflicts With,Конфликтует с
+Connections,Связи
+Consent Management,Управление согласием
+Consent Required,Требуется согласие
+Constipated,Запор
+Consultation Item,Услуга консультации
+Consultations,Консультации
+Consulting Charges: {0},Стоимость консультации: {0}
+Consumable,Расходный материал
+Consumable Total Amount,Общая стоимость расходников
+Consumables,Расходные материалы
+Consumables are recorded against an admission,Расходные материалы списываются под госпитализацию
+Consumables could not be loaded because the selected Clinical Procedure Template's stock settings could not be fetched.,"Не удалось загрузить расходные материалы, так как не удалось получить настройки склада для выбранного шаблона клинической процедуры."
+Consumables could not be loaded for the selected Clinical Procedure Template. Please try again.,"Не удалось загрузить расходные материалы для выбранного шаблона клинической процедуры. Пожалуйста, попробуйте снова."
+Consumables were not loaded because the selected Clinical Procedure Template does not consume stock.,"Расходные материалы не были загружены, так как выбранный шаблон клинической процедуры не предполагает списание со склада."
+Consume Stock,Списывать со склада
+Consumed At,Место списания
+Consumed At (Container),Место списания (Контейнер)
+Consumption Details,Детали списания
+Consumption Invoiced,Списание выставлено в счет
+Contact & Address,Контакты и адрес
+Contact HTML,HTML Контакта
+Contact: ,Контакт: 
+Container Closure Color,Цвет крышки контейнера
+Contract Details,Детали договора
+Contraindicated,Противопоказано
+Conversion Factor,Коэффициент пересчета
+Conversion Factor is mandatory,Коэффициент пересчета обязателен для заполнения
+Corrected,Исправлено
+"Could not add conferencing to this Appointment, please contact System Manager","Не удалось добавить видеоконференцию к этой записи, пожалуйста, обратитесь к системному администратору"
+Could not create Service Units,Не удалось создать медицинские отделения / палаты
+Counted by an earlier collect; the quantity if this collect used a new container or draw,"Учтено при предыдущем заборе; количество, если при этом заборе использовался новый контейнер или пробирка"
+Country,Страна
+Counts Completed,Выполнено повторений
+Counts Completed: {0},Выполнено повторений: {0}
+Counts Target,Цель по повторениям
+Counts Targeted: {0},Цель по повторениям: {0}
+Coverage,Страховое покрытие
+Coverage %,% покрытия
+Coverage Amount,Сумма страхового покрытия
+Coverage Percentage,Процент страхового покрытия
+Coverage Status,Статус страхового покрытия
+Create,Создать
+Create ABHA,Создать ABHA
+Create Appointment Type,Создать тип записи на прием
+Create Bed Type,Создать тип койки
+Create Coverage,Создать страховое покрытие
+Create Emergency Record,Создать карту экстренной помощи
+Create Exercise Type,Создать тип упражнения
+Create Healthcare Practitioner,Создать медицинского работника
+Create Healthcare Service Unit,Создать медицинское отделение / палату
+Create Healthcare Service Unit Type,Создать тип медицинского отделения / палаты
+Create Inpatient Record,Создать карту госпитализации
+Create Insurance Claim,Создать страховое требование
+Create Insurance Coverage,Создать страховое покрытие
+Create Insurance Payor,Создать страховую компанию
+Create Insurance Payor Eligibility Plan,Создать план проверки страховых условий
+Create Lab Test Sample,Создать образец лабораторного теста
+Create Lab Test(s) on Sales Invoice Submission,Создавать лабораторные тесты при проведении счета на оплату
+Create Medical Department,Создать медицинское отделение
+Create Medication Request,Создать назначение лекарств
+Create Multiple,Создать несколько
+Create Nursing Checklist Template,Создать шаблон сестринского чек-листа
+Create Nursing Tasks,Создать задачи для медсестер
+Create Observation,Создать наблюдение / осмотр
+Create Observation Template,Создать шаблон наблюдения
+Create Observation(s) on Sales Invoice Submission,Создавать наблюдения при проведении счета на оплату
+Create Patient,Создать карту пациента
+Create Patient Appointment,Создать запись на прием
+Create Patient Encounter,Создать прием / осмотр пациента
+Create Patient Insurance Coverage,Создать страховое покрытие пациента
+Create Payment Entry,Создать запись об оплате
+Create Practitioner Schedule,Создать расписание врача
+Create Sample Collection,Создать забор образцов / биоматериала
+Create Sample Collection document for Lab Test,Создавать документ забора биоматериала для лабораторного теста
+Create Sample Type,Создать тип биоматериала
+Create Service Request,Создать направление на услугу
+Create Slots,Создать слоты времени
+Create Therapy Plan,Создать план терапии
+Create Therapy Plan Template,Создать шаблон плана терапии
+Create Therapy Session,Создать сеанс терапии
+Create Therapy Type,Создать вид терапии
+Create Treatment Counselling,Создать консультирование по лечению
+Create Triage Level,Создать уровень сортировки (триажа)
+Create Vital Signs,Внести показатели жизнедеятельности
+Create a Medication Administration record for each dose as it falls due,Создавать запись о приеме лекарств для каждой дозы по мере наступления срока
+Create a therapy plan,Создать план терапии
+Create an insurance claim,Создать страховое требование
+Create and link a service item to be billed for Out Patient Consulting.,Создать и привязать позицию услуги для выставления счетов за амбулаторные консультации.
+Create and link the document to complete this task,Создать и привязать документ для завершения этой задачи
+Create/Link Code,Создать/Привязать код
+Create/Link Item,Создать/Привязать номенклатуру
+Created a warehouse for {0} inpatient beds,Создан склад для {0} стационарных коек
+Creating Insurance Coverage,Создание страхового покрытия...
+Creating Lab Tests...,Создание лабораторных тестов...
+Creating Treatment Counselling,Создание консультирования по лечению...
+Creating {0} Service Units,Создание {0} медицинских отделений / палат
+Currency,Валюта
+Current Bed,Текущая койка
+Current Issues,Текущие жалобы / проблемы
+Custom,Пользовательский
+Custom Document Types,Пользовательские типы документов
+Custom Result,Произвольный результат
+Custom Signature in Print,Пользовательская подпись при печати
+Customer,Заказчик / Контрагент
+Customer Details,Реквизиты заказчика
+Customer Group,Группа заказчиков
+Customer Not Found,Заказчик / Контрагент не найден
+Customer {0} created and linked to Patient,Контрагент {0} создан и привязан к Пациенту
+Customer {0} has been linked to Patient,Контрагент {0} был привязан к Пациенту
+Customer {0} is created.,Контрагент {0} успешно создан.
+Customer {0} updated,Контрагент {0} обновлен
+Cuts,Порезы / трещины
+Daily,Ежедневно
+Dashboard,Панель индикаторов
+Data,Данные
+Data — what you observed,"Данные — то, что вы обнаружили / наблюдали"
+Date,Дата
+Date Fieldname,Имя поля даты
+Date Range,Диапазон дат
+Date of Birth,Дата рождения
+Date of Birth cannot be greater than today,Дата рождения не может быть позже сегодняшнего дня
+Date of birth,Дата рождения
+DateTime,Дата и время
+Datetime,Дата/Время
+Day,День
+Day(s),Дней
+Days,Дни
+Deceased,Умерший (покойный)
+Decides how strongly a prescription of this substance is alerted,Определяет степень критичности предупреждения при назначении данного вещества
+Default,По умолчанию
+Default Accounts,Счета по умолчанию
+Default Appointment Type,Тип записи на прием по умолчанию
+Default Code System,Система кодирования по умолчанию
+Default Code System to be used when creating Insurance Claim,Система кодирования по умолчанию при создании страхового требования
+Default Currency,Валюта по умолчанию
+Default Duration,Длительность по умолчанию
+Default Duration (In Minutes),Длительность по умолчанию (в минутах)
+Default Google Calendar,Google Календарь по умолчанию
+Default Healthcare Service Items,Медицинские услуги по умолчанию
+Default Intent,Цель / Намерение по умолчанию
+Default Interval,Интервал по умолчанию
+Default Interval UOM,Ед. изм. интервала по умолчанию
+Default Prescription Dosage,Дозировка назначения по умолчанию
+Default Prescription Duration,Длительность курса назначения по умолчанию
+Default Price List,Прайс-лист по умолчанию
+Default Priority,Приоритет по умолчанию
+Default UOM,Ед. изм. по умолчанию
+Default duration which the task can take to complete,"Длительность по умолчанию, которая может потребоваться для выполнения задачи"
+Default income accounts to be used if not set in Healthcare Practitioner to book Appointment charges.,"Счета доходов по умолчанию для учета начислений по записям на прием, если они не заданы в карточке медицинского работника."
+Default receivable accounts to be used to book Appointment charges.,Счета дебиторской задолженности по умолчанию для учета начислений по записям на прием.
+Defaults,Настройки по умолчанию
+"Defaults for patient registration, appointments, billing and clinical records.","Настройки по умолчанию для регистрации пациентов, приемов, выставления счетов и медицинских карт."
+Define a bed type,Определить тип койки
+Define a nursing checklist,Определить сестринский чек-лист
+Define a practitioner schedule,Определить расписание медицинского работника
+Define a sample type,Определить тип биоматериала
+Define a service unit type,Определить тип медицинского отделения / палаты
+Define a specimen,Определить образец биоматериала
+Define a therapy plan template,Определить шаблон плана терапии
+Define a therapy type,Определить вид терапии
+Define an appointment type,Определить тип записи на прием
+Define an eligibility plan,Определить план проверки страховых условий
+Define an exercise,Определить упражнение
+Define an observation template,Определить шаблон наблюдения
+Definition,Определение / Описание
+Denied,Отклонено
+Department,Отделение
+Department wise Patient Appointments,Записи пациентов на прием по отделениям
+Description,Описание
+Description ,Описание 
+Descriptive,Описательный
+Descriptive Test,Описательный тест
+Descriptive Test Result,Результат описательного теста
+Descriptive Test Template,Шаблон описательного теста
+Descriptive Toggle,Переключатель описательного вида
+Designation,Должность
+Details,Подробности
+Diagnosis,Диагноз
+Diagnosis Trends,Тенденции по диагнозам
+Diagnostic,Диагностический
+Diagnostic Report,Диагностическое заключение
+Diagnostics,Диагностика
+Diagnostics Setup,Настройка диагностики
+Diastolic,Диастолическое (давление)
+"Did not send SMS, missing patient mobile number or message content.",SMS не отправлено: отсутствует мобильный номер пациента или текст сообщения.
+Diet Adviced,Рекомендованная диета
+Difficulty Level,Уровень сложности
+Direct,Прямое (обращение)
+Direction,Направление
+Directive,Директива / Указание
+Disabled,Отключено
+Disapproval Reason,Причина отклонения
+Discharge,Выписка
+Discharge Date,Дата выписки
+Discharge Details,Детали выписки
+Discharge Instructions,Рекомендации при выписке
+Discharge Note,Справка о выписке
+Discharge Notes,Примечания к выписке
+Discharge Nursing Checklist Template,Шаблон выписного сестринского чек-листа
+Discharge Ordered Date,Дата распоряжения о выписке
+Discharge Scheduled,Выписка запланирована
+Discharge Summary,Выписной эпикриз
+Discharged,Выписан
+Discharging Practitioner,Выписывающий врач
+Discount %,% скидки
+Discount Amount,Сумма скидки
+Discount Percentage,Процент скидки
+Display,Отображение
+Disposition,Исход обращения / маршрутизация
+Disposition Date and Time,Дата и время исхода обращения
+Disposition Notes,Примечания к исходу обращения
+Divorced,В разводе
+Do Not Bill Patient Encounters for Inpatients,Не выставлять счета за приемы стационарным пациентам
+Do not add Video Conferencing,Не добавлять видеоконференцию
+Do not confirm if appointment is created for the same day,"Не подтверждать, если запись создана на тот же день"
+Do not print or email Lab Tests without Approval,Не печатать и не отправлять результаты лабораторных тестов без утверждения
+DocName,Имя документа
+DocType,Тип документа
+Doctor,Врач
+Document Type,Тип документа
+Documentation,Документирование
+Documents,Документы
+Done,Готово
+Dosage,Дозировка
+Dosage Form,Лекарственная форма
+Dosage Form:,Лекарственная форма:
+Dosage Strength,Дозировка / Концентрация
+Dosage by Time Interval,Дозирование по интервалам времени
+Dosage:,Дозировка:
+Dose,Доза
+Dose Already Given,Доза уже введена
+Dose Does Not Match Its Order,Вводимая доза не соответствует назначению
+Dose Key,Ключ дозы
+Draft,Черновик
+Draft Observations,Черновики наблюдений
+Drain,Дренирование / Дренаж
+Drug,Лекарственное средство
+Drug Code,Код лекарства
+Drug Name,Наименование лекарства
+Drug Name / Description,Наименование / Описание лекарства
+Drug Prescription,Назначение лекарственных средств
+Due,Ожидается / Срок
+Due Date,Срок оплаты
+Duplicate,Дубликат
+Duplicate Allergy,Дублирующаяся аллергия
+Duplicate Interaction,Дублирующееся взаимодействие лекарств
+Duplicate Item,Дублирующаяся номенклатура
+Duration,Длительность
+Duration (In Minutes),Длительность (в минутах)
+Each slot indicates the capacity currently available for booking,Каждый слот отображает доступный объем для записи на данный момент
+Edit,Редактировать
+Edit Clinical Note,Редактировать клиническую заметку
+Edit Exercise Step,Редактировать этап упражнения
+Eligibility,Право на страховое покрытие
+Eligibility Applicable for,Покрытие применимо для
+Eligibility Details,Детали применимости покрытия
+Eligibility For ,Страховое покрытие для 
+Eligibility Plan,План проверки страховых условий
+Email,Email
+Email Id,Адрес эл. почты
+Email Sent,Email отправлен
+Emergency,Скорая и экстренная помощь
+Emergency Beds,Койки экстренной помощи
+Emergency Consultation Fee,Стоимость экстренной консультации
+Emergency Occupancy,Занятость коек экстренной помощи
+Emergency Record,Карта экстренной помощи
+Emergency Triage Queue,Очередь сортировки (триажа) экстренных пациентов
+Emesis,Рвота
+Employee,Сотрудник
+Employee (Lab Technician),Сотрудник (Лаборант)
+Employee and User Details,Данные сотрудника и пользователя
+Employee name and designation in print,ФИО и должность сотрудника при печати
+Enable Free Follow-ups,Включить бесплатные повторные приемы
+Enable Medication Alerts,Включить предупреждения о лекарствах
+Enable {0} in Stock Settings to record a batch,Включите {0} в настройках склада для ведения учета по партиям
+Encounter,Прием / Осмотр
+Encounter Date,Дата приема / осмотра
+Encounter Details,Детали приема / осмотра
+Encounter Impression,Впечатление / Заключение осмотра
+Encounter Status,Статус приема
+Encounter Time,Время приема
+End Date,Дата окончания
+End Time,Время окончания
+End time must be after start time.,Время окончания должно быть позже времени начала.
+Ended,Завершено
+Endocrine,Эндокринный
+Endocrine related states that change the expected value.,"Состояния эндокринной системы, изменяющие ожидаемое значение."
+Enter a name for the Clinical Procedure Template,Введите наименование шаблона клинической процедуры
+Enter a quantity,Введите количество
+Enter a volume greater than zero,Введите объем больше нуля
+Enter at least one reading,Внесите как минимум одно показание
+Entered In Error,Введено ошибочно
+Entered in Error,Введено ошибочно
+Entry,Ввод / Запись
+"Entry {0} is for {1}, not {2}","Запись {0} относится к {1}, а не к {2}"
+Entry {0} is not on order {1},Запись {0} отсутствует в назначении {1}
+"Entry {0} prescribes {1}, not {2}","В записи {0} предписано {1}, а не {2}"
+Environment,Окружающая среда
+Error,Ошибка
+Error / Reject Reason,Причина ошибки / отказа
+Error calculating Coverage for Insurance Coverage {}. Please verify Coverage for Item and then try saving Insurance Coverage again,"Ошибка расчета покрытия для страхового полиса {}. Пожалуйста, проверьте правила покрытия для этой позиции номенклатуры и повторите сохранение документа."
+Error in formula,Ошибка в формуле
+Error while evaluating the {0} {1} at row {2}. <br><br> <b>Error:</b> {3}\n\t\t\t<br><br> <b>Hint:</b> {4},Ошибка при обработке {0} {1} в строке {2}. <br><br> <b>Ошибка:</b> {3}\n\t\t\t<br><br> <b>Подсказка:</b> {4}
+Estimated Duration,Ожидаемая длительность
+Event,Событие
+Exam,Осмотр / Обследование
+Exercise,Упражнение
+Exercise Difficulty Level,Уровень сложности упражнения
+Exercise Instructions,Инструкции к упражнению
+Exercise Name,Наименование упражнения
+Exercise Steps,Этапы упражнения
+Exercise Type,Вид упражнения
+Exercise Type Step,Этап вида упражнения
+Exercise Video,Видео упражнения
+Exercises,Упражнения
+Expand All,Развернуть все
+Expected By,Срок исполнения до
+Expected Discharge,Планируемая выписка
+Expected Length of Stay,Планируемая длительность госпитализации
+Expected Result Date,Планируемая дата результата
+Expected Result Time,Планируемое время результата
+Expected a Patient Appointment,Ожидалась запись пациента на прием
+Expected and Discharge dates cannot be less than Admission Schedule date,Планируемая дата и дата выписки не могут быть раньше даты запланированной госпитализации
+Experimental,Экспериментальный
+Experimental ,Экспериментальный 
+Expired,Истек
+Expiry Date for the Insurance Policy cannot be a past date,Дата окончания действия страхового полиса не может быть в прошлом
+External,Внешний
+External Referral,Внешнее направление
+F-DAR,F-DAR
+FHIRVersion,Версия FHIR
+Facility,Медицинский объект / Корпус
+Failed,Ошибка / Не удалась
+"Failed to fetch health Data, Please try again later","Не удалось получить медицинские данные, пожалуйста, попробуйте позже"
+Failed to mark samples as Collected,Не удалось отметить образцы как собранные
+Failure Reason,Причина ошибки / сбоя
+Family,Семья / Родственник
+Father,Отец
+Fee Validity,Срок действия оплаты приема
+Fee Validity Reference,Ссылка на срок действия оплаты
+Fee Validity {0} updated.,Срок действия оплаты {0} обновлен.
+Female,Женский
+Fetch Patient Coverages,Получить страховые полисы пациента
+Fetched existing ABHA of aadhaar provided,Получен существующий ABHA для предоставленного номера Aadhaar
+Fetching Available Slots...,Получение доступных слотов времени...
+Fetching Coverages,Загрузка правил страхового покрытия...
+Fetching Pending Medication Orders,Загрузка незавершенных назначений лекарств...
+Fetching Template Details,Загрузка данных шаблона...
+Fetching Treatment Plans,Загрузка планов лечения...
+Fill in {0},Заполните поле {0}
+Filler Order,Заказ на выполнение (Filler Order)
+Filters,Фильтры
+Final,Окончательный
+Findings,Результаты осмотра / Обнаруженные данные
+First Name,Имя
+Fixed,Фиксированная
+Fluid,Свободная жидкость
+Focus,Фокус внимания (Focus)
+"Focus, Data, Action, Response","Фокус, Данные, Действие, Ответная реакция"
+Follicular Stage,Фолликулярная фаза
+Follow Up Date,Дата повторного приема
+Followup Date,Дата повторного приема
+Food,Пищевая
+For Procedure,Для процедуры
+For use while scheduling tele-consultations via Google Meet,Для использования при планировании телеконсультаций через Google Meet
+Formula,Формула
+Free Followup Details,Параметры бесплатных повторных приемов
+Free Visits Taken,Использовано бесплатных визитов
+Friday,Пятница
+From,От
+From Age Type,Ед. изм. возраста (нижняя граница)
+From Date,С даты
+From Datetime,С даты/времени
+From Duration,С длительности
+From Shift,Смена (сдающий)
+From Time,С времени
+From {0},От {0}
+Full,Полный
+Full Name,Полное имя
+Furry,Обложенный (язык)
+Gateway Name,Название шлюза
+Gender,Пол
+Gender (if unidentified),Пол (если не установлен)
+Gender: ,Пол: 
+General types of reference range.,Основные типы референсных значений.
+Generate Billables,Сформировать счета
+Generating OTP...,Генерация одноразового пароля (OTP)...
+Generic Name,МНН (Международное непатентованное наименование)
+Gestational Age,Срок беременности (гестационный возраст)
+Get Applicable Treatment Plans,Получить подходящие планы лечения
+Get From Encounter,Загрузить из приема
+Get Items From,Получить позиции из
+Get Items from Healthcare Services,Получить позиции из медицинских услуг
+Get Items from Prescriptions,Получить позиции из назначений
+Get Orders,Получить заказы
+Get PDF,Скачать PDF
+Get Pending Medication Orders,Получить ожидающие ордеры на медикаменты
+Get Prescribed Clinical Procedures,Получить назначенные клинические процедуры
+Get Prescribed Therapies,Получить назначенную терапию
+Get from Patient Encounter,Загрузить из приема пациента
+Getting From Encounter,Загрузка из приема
+Give a reason for a dose that was not administered,"Укажите причину, по которой доза не была введена"
+Given,Выдано / Введено
+Goal,Цель
+Goal added,Цель добавлена
+Goals,Цели
+Google Calendar,Google Календарь
+Google Calendar Required,Требуется Google Календарь
+Google Meet Link,Ссылка на Google Meet
+Granted,Предоставлено
+Group Tests,Групповые тесты
+Grouped,Сгруппировано
+Hand Over,Передать смену
+Hand over to the nurse taking the next shift,"Передать смену медсестре, принимающей следующую смену"
+Handed Over,Смена передана
+Handed Over By,Смену передал(а)
+Handed Over To,Смена передана
+Handed over to you,Передано вам
+Handover Time,Время передачи смены
+Handover accepted,Передача смены принята
+Handover in progress,Выполняется передача смены
+Has Component,Содержит компоненты
+Health ID Service,Служба Health ID
+Healthcare,Здравоохранение
+Healthcare Activity,Медицинская деятельность
+Healthcare Administrator,Администратор здравоохранения
+Healthcare Insurance Policy,Полис медицинского страхования
+Healthcare Payment Record,Запись о медицинской оплате
+Healthcare Practitioner,Медицинский работник / Врач
+Healthcare Practitioner (Primary),Лечащий врач (основной)
+Healthcare Practitioner (Secondary),Медицинский работник (второстепенный)
+Healthcare Practitioner not available on {0},Медицинский работник недоступен: {0}
+Healthcare Practitioner {0} not available on {1},Медицинский работник {0} недоступен: {1}
+Healthcare Schedule Time Slot,Слот расписания медицинского работника
+Healthcare Service,Медицинская услуга
+Healthcare Service Insurance Coverage,Страховое покрытие медицинских услуг
+Healthcare Service Items,Позиции медицинских услуг
+Healthcare Service Template,Шаблон медицинской услуги
+Healthcare Service Unit,Подразделение медицинских услуг (кабинет/палата)
+Healthcare Service Unit Tree,Дерево подразделений медицинских услуг
+Healthcare Service Unit Type,Тип подразделения медицинских услуг
+Healthcare Service Unit Type cannot have both {0} and {1},Тип подразделения медицинских услуг не может одновременно иметь {0} и {1}
+Healthcare Service Unit Type must allow atleast one among {0} and {1},Тип подразделения медицинских услуг должен позволять хотя бы одно из двух: {0} или {1}
+Healthcare Services,Медицинские услуги
+Healthcare Settings,Настройки здравоохранения
+Healthcare Setup,Установка и настройка здравоохранения
+Heart Rate / Pulse,Частота сердечных сокращений / Пульс
+Height (In Meter),Рост (в метрах)
+Held,Приостановлено
+Hidden when writing a new note; existing notes keep their type,Скрыто при создании новой записи; у существующих записей тип сохраняется
+High Sensitivity,Высокая чувствительность
+Hold,Удержать / Приостановить
+Home,Главная / На дому
+Hospital,Больница / Клиника
+Hour,Час
+"How the patient reacted, for example rash, angioedema, anaphylaxis","Как отреагировал пациент, например: сыпь, ангионевротический отек, анафилаксия"
+How the patient responded,Реакция пациента (ответ на лечение)
+Hyper,Гиперрефлексия
+ICD-10-CM (United States),МКБ-10-КМ (США)
+ICD-9-CM (clinical codes),МКБ-9-КМ (клинические коды)
+ICD-9-CM (procedure codes),МКБ-9-КМ (коды процедур)
+ID,ID / Идентификатор
+IM,В/м (внутримышечно)
+IV,В/в (внутривенно)
+IV Fluid,Раствор для в/в введения
+Identification Number (UID),Идентификационный номер (ИИН / UID)
+Identifies the level of importance to be assigned to actioning the request.,"Определяет уровень важности, присваиваемый для выполнения данного запроса."
+Identify Patient,Идентифицировать пациента
+If New Container,Если новый контейнер
+"If checked, a customer will be created for every Patient. Patient Invoices will be created against this Customer. You can also select existing Customer while creating a Patient. This field is checked by default.","Если отмечено, для каждого Пациента будет создаваться Заказчик. Счета пациенту будут выставляться на этого Заказчика. Вы также можете выбрать существующего Заказчика при создании Пациента. Это поле отмечено по умолчанию."
+"If checked, a customer will be created, mapped to Patient.\nPatient Invoices will be created against this Customer. You can also select existing Customer while creating Patient.","Если отмечено, будет создан Заказчик, привязанный к Пациенту.\nСчета пациенту будут выставляться на этого Заказчика. Вы также можете выбрать существующего Заказчика при создании Пациента."
+"If enabled, diagnostic details tab will show on patient portal","Если включено, вкладка с диагностическими данными будет отображаться на портале пациента"
+"If this Healthcare Practitioner also works for the In-Patient Department, set the inpatient visit charge for this Practitioner.","Если этот медицинский работник также работает в стационарном отделении, установите для него стоимость визита к стационарному пациенту."
+"If this Healthcare Practitioner works for the In-Patient Department, create a service item for Inpatient Visits.","Если этот медицинский работник работает в стационарном отделении, создайте позицию услуги для стационарных визитов."
+"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation. ","Если флажок снят, позиция будет недоступна в счетах на оплату (Sales Invoices) для выставления счетов, но сможет использоваться при создании групповых тестов."
+"If you want to send SMS alert on Patient Registration, you can enable this option. Similary, you can set up Out Patient SMS alerts for other functionalities in this section. Click","Если вы хотите отправлять SMS-оповещения при регистрации пациентов, вы можете включить эту опцию. Аналогично, в этом разделе можно настроить SMS-уведомления для амбулаторных пациентов и других функций. Нажмите"
+"If you want to track Payroll and other HRMS operations for a Practitoner, create an Employee and link it here.","Если вы хотите отслеживать расчет заработной платы и другие кадровые операции (HRMS) для практикующего врача, создайте сотрудника и привяжите его здесь."
+"If you wish to override default accounts settings and configure the Income and Receivable accounts for Healthcare, you can do so here.","Если вы хотите переопределить настройки учетных записей по умолчанию и настроить счета доходов и дебиторской задолженности для здравоохранения, это можно сделать здесь."
+"If your Healthcare facility bills registrations of Patients, you can check this and set the Registration Fee in the field below. Checking this will create new Patients with a Disabled status by default and will only be enabled after invoicing the Registration Fee.","Если ваше медицинское учреждение взимает плату за регистрацию пациентов, вы можете активировать эту опцию и установить регистрационный взнос в поле ниже. При включении этой настройки новые пациенты будут создаваться со статусом «Отключен» по умолчанию и станут активны только после выставления счета за регистрацию."
+Image,Изображение
+Imaging,Визуализация / Лучевая диагностика
+Imaging Toggle,Переключатель визуализации
+Immutable,Неизменяемый
+Immutable ,Неизменяемый 
+In Months,В месяцах
+In Process,В процессе
+In Progress,Выполняется
+In Treatment,На лечении
+In minutes,В минутах
+In print,В печатной форме
+In-Process IP Orders,Стационарные назначения в процессе
+Inactive,Неактивен
+Incident Note,Запись о происшествии
+Income Account,Счет доходов
+Incomplete Services,Незавершенные услуги
+Indicates the mechanism used to compare versions to determine which is more current.,"Указывает механизм, используемый для сравнения версий с целью определения наиболее актуальной."
+Indicator Color,Цвет индикатора
+"Information to help easily interpret the test report, will be printed as part of the Lab Test result.","Информация, помогающая легко интерпретировать отчет об анализе, будет распечатана как часть результатов лабораторного теста."
+Inhalation,Ингаляционно
+Inpatient,Стационар / Госпитализация
+Inpatient Billables,Оплачиваемые стационарные услуги
+Inpatient Consulting Charge is mandatory if you are setting Inpatient Consulting Charge Item,"Стоимость консультации в стационаре обязательна, если вы указываете позицию стоимости консультации в стационаре"
+Inpatient Details,Данные стационара
+Inpatient Medication Entry,Регистрация выдачи лекарств в стационаре
+Inpatient Medication Entry Detail,Детали регистрации выдачи лекарств в стационаре
+Inpatient Medication Order,Назначение лекарств в стационаре
+Inpatient Medication Order Entry,Ввод назначения лекарств в стационаре
+Inpatient Medication Orders,Назначения лекарств в стационаре
+Inpatient Medication Orders updated successfully,Назначения лекарств в стационаре успешно обновлены
+Inpatient Occupancy,Занятость мест в стационаре
+Inpatient Record,История болезни стационара
+Inpatient Record Item,Элемент истории болезни стационара
+Inpatient Settings,Настройки стационара
+Inpatient Status,Статус госпитализации
+Inpatient Visit Charge,Стоимость визита в стационар
+Inpatient Visit Charge Item,Позиция стоимости визита в стационар
+Instance Order,Порядок экземпляров
+Instructions,Инструкции
+Instructions to be printed on the worksheet,Инструкции для вывода на печать в рабочем листе
+Insufficient Data,Недостаточно данных
+Insufficient Stock,Недостаточно запасов на складе
+Insurance,Страхование
+Insurance ,Страхование 
+Insurance Claim,Страховое требование
+Insurance Claim Coverage,Покрытие страхового требования
+Insurance Claim Credit Days,Кредитные дни по страховому требованию
+Insurance Claim Details,Детали страхового требования
+Insurance Claim Status,Статус страхового требования
+Insurance Claim already submitted for Insurance Coverages<br>{},Страховое требование уже отправлено для страховых покрытий<br>{}
+Insurance Coverage,Страховое покрытие
+Insurance Coverage Posting Date,Дата проведения страхового покрытия
+Insurance Coverage not created!<br>Not supported as <b>Automate Appointment Invoicing</b> enabled,"Страховое покрытие не создано!<br>Не поддерживается, так как включено <b>Автоматическое выставление счетов за приемы</b>"
+"Insurance Coverage {} - {}<br>Discount: {}%, Coverage: {}%","Страховое покрытие {} - {}<br>Скидка: {}%, Покрытие: {}%"
+Insurance Details,Данные страхования
+Insurance Eligibility Plan,План проверки права на страховое покрытие
+Insurance Eligibility not found for Item {}.,Право на страховое покрытие для позиции {} не найдено.
+Insurance Payor,Страховщик (плательщик)
+Insurance Payor Contract,Договор со страховщиком
+Insurance Payor Eligibility Plan,План проверки права на покрытие страховщика
+Insurance Payor Name,Наименование страховщика
+Insurance Plan,Страховой план
+Insurance Policy,Страховой полис
+Insurance Policy Details,Детали страхового полиса
+Insurance Setup,Настройка страхования
+Intake,Поступление жидкости
+Intake / Output,Поступление / Выделение
+Intake Output Entry,Регистрация поступления и выделения жидкости
+Intake Output Type,Тип поступления/выделения жидкости
+Intent,Цель назначения
+Interactant A,Компонент взаимодействия A
+Interactant A Type,Тип компонента взаимодействия A
+Interactant B,Компонент взаимодействия B
+Interactants,Взаимодействующие компоненты
+Interaction,Взаимодействие
+Intermediate,Средний уровень
+Internal,Внутренний сотрудник
+Interpretation,Интерпретация результатов
+Interpretation Template,Шаблон интерпретации результатов
+Interval,Интервал
+Interval UOM,Ед. изм. интервала
+Intervention,Вмешательство (медицинское)
+"Invalid Claim Amount, row #{}","Некорректная сумма требования, строка #{}"
+Invalid Coverage / Discount percentage,Недопустимый процент покрытия или скидки
+"Invalid Coverage Percent {}, cannot submit Insurance Coverage as Approved","Недопустимый процент покрытия ({}), невозможно утвердить страховое покрытие"
+Invalid Date of Birth,Некорректная дата рождения
+Invalid Healthcare Service Unit,Некорректное медицинское подразделение
+Invalid Insurance Policy,Некорректный страховой полис
+Invalid Number of Service Units,Недопустимое количество медицинских мест/единиц
+Invalid Quantity,Некорректное количество
+"Invalid Service Template, Insurance Coverage can only be created for Templates marked <b>Is Billable</b>",Недопустимый шаблон услуги. Страховое покрытие может быть создано только для шаблонов с отметкой <b>Оплачиваемый</b>
+"Invalid Service Template, Item is required to create Insurance Coverage",Недопустимый шаблон услуги. Для создания страхового покрытия необходимо указать позицию
+Investigations,Обследования и анализы
+"Investigations, Therapy & Procedures","Обследования, терапия и процедуры"
+Invite as User,Пригласить как пользователя
+Invoice Consumables Separately,Выставлять счет за расходные материалы отдельно
+Invoice Discount %,"Скидка в счете, %"
+Invoice Discount Amount,Сумма скидки в счете
+Invoice Patient Registration,Выставить счет за регистрацию пациента
+Invoice Separately as Consumables,Выставлять счет отдельно как за расходные материалы
+Invoiced,Счет выставлен
+Invoiced Quantity and Invoiced Amount cannot be more than Claim Quantity {} and Claim Amount {},Количество и сумма по выставленным счетам не могут превышать заявленное количество {} и сумму требования {}
+Is Active,Активен
+Is Billable,Оплачиваемый
+Is Combination,Комбинированный препарат
+Is F-DAR,Является F-DAR (фокусное документирование)
+Is FHIR Defined,Определено в FHIR
+Is Group,Это группа
+Is Inpatient,Для стационара
+Is OT,Является операционной
+Is Order Completed,Назначение выполнено
+Is Orderable,Доступен для заказа/назначения
+Is Stock Item,Складской товар
+Issue From,Выдать из
+Issue these items from stock when the sample is collected or the result is approved,Списать эти позиции со склада при замере/заборе образца или утверждении результата
+Issue these items from the warehouse as samples are collected,Списать эти позиции со склада по мере сбора образцов
+Issue these items from the warehouse when the result is approved,Списать эти позиции со склада после утверждения результата
+Issued Quantity,Выданное количество
+Issued and fixed; more of this item goes on a new row,Выдано и зафиксировано; дополнительное количество этой позиции вносится в новую строку
+Issued as {0} and added to the bill,Выдано как {0} и добавлено в счет
+Issued from the ward,Выдано из отделения
+Italic,Курсив
+Item,Позиция
+Item <b>{}</b> has been already used in <b><a href='/app/medication/{}'>Medication</a></b>,Позиция <b>{}</b> уже используется в документе <b><a href='/app/medication/{}'>Лекарственное средство</a></b>
+Item Code,Код позиции
+Item Code (Drug),Код позиции (Лекарство)
+Item Description,Описание позиции
+Item Details,Детали позиции
+Item Eligibility overlaps with {eligibility},Право на покрытие для данной позиции пересекается с {eligibility}
+Item Group,Группа позиций
+Item Insurance Eligibility,Право позиции на страховое покрытие
+Item Name,Наименование позиции
+Item Price for Item {} not found,Цена для позиции {} не найдена
+Item with Item Code {0} already exists,Позиция с кодом {0} уже существует
+Item {0} is already linked to Service Unit Type {1},Позиция {0} уже привязана к типу медицинского подразделения {1}
+Item {0} is not active,Позиция {0} неактивна
+Items,Позиции
+Join video conference with {0},Подключиться к видеоконференции с {0}
+Journal Entry,Журнальная запись
+Keep a log of alerts at this severity and above. Leave blank to log nothing,"Журналировать предупреждения этого уровня важности и выше. Оставьте пустым, чтобы ничего не записывать"
+Kind,Тип
+LOINC,LOINC
+Lab Prescription,Назначение лабораторного анализа
+Lab Routine,Лабораторная процедура
+Lab Technician,Лаборант
+Lab Technician Designation,Должность лаборанта
+Lab Technician Name,Имя лаборанта
+Lab Test,Лабораторный анализ
+Lab Test Group Template,Шаблон группы лабораторных анализов
+Lab Test Item {0} already exist,Позиция лабораторного анализа {0} уже существует
+Lab Test Name,Название лабораторного анализа
+Lab Test Report,Отчет по лабораторным анализам
+Lab Test Sample,Образец для лабораторного анализа
+Lab Test Template,Шаблон лабораторного анализа
+Lab Test UOM,Ед. изм. лабораторного анализа
+Lab Test is already created,Лабораторный анализ уже создан
+Lab Test {0} already created from service request {1},Лабораторный анализ {0} уже создан на основании заявки на услугу {1}
+Lab Test(s) {0} created successfully,Лабораторные анализы {0} успешно созданы
+Lab Tests,Лабораторные анализы
+LabTest Approver,"Сотрудник, утверждающий лабораторные анализы"
+Laboratory,Лаборатория
+Laboratory (Legacy),Лаборатория (Устаревшая версия)
+Laboratory SMS Alerts,SMS-уведомления лаборатории
+Laboratory Settings,Настройки лаборатории
+Laboratory User,Пользователь лаборатории
+Last Name,Фамилия
+Last Note,Последняя запись
+Left,Покинул отделение
+Left Without Being Seen,Покинул отделение без осмотра
+Left at {0},Покинул в {0}
+Letter Head,Фирменный бланк
+Level,Уровень
+Link Customer to Patient,Связать контрагента с пациентом
+Link Existing Item,Связать с существующей позицией
+Link existing Item,Связать с существующей позицией
+"Link the Google Calendar created and Authorized by the practitioner, all tele consultation appointments will be scheduled using this calendar","Привяжите аккаунт Google Календаря, созданный и авторизованный врачом. Все приемы телемедицины будут планироваться с помощью этого календаря"
+Linked Item,Связанная позиция
+Linked Item Details,Детали связанной позиции
+Linked Items,Связанные позиции
+Linked Party (Customer),Связанная сторона (Клиент)
+Loading...,Загрузка...
+Location,Местоположение
+Logs,Журналы
+Long Interpretation,Подробная интерпретация
+Low Sensitivity,Низкая чувствительность
+Lower number means higher acuity. 1 is the most urgent.,Меньшее число означает более высокую тяжесть состояния. 1 — наиболее экстренно.
+Luteal,Лютеиновая фаза
+Major,Большой (значительный)
+Make Payment,Произвести оплату
+Make Stock Entry,Создать складской документ
+Male,Мужской
+Manage Inpatient Medication Stock at the Bed,Управление запасом лекарств стационара непосредственно у койки
+Manage admissions,Управление госпитализацией
+Mandatory,Обязательно
+Mandatory Results,Обязательные результаты
+Manual,Вручную
+Manual approval required for Insurance Coverage {},Требуется ручное подтверждение для страхового покрытия {}
+Manufacturer,Производитель
+Marital Status,Семейное положение
+Mark Approved,Отметить как утвержденное
+Mark Collected,Отметить как собранное
+Mark Draft,Перевести в черновик
+Mark Rejected,Отметить как отклоненное
+Marking Collected...,Маркировка как собранного...
+Marley Health,Marley Health
+Married,В браке
+Masters,Основные справочники
+Max number of visit,Максимальное количество визитов
+Maximum Appointments,Максимум записей
+Maximum Capacity:,Максимальная вместимость:
+Maximum Number of Appointments (Nos),Максимальное число записей (кол-во)
+Maximum Quantity Exceeded,Превышено максимальное количество
+Maximum appointments cannot be more than {0} in row #{1},Максимальное количество записей не может быть больше {0} в строке #{1}
+Maximum billable quantity exceeded by {0},Максимальное оплачиваемое количество превышено на {0}
+"Meaning of a reference range, used by Observation Reference Range.","Значение референсного интервала, используемое в справочнике референсных интервалов обследований."
+Medical Codes,Медицинские коды
+Medical Coding,Медицинское кодирование
+Medical Department,Медицинское отделение
+Medical History,Анамнез жизни и заболеваний
+Medical Record,Медицинская карта
+Medical Records,Медицинские карты
+Medical Value,Медицинское значение
+Medical history,Анамнез
+Medication,Лекарственное средство
+Medication Administration,Введение (применение) лекарственного средства
+Medication Alert Log,Журнал предупреждений по лекарственным средствам
+Medication Alerts,Предупреждения по лекарственным средствам
+Medication Blocked,Применение лекарственного средства заблокировано
+Medication Class,Класс лекарственных средств
+Medication Details,Детали лекарственного средства
+Medication Due,Срок приема лекарства
+Medication Entry,Запись о выдаче лекарства
+Medication Ingredient,Компонент лекарственного средства
+Medication Interaction,Взаимодействие лекарственных средств
+Medication Item,Позиция лекарственного средства
+Medication Item wise Sales,Продажи по позициям лекарственных средств
+Medication Linked Item,Связанный товар лекарственного средства
+Medication Order,Назначение лекарственного средства
+Medication Orders,Назначения лекарственных средств
+Medication Request,Запрос на лекарственное средство
+Medication Request Status,Статус запроса на лекарственное средство
+Medication Request Status Codes.,Коды статусов запроса на лекарственное средство.
+Medication Request(s) Created,Запросы на лекарственные средства созданы
+Medication Requests,Запросы на лекарственные средства
+Medication Warehouse,Склад лекарственных средств
+Medication:,Лекарственное средство:
+Medications,Лекарственные средства
+Merge,Объединить
+Merge Into Patient,Объединить с картой пациента
+Met,Достигнута (цель)
+Method,Метод исследования
+Method Value,Значение метода
+MidCycle,Середина цикла
+Middle Name,Отчество
+Middle Name (Optional),Отчество (необязательно)
+Middle Name (optional),Отчество (необязательно)
+Mild,Легкая степень
+Minimum Billable Quantity,Минимальное оплачиваемое количество
+Minor,Незначительный
+Mins in Dept,Мин. в отделении
+Missed,Пропущено
+Missing Configuration,Отсутствует конфигурация
+Missing Insurance Policy,Отсутствует страховой полис
+Missing Mandatory Fields,Отсутствуют обязательные поля
+Missing Required Fields,Отсутствуют требуемые поля
+"Missing required details, did not create Inpatient Record","Отсутствуют обязательные данные, карта стационарного больного не создана"
+Mobile,Мобильный телефон
+Mobile No,Моб. номер
+Mobile Number,Номер мобильного телефона
+Mode of Approval,Способ подтверждения
+Mode of Payment,Способ оплаты
+Moderate,Умеренная степень
+Moderate Sensitivity,Умеренная чувствительность
+Monday,Понедельник
+Monday ,Понедельник 
+Month,Месяц
+Month(s),Месяц(ев)
+Monthly,Ежемесячно
+Monthly Therapy Sessions: ,Сеансы терапии за месяц: 
+Months,Месяцы
+More Info,Дополнительная информация
+More Information,Дополнительная информация
+More info,Подробнее
+Mother,Мать
+My Account,Мой аккаунт
+Name of Insurance Plan,Наименование страхового плана
+Naming,Нумерация
+Naming Series,Серия нумерации
+Naming Series for Insurance Coverage Journal Entry,Серия нумерации бухгалтерских проводок страхового покрытия
+Nasogastric,Назогастральный
+Nasogastric Feed,Назогастральное питание
+National Drug Code,Национальный код лекарственного средства (NDC)
+Never,Никогда
+New ${frm.doc.task_doctype},Новый документ: ${frm.doc.task_doctype}
+New Clinical Note,Новая клиническая запись
+New Container,Новый контейнер
+New Medication,Новое лекарственное средство
+New Medication Request,Новый запрос на лекарственное средство
+New Service Request,Новая заявка на медицинскую услугу
+New Service Unit Name,Название нового медицинского подразделения
+Next Due,Следующий срок выполнения
+Nightly generate billable from Inpatient Occupancy,Каждую ночь формировать начисления на основе занятости мест в стационаре
+No,Нет
+No Clinical Notes,Нет клинических записей
+No Data,Нет данных
+No Data...,Нет данных...
+No Drug Shortage,Дефицита лекарств нет
+No Inpatient Record found against patient {0},Для пациента {0} не найдена карта стационарного больного
+No Insurance Claim Coverages in Approved status to create Payment Entry,Нет страховых покрытий в статусе «Утверждено» для создания входящего платежа
+No Lab Tests created,Нет созданных лабораторных анализов
+No Lab Tests found for the Patient {0},Лабораторные анализы для пациента {0} не найдены
+No Letterhead,Без фирменного бланка
+No Medication Requests,Нет запросов на лекарственные средства
+No Observation Templates found under the Vital Signs category,В категории «Жизненные показатели» шаблоны обследований не найдены
+No Pain,Боль отсутствует
+No Result,Нет результата
+No Service Requests,Нет заявок на услуги
+No Show,Неявка пациента
+"No Treatment Plan Templates match this patient's age, gender, or diagnosis.","Нет шаблонов планов лечения, соответствующих возрасту, полу или диагнозу этого пациента."
+No active Insurance Contract for Company {0} with Insurance Payor {1},Нет активного договора страхования для компании {0} со страховщиком {1}
+No care plan started,План ухода не начат
+No goals set yet,Цели еще не установлены
+No handovers yet,Передач смены еще не было
+"No matching Patient Insurance Coverages found, please check the filters","Не найдены подходящие страховые покрытия пациента, пожалуйста, проверьте фильтры"
+No more records..,Записей больше нет...
+No notes yet,Записей еще нет
+No observations added yet.,Обследования еще не добавлены.
+No of Sessions,Количество сеансов
+No patient found,Пациент не найден
+No pending medication orders found for selected criteria,По выбранным критериям нет ожидающих выполнения назначений лекарств
+No readings yet,Показания еще не сняты
+No slots available for booking,Нет доступных слотов для записи
+No tasks,Задач нет
+No valid contract found with the Insurance Payor {0},Не найден действующий договор со страховщиком {0}
+No vital signs recorded,Жизненные показатели не записаны
+No vitals recorded yet,Жизненные показатели еще не записаны
+No warehouse found for this patient's service unit,Для медицинского подразделения этого пациента не найден склад
+No. of prints,Кол-во распечаток
+Non numeric result {0} is not allowed for Permitted Data Type {1},Нечисловой результат {0} недопустим для разрешенного типа данных {1}
+Non numeric result {0} is not allowed for Permitted Type {1},Нечисловой результат {0} недопустим для разрешенного типа {1}
+Normal,В норме
+Normal Range,Нормальные значения
+Normal Test Result,Результат стандартного анализа
+Normal Test Template,Шаблон стандартного анализа
+Normal Toggle,Переключатель нормы
+Normal reference range for an adult is 16–20 breaths/minute (RCP 2012),Нормальный диапазон для взрослого человека составляет 16–20 вдохов в минуту (RCP 2012)
+Not Active,Неактивен
+Not Allowed,Не разрешено
+Not Allowed to 'Complete' Nursing Task without linking Task Document,Нельзя отметить задачу медсестры как «Выполнено» без привязки документа задачи
+Not Allowed to cancel Nursing Task with status 'Completed',Нельзя отменить задачу медсестры в статусе «Выполнено»
+"Not Allowed to delete coverage after submission, please update the Coverage status instead","Удаление покрытия после отправки не разрешено, пожалуйста, измените статус покрытия"
+Not Available,Недоступно
+Not Collected,Не собрано
+Not Met,Не достигнуто
+Not Orderable,Недоступно для заказа
+Not Started,Не начато
+Not allowed to print this document.,Печать этого документа запрещена.
+"Not allowed, cannot overlap appointment {}","Не разрешено, записи не могут накладываться друг на друга {}"
+"Not allowed, {} cannot exceed maximum capacity {}","Не разрешено, значение {} не может превышать максимальную вместимость {}"
+Not permitted,Нет доступа
+Not permitted to read {0} {1},Нет разрешения на чтение {0} {1}
+"Not permitted, configure Lab Test Template as required","Не разрешено, настройте шаблон лабораторного анализа должным образом"
+Not permitted. Please disable the Lab Test Template,"Не разрешено. Пожалуйста, отключите шаблон лабораторного анализа"
+Not permitted. Please disable the Service Unit Type,"Действие запрещено. Пожалуйста, отключите тип медицинского подразделения"
+Note,Примечание
+Notes,Записи
+Notes of this type are written as F-DAR rather than free text,"Записи этого типа составляются по структуре F-DAR, а не в виде свободного текста"
+"Notes, Tasks & Vitals","Записи, задачи и показатели"
+Nothing due,Нет текущих назначений
+Nothing outstanding,Нет невыполненных задач
+Nothing recorded yet,Записей пока нет
+Nothing to Sell,Нечего продавать
+Nothing to Settle,Нет данных для расчета
+Nothing to invoice for this Emergency Record,Для этой карты экстренной помощи нет данных для выставления счета
+Nothing used yet,Расходные материалы еще не использовались
+Notify,Уведомить
+Nowhere to Issue From,Не указано место выдачи / склад
+Nowhere to Transfer,Некуда переместить
+Number,Число
+Number Of Repeats Allowed,Разрешенное количество повторений
+Number of Patient Encounters in Valid Days,Количество приемов пациентов за период действия
+Number of Service Units,Количество медицинских подразделений
+Number of Service Units to be created should at least be 1,Количество создаваемых медицинских подразделений должно быть не менее 1
+Number of prints required for labelling the samples,"Количество этикеток, необходимое для маркировки образцов"
+Numeric,Числовой
+Nursing,Сестринское дело
+Nursing Care Plan,План сестринского ухода
+Nursing Checklist Template,Шаблон сестринского чек-листа
+Nursing Checklist Template Task,Задача из шаблона сестринского чек-листа
+Nursing Dialog,Сестринское диалоговое окно
+Nursing Progress,Динамика сестринского ухода
+Nursing Snapshot,Сводка сестринского ухода
+Nursing Task,Задача медсестры
+Nursing Task cannot be 'Draft' after submission,Задача медсестры не может оставаться в статусе «Черновик» после отправки
+Nursing Tasks,Задачи медсестры
+Nursing Tasks Created,Задачи медсестры созданы
+Nursing User,Пользователь (персонал медсестер)
+"Nursing tasks to create when a patient is admitted, transferred or discharged.","Задачи медсестры, создаваемые при поступлении, переводе или выписке пациента."
+Nutrition Values,Показатели питания
+O Negative,O (I) первая отрицательная
+O Positive,O (I) первая положительная
+OID,OID (Объектный идентификатор)
+OP & IP,Амбулатория и стационар
+OP Consulting Charge,Плата за амбулаторную консультацию
+"OTP Generation Failed, Please try again later","Сбой генерации одноразового пароля (OTP). Пожалуйста, попробуйте позже"
+Obese,Ожирение
+Observation,Обследование
+Observation (Issue From),Обследование (место выдачи)
+Observation Category,Категория обследования
+Observation Category codes.,Коды категорий обследования.
+Observation Component,Компонент обследования
+Observation Consumable,Расходный материал для обследования
+Observation Method,Метод обследования
+Observation Reference Range,Референсный интервал обследования
+Observation Sample Collection,Сбор образцов для обследования
+Observation Status,Статус обследования
+Observation Template,Шаблон обследования
+Observation Template '{0}' cannot be added as a component of itself.,Шаблон обследования «{0}» не может быть добавлен в качестве компонента самого себя.
+Observation Template Consumable,Расходный материал шаблона обследования
+Observation idx,Индекс обследования
+Observation {0} is already approved,Обследование {0} уже утверждено
+ObservationCategory,КатегорияОбследования
+ObservationStatus,СтатусОбследования
+Observations,Обследования
+"Observations generated by imaging. The scope includes observations regarding plain x-ray, ultrasound, CT, MRI, angiography, echocardiography, and nuclear medicine.","Обследования, полученные с помощью визуализации. Область применения включает в себя рентгенографию, УЗИ, КТ, МРТ, ангиографию, эхокардиографию и ядерную медицину."
+"Observations generated by non-interventional treatment protocols (e.g. occupational, physical, radiation, nutritional and medication therapy)","Обследования, полученные в рамках неинвазивных протоколов лечения (например, эрготерапия, физиотерапия, лучевая терапия, диетотерапия и медикаментозное лечение)"
+"Observations generated by other procedures. This category includes observations resulting from interventional and non-interventional procedures excluding laboratory and imaging (e.g., cardiology catheterization, endoscopy, electrodiagnostics, etc.). Procedure results are typically generated by a clinician to provide more granular information about component observations made during a procedure. An example would be when a gastroenterologist reports the size of a polyp observed during a colonoscopy.","Обследования, полученные в ходе других процедур. Эта категория включает результаты инвазивных и неинвазивных процедур, за исключением лабораторной и визуальной диагностики (например, катетеризация сердца, эндоскопия, электродиагностика и т. д.). Результаты процедур обычно формируются врачом для предоставления более детализированной информации об отдельных наблюдениях, сделанных во время процедуры. Примером может служить описание гастроэнтерологом размера полипа, обнаруженного при колоноскопии."
+Observations generated by physical exam findings including direct observations made by a clinician and use of simple instruments and the result of simple maneuvers performed directly on the patient's body.,"Обследования, полученные на основе данных физикального осмотра, включая прямые наблюдения врача, использование простых инструментов и результаты базовых тестов, выполняемых непосредственно на теле пациента."
+Observations that are not approved were skipped: {0},Неутвержденные обследования были пропущены: {0}
+"Observations that measure or record any bodily activity that enhances or maintains physical fitness and overall health and wellness. Not under direct supervision of practitioner such as a physical therapist. (e.g., laps swum, steps, sleep data)","Данные, измеряющие или фиксирующие любую физическую активность, которая укрепляет или поддерживает физическую форму и общее здоровье. Проводятся без прямого наблюдения врача или физиотерапевта (например, проплытые круги, шаги, данные о сне)."
+"Observations that measure or record any bodily activity that enhances or maintains physical fitness and overall health and wellness. Not under direct supervision of practitioner such as a physical therapist. (e.g., laps swum, steps, sleep data.)","Данные, измеряющие или фиксирующие любую физическую активность, которая укрепляет или поддерживает физическую форму и общее здоровье. Проводятся без прямого наблюдения врача или физиотерапевта (например, проплытые круги, шаги, данные о сне)."
+Observations without a result were skipped: {0},Обследования без результата были пропущены: {0}
+Occupancy Status,Статус занятости
+Occupation,Род занятий
+Occupational Hazards and Environmental Factors,Профессиональные вредности и факторы окружающей среды
+Occupational hazards,Профессиональные вредности
+Occupied,Занято
+Occurrence As Needed,Назначение по требованию
+Occurrence Date,Дата выполнения
+Occurrence Time,Время выполнения
+Official URL,Официальный URL
+Old Parent,Прежний родительский элемент
+On Contraindicated,При противопоказаниях
+On Hold,Приостановлено
+On Major,При серьезных
+On Minor,При незначительных
+On Moderate,При умеренных
+One Sided,Односторонние
+One live plan per admission,Один активный план на госпитализацию
+"One session of a therapy plan, with the exercises done.",Один сеанс плана терапии с выполненными упражнениями.
+Only Insurance Coverages in Status <b>Approved</b> or <b>Rejected</b> can be submitted,Можно отправить только страховые покрытия в статусе <b>Утверждено</b> или <b>Отклонено</b>
+"Only applicable to status codes, all status codes are mapped to one of the codes defined as part of Resource Status (The master set of status codes used throughout FHIR)","Применимо только к кодам статусов; все коды статусов сопоставляются с одним из кодов, определенных в Resource Status (основной набор кодов статусов, используемых в FHIR)"
+Only submitted Inpatient Medication Orders can be stopped.,Остановить можно только отправленные назначения лекарств для стационара.
+Open,Открыто
+Open Appointments,Открытые записи на прием
+Open Diagnostic Reports,Открытые диагностические отчеты
+Open Healthcare Settings,Открыть настройки здравоохранения
+Open Item {0},Открыть позицию {0}
+Open Medication {0},Открыть лекарственное средство {0}
+Option,Вариант
+"Optional, if you want to manage stock separately for this Service Unit","Необязательно, если вы хотите управлять запасами отдельно для этого медицинского подразделения"
+"Optional, set this <i>only</i> if you want to restrict this coverage to Patients subscribed to an Insurance Plan (Insurance Policy for the Patient should have the Coverage Plan selected).","Необязательно, устанавливайте это значение <i>только</i> в том случае, если хотите ограничить данное покрытие пациентами, подписанными на план страхования (в страховом полисе пациента должен быть выбран план покрытия)."
+Options,Варианты
+Oral,Перорально
+Order,Назначение
+Order Admission,Назначить госпитализацию
+Order Date,Дата назначения
+Order Description,Описание назначения
+Order Details,Детали назначения
+Order Discharge,Назначить выписку
+Order Document Type,Тип документа назначения
+Order Entry Row,Строка записи назначения
+Order Group,Группа назначений
+Order Group (Encounter),Группа назначений (прием)
+Order Group Reference,Ссылка на группу назначений
+Order Group Type,Тип группы назначений
+Order History,История назначений
+Order ID,Идентификатор заказа / назначения
+Order Item Code,Код позиции назначения
+Order Name:,Название назначения:
+Order Reference DocType,Тип ссылочного документа назначения
+Order Reference Name,Имя ссылочного документа назначения
+Order Source,Источник назначения
+Order Specifications,Спецификации назначения
+Order Template,Шаблон назначения
+Order Template Type,Тип шаблона назначения
+Order Template Type and Order Template are mandatory to create Service Request,Тип шаблона назначения и шаблон назначения обязательны для создания заявки на услугу
+Order Time,Время назначения
+Order Type:,Тип назначения:
+Order {0} is not for admission {1},Назначение {0} не относится к госпитализации {1}
+Order {0} is not {1}'s,Назначение {0} не принадлежит пациенту {1}
+Ordered,Назначено
+Ordered By,Кем назначено
+Ordered By Practitioner,Назначено врачом
+Ordered By Practitioner Name,ФИО назначившего врача
+Ordered by Practitioner,Назначено врачом
+Ordered by Practitioner Name,ФИО назначившего врача
+Orders,Назначения
+Orders Created from Treatment Counselling,"Назначения, созданные на основе консультирования по лечению"
+Orders Html,Назначения в формате HTML
+Organism,Микроорганизм
+Organism Test Item,Элемент теста на микроорганизмы
+Organism Test Result,Результат теста на микроорганизмы
+Original Order,Исходное назначение
+Other,Другое
+Other Details,Другие подробности
+Other Risk Factors,Другие факторы риска
+Other risk factors,Другие факторы риска
+Others,Прочие
+Out Patient Consulting Charge,Стоимость амбулаторной консультации
+Out Patient Consulting Charge Item,Услуга амбулаторной консультации
+Out Patient SMS Alerts,SMS-уведомления для амбулаторных пациентов
+Out Patient SMS alerts,SMS-уведомления для амбулаторных пациентов
+Outpatient,Амбулатория
+Outpatient Consulting Charge is mandatory if you are setting Outpatient Consulting Charge Item,"Стоимость амбулаторной консультации обязательна, если вы указываете услугу амбулаторной консультации"
+Outpatient Settings,Настройки амбулатории
+Outpatient Setup,Настройка амбулатории
+Output,Выделено (диурез/выделения)
+Outstanding,Ожидает оплаты
+Outstanding Amount,Оставшаяся сумма к оплате
+Outstanding Claims,Неоплаченные требования
+Outstanding Claims Value,Сумма неоплаченных требований
+Overlaps with another Availability: ,Пересекается с другим временем доступности: 
+Overlaps with another Unavailability: ,Пересекается с другим временем недоступности: 
+Overrides the Default Price List in Insurance Payor Contract,Переопределяет прайс-лист по умолчанию в договоре со страховщиком
+Overweight,Избыточный вес
+Page not found,Страница не найдена
+Paid,Оплачено
+Paid Amount,Оплаченная сумма
+Paid Claims,Оплаченные требования
+Paid Claims Value,Сумма оплаченных требований
+Pain Score,Интенсивность боли (шкала)
+Parameter,Параметр
+Parameters,Параметры
+Parent Medication Class,Родительский класс лекарственных средств
+Parent Observation,Родительское обследование
+Parent Service Unit,Родительское медицинское подразделение
+Partially Approved,Частично утверждено
+Particulars,Специфика / Описание
+Partly Collected,Собрано частично
+Partly Invoiced,Счет выставлен частично
+Party (Customer),Контрагент (Клиент)
+Passive,Пассивный
+Patient,Пациент
+Patient <b>{0}</b> is not linked to a Customer,Пациент <b>{0}</b> не связан с Заказчиком
+Patient <b>{0}</b> is not linked to a Customer <b><a href='/app/Form/Patient/{1}'>{1}</a></b>,Пациент <b>{0}</b> не связан с Заказчиком <b><a href='/app/Form/Patient/{1}'>{1}</a></b>
+Patient Age,Возраст пациента
+Patient Age From,Возраст пациента от
+Patient Age From cannot be less than 0,Значение «Возраст пациента от» не может быть меньше 0
+Patient Age To,Возраст пациента до
+Patient Age To cannot be less than 0,Значение «Возраст пациента до» не может быть меньше 0
+Patient Age To cannot be less than Patient Age From,Значение «Возраст пациента до» не может быть меньше значения «Возраст пациента от»
+Patient Allergy,Аллергия пациента
+Patient Appointment,Запись пациента на прием
+Patient Appointment Analytics,Аналитика записей пациентов на прием
+Patient Appointment is already created,Запись пациента на прием уже создана
+Patient Appointments,Записи пациента на прием
+Patient Assessment,Оценка состояния пациента
+Patient Assessment Detail,Детали оценки состояния пациента
+Patient Assessment Parameter,Параметр оценки состояния пациента
+Patient Assessment Sheet,Лист оценки состояния пациента
+Patient Assessment Template,Шаблон оценки состояния пациента
+Patient Care Type,Тип медицинской помощи пациенту
+Patient Consent Template,Шаблон согласия пациента
+Patient Consent To Use Aadhaar For ABHA Creation,Согласие пациента на использование Aadhaar для создания ABHA
+Patient Consent is required for ABHA creation,Для создания ABHA требуется согласие пациента
+Patient Demographics,Демографические данные пациента
+Patient Description,Описание состояния пациента
+Patient Details,Данные пациента
+Patient Education,Обучение пациента
+Patient Encounter,Прием / случай медицинского обслуживания
+Patient Encounter Diagnosis,Диагноз амбулаторного приема
+Patient Encounter Symptom,Симптом амбулаторного приема
+Patient Gender,Пол пациента
+Patient History,История болезни пациента
+Patient History Custom Document Type,Пользовательский тип документа истории болезни
+Patient History Settings,Настройки истории болезни пациента
+Patient History Standard Document Type,Стандартный тип документа истории болезни
+Patient ID,ID пациента
+Patient Instructions,Инструкции для пациента
+Patient Insurance Coverage,Страховое покрытие пациента
+Patient Insurance Coverage Details,Детали страхового покрытия пациента
+Patient Insurance Policy,Страховой полис пациента
+Patient Insurance Policy is required to create Insurance Coverage,Для создания страхового покрытия требуется страховой полис пациента
+Patient Insurance Policy {} is not valid as on {},Страховой полис пациента {} недействителен на дату {}
+Patient Medical Record,Медицинская карта пациента
+Patient Medical Record can only be created for submittable document types.,Медицинская карта пациента может быть создана только для типов документов с возможностью отправки (проведения).
+Patient Name,ФИО пациента
+Patient Name By,Формат ФИО пациента
+Patient Payable,К оплате пациентом
+Patient Portal,Портал пациента
+Patient Prescriptions,Назначения рецептов пациентам
+Patient Profile,Профиль пациента
+Patient Progress,Динамика состояния пациента
+Patient Registration,Регистрация пациента
+Patient Relation,Родственник / связанное лицо пациента
+Patient already exist,Пациент уже существует
+Patient already has an appointment booked for the same day!,У пациента уже есть запись на прием в этот день!
+Patient already has an appointment {} booked for {} on {},У пациента уже есть запись {} к специалисту {} на {}
+Patient and Policy Details,Данные пациента и полиса
+Patient has fee validity till,Оплата за прием действительна до
+Patient has no fee validity,У пациента нет действующей оплаты за прием
+Patient not found,Пациент не найден
+Patient referral requests created successfully,Запросы на направления пациента успешно созданы
+Patient {0} already has an Insurance Policy {1} with the same Policy Number {2},У пациента {0} уже есть страховой полис {1} с таким же номером полиса {2}
+Patient {0} already has an active insurance policy {1} with the coverage plan {2} for this period,У пациента {0} уже есть активный страховой полис {1} с планом покрытия {2} на этот период
+Patient {0} is not admitted in the service unit {1},Пациент {0} не госпитализирован в медицинское подразделение {1}
+Payment Account,Счет учета платежей
+Payment Details,Детали платежа
+Payment Entry,Поступление оплаты
+Payment Entry against Insurance Coverages {} via Insurance Claim {},Поступление оплаты по страховым покрытиям {} через страховое требование {}
+Payment Gateway,Платежный шлюз
+Payment ID,Идентификатор платежа
+Payment Required,Требуется оплата
+Payment Settings,Настройки платежей
+Payment for Doctype,Оплата для типа документа
+Payment for Document,Оплата для документа
+Payments,Платежи
+Payments app is not installed,Приложение «Платежи» не установлено
+Pending,В ожидании
+Pending IP Medications,Ожидающие выдачи лекарства в стационаре
+Pending Medication Orders,Ожидающие выполнения назначения лекарств
+Pending Review,Ожидает проверки
+Pending Sample Collection,Ожидает сбора образцов
+Pending Sessions,Ожидающие сеансы
+Pending Therapy Plans,Ожидающие планы терапии
+Percent,Процент
+Period,Период
+Period:,Период:
+Permitted Data Type,Разрешенный тип данных
+Permitted Unit,Разрешенная единица измерения
+Personal Details,Личные данные
+Personal and Social History,Личный и социальный анамнез
+Phone,Телефон
+Phone (Office),Рабочий телефон
+Phone (R),Домашний телефон
+Physical Examination,Физикальное обследование
+Physician,Врач
+Plan,План
+Plan Conditions,Условия плана
+Plan Name,Название плана
+Plan rehabilitation,Планирование реабилитации
+Planned End Datetime,Планируемая дата и время окончания
+Planned Sessions,Запланированные сеансы
+Planned vs Actual Therapy Session,Сравнение запланированных и фактических сеансов терапии
+Please Configure Clinical Procedure Consumable Item in {0},"Пожалуйста, настройте расходные материалы для клинической процедуры в {0}"
+Please complete linked Nursing Tasks before submission: {},"Пожалуйста, завершите связанные задачи медсестры перед отправкой: {}"
+Please enable Allow Negative Stock in Stock Settings or create Stock Entry to proceed.,"Пожалуйста, включите разрешение отрицательных остатков в настройках склада или создайте складскую операцию для продолжения."
+Please enable pop-ups,"Пожалуйста, включите всплывающие окна"
+Please enter Item Code to get Batch Number,"Пожалуйста, введите код позиции, чтобы получить номер партии"
+Please enter a reason to Reject.,"Пожалуйста, укажите причину отклонения."
+Please enter result for all components to Approve.,"Пожалуйста, введите результаты для всех компонентов, чтобы утвердить."
+Please enter result to Approve.,"Пожалуйста, введите результат, чтобы утвердить."
+Please enter {},"Пожалуйста, введите {}"
+Please first select the rows you want to update,"Пожалуйста, сначала выберите строки, которые вы хотите обновить"
+Please save or reload this draft before removing stopped medication rows.,"Пожалуйста, сохраните или перезагрузите этот черновик перед удалением строк отмененных лекарств."
+Please save the patient first,"Пожалуйста, сначала сохраните данные пациента"
+Please select Drug,"Пожалуйста, выберите лекарственное средство"
+Please select Healthcare Service,"Пожалуйста, выберите медицинскую услугу"
+Please select Patient,"Пожалуйста, выберите пациента"
+Please select Patient first,"Пожалуйста, сначала выберите пациента"
+Please select Patient to get Lab Tests,"Пожалуйста, выберите пациента, чтобы получить лабораторные анализы"
+Please select Patient to get prescribed procedure,"Пожалуйста, выберите пациента, чтобы получить назначенную процедуру"
+Please select a Medication,"Пожалуйста, выберите лекарственное средство"
+Please select a Patient Encounter to get from,"Пожалуйста, выберите прием пациента в качестве источника данных"
+Please select a Patient to be invoiced,"Пожалуйста, выберите пациента для выставления счета"
+Please select a patient first,"Пожалуйста, сначала выберите пациента"
+Please select a service request.,"Пожалуйста, выберите заявку на услугу."
+Please select a valid Date,"Пожалуйста, выберите корректную дату"
+Please select at least one medication order to stop.,"Пожалуйста, выберите как минимум одно назначение лекарств для отмены."
+Please select at least one specimen ID to print!,"Пожалуйста, выберите хотя бы один ID образца для печати!"
+Please select patient,"Пожалуйста, выберите пациента"
+Please set Customer in Patient {0},"Пожалуйста, укажите Заказчика для Пациента {0}"
+Please set a Customer for Patient {0} to raise an invoice,"Пожалуйста, укажите Заказчика для Пациента {0}, чтобы выставить счет"
+Please set a Customer linked to the Patient,"Пожалуйста, укажите Заказчика, связанного с Пациентом"
+Please set a valid Service Unit Capacity to enable Overlapping Appointments,"Пожалуйста, установите корректную вместимость медицинского подразделения для включения пересекающихся записей на прием"
+Please set an Insurance Policy to create coverage,"Пожалуйста, укажите страховой полис для создания покрытия"
+"Please set defaults for Customer Group, Territory and Selling Price List in Selling Settings","Пожалуйста, установите значения по умолчанию для Группы заказчиков, Территории и Прайс-листа продаж в Настройках продаж"
+Please set the Paid Amount first,"Пожалуйста, сначала укажите оплаченную сумму"
+Police,Полиция
+Policies & Contracts,Полисы и договоры
+Policy,Полис
+Policy Expiry Date,Срок действия полиса
+Policy Number,Номер полиса
+Portal Image,Изображение для портала
+Position In Queue,Позиция в очереди
+Post Therapeutic Desired Level,Желаемый терапевтический уровень после лечения
+Post-Menopause,Постменопауза
+Post-Op,Послеоперационный
+Post-op Nursing Checklist Template,Шаблон послеоперационного сестринского чек-листа
+Posting Date,Дата проведения
+Posting Date Based on,Дата проведения на основании
+Practitioner,Медицинский специалист
+Practitioner Availability,Доступность медицинского специалиста
+Practitioner Availability End time must be after Start time.,Время окончания доступности специалиста должно быть позже времени начала.
+Practitioner Availability Start and End times are required.,Требуется указать время начала и окончания доступности медицинского специалиста.
+Practitioner Availability:,Доступность медицинского специалиста:
+Practitioner Email,Электронная почта медицинского специалиста
+Practitioner Name,ФИО медицинского специалиста
+Practitioner Primary Address,Основной адрес медицинского специалиста
+Practitioner Primary Contact,Основной контакт медицинского специалиста
+Practitioner Schedule,График работы медицинского специалиста
+Practitioner Schedule Not Found,График работы медицинского специалиста не найден
+Practitioner Schedule:,График работы медицинского специалиста:
+Practitioner Schedules,Графики работы медицинского специалиста
+Practitioner Service Unit Schedule,График работы медицинского специалиста в медицинском подразделении
+Practitioner Type,Тип медицинского специалиста
+Practitioner {0} does not have a Practitioner Schedule assigned.,Медицинскому специалисту {0} не назначен график работы.
+Practitioner {0} does not have a Service Unit set against the Practitioner Schedule {1}.,Для медицинского специалиста {0} не указано медицинское подразделение в графике работы {1}.
+Practitioners,Медицинские специалисты
+Pre Therapeutic Desired Level,Желаемый терапевтический уровень до лечения
+Pre-Op,Предоперационный
+Pre-Puberty,Период до полового созревания
+Pre-op Nursing Checklist Template,Шаблон предоперационного сестринского чек-листа
+Preferred Display Name,Предпочтительное отображаемое имя
+Pregnant,Беременность
+Preliminary,Предварительный
+Prescription,Назначение / Рецепт
+Prescription Dosage,Дозировка в назначении
+Prescription Duration,Длительность приема по назначению
+Prescriptions,Назначения / Рецепты
+Presence of a fever (temp &gt; 38.5 °C/101.3 °F or sustained temp &gt; 38 °C/100.4 °F),Наличие лихорадки (температура &gt; 38.5 °C/101.3 °F или стойкая температура &gt; 38 °C/100.4 °F)
+Preventive,Профилактический
+Price List,Прайс-лист
+Price List Not Set,Прайс-лист не задан
+Price List Rate,Цена по прайс-листу
+Price List is mandatory,Прайс-лист обязателен для заполнения
+Primary Address,Основной адрес
+Primary Address and Contact,Основной адрес и контакт
+Primary Contact,Основной контакт
+Print,Печать
+Print Barcode,Печать штрихкода
+Print Format,Печатная форма
+Print Language,Язык печати
+Print Position,Позиция печати
+Print {0},Печать {0}
+Printed,Напечатано
+Printed on,Напечатано в
+Priority,Приоритет
+Procedure,Процедура
+Procedure Created,Процедура создана
+Procedure Name,Название процедуры
+Procedure Prescription,Назначение процедуры
+Procedure Template,Шаблон процедуры
+Procedures,Процедуры
+Process Service Request If Billing Status Is Paid,Обрабатывать заявку на услугу только при статусе оплаты «Оплачено»
+Process Transfer,Выполнить перевод
+Processing Inpatient Discharge,Оформление выписки стационарного больного
+Processing Patient Admission,Оформление госпитализации пациента
+"Properties of the linked Item, you may further configure Batch Number and Expiry, Serial Number, Shelf Life etc. in the Item master","Свойства связанной номенклатуры; вы можете дополнительно настроить номер партии, срок годности, серийный номер, период хранения и т. д. в карточке номенклатуры"
+Proposal,Предложение
+PublicationStatus,СтатусПубликации
+Pulse,Пульс
+Qty,Кол-во
+Quantity,Количество
+Quantity Invoiced,Количество к оплате
+"Quantity in the stock UOM, which is what is issued","Количество в складских единицах измерения (ЕИ), в которых производится выдача"
+Quantity not available for the following items in warehouse {0}. ,Недостаточно количества для следующих позиций на складе {0}. 
+Quantity:,Количество:
+Quarterly,Ежеквартально
+Raised For,Создано для
+Range,Диапазон
+Rate,Тариф
+Rate / UOM,Тариф / ЕИ
+Ratio,Коэффициент
+Reaction,Реакция
+Read Only,Только для чтения
+Ready,Готово
+Reason,Причина
+Reason For Rejection,Причина отклонения
+Reason Reference,Ссылка на причину
+Reason Reference DocType,Тип документа причины
+Reason Required,Требуется указать причину
+Reason for Cancellation,Причина отмены
+Receivable Account,Счет дебиторской задолженности
+Receivable Account is entered more than once for same Company,Счет дебиторской задолженности введен более одного раза для одной и той же компании
+Receivable Account not configured for Insurance Payor,Счет дебиторской задолженности не настроен для страховой компании
+Received,Получено
+Received Time,Время получения
+Recommendation,Рекомендация
+Recommendation — what you are asking them to do,Рекомендация — ваши указания/пожелания для принимающего смену
+Recommended Range,Рекомендуемый диапазон
+Record Alerts From,Записывать предупреждения из
+Record Consumables,Регистрация расходных материалов
+Record Intake & Output,Учет прихода и расхода жидкости
+Record Triage,Регистрация сортировки
+Record Vital Signs,Записать показатели жизнедеятельности
+Record Vitals,Записать основные показатели
+Record a therapy session,Записать сеанс терапии
+"Record against a Medication Class to cover every medication in that class, and every class under it",Запись для класса лекарственных средств распространяется на все препараты в этом классе и на все его подклассы
+Record an encounter,Записать прием пациента
+Record an observation,Записать наблюдение
+Record vital signs,Записать показатели жизнедеятельности
+Record {0},Запись {0}
+Recorded,Записано
+Recorded At,Время записи
+Recorded By,Кто записал
+Recorded On,Дата записи
+Records,Записи
+Records & History,Записи и история
+Rectal,Ректально
+Ref DocName,Имя связанного документа
+Ref DocType,Тип связанного документа
+Refer,Направить
+Refer Patient,Направить пациента
+Reference,Справка / Ссылка
+Reference Child,Связанная дочерняя запись
+Reference Doc,Связанный документ
+Reference DocType,Связанный тип документа
+Reference Docname,Имя связанного документа
+Reference Document Type,Тип связанного документа
+Reference Name,Связанное имя
+Reference Owner,Владелец связанной записи
+Reference Posting Date,Дата публикации связанной записи
+Reference Ranges,Референсные интервалы
+Reference Sales Invoice,Связанный счет на оплату
+Reference Text,Текст примечания к интервалу
+Reference Type,Тип референса
+Reference URL,Ссылка на справочный ресурс
+Reference Visits,Связанные визиты
+References,Связанные документы
+Referral,Направление
+Referred to Practitioner,Направлен к врачу / специалисту
+Referring Practitioner,Направивший врач
+Reflex Order,Рефлекторное / автоматическое назначение тестов
+Reflexes,Рефлексы
+Refused,Отказ пациента
+Register,Зарегистрироваться
+Register a patient,Зарегистрировать пациента
+Register an emergency arrival,Зарегистрировать экстренное поступление
+Registered,Зарегистрирован
+Registration Fee,Регистрационный взнос / плата за регистрацию
+Registration Fee cannot be negative or zero,Плата за регистрацию не может быть отрицательной или равной нулю
+Registration Item,Услуга регистрации
+Registration Message,Сообщение при регистрации
+Registration Successfully. Thank You!,Регистрация успешно завершена. Спасибо!
+Rehab and Physiotherapy,Реабилитация и физиотерапия
+Rehabilitation,Реабилитация
+Rehabilitation Setup,Настройка модуля реабилитации
+Reject,Отклонить
+Reject All,Отклонить все
+Rejected,Отклонено
+Rejected Amount,Отклоненная сумма
+Rejected Claims Expense Account,Счет расходов по отклоненным искам
+Rejected Claims Expense Account is entered more than once for same company,Счет расходов по отклоненным искам введен более одного раза для одной и той же компании
+Rejected Claims Expense account is not configured for Company {},Счет расходов по отклоненным искам не настроен для компании {}
+Rejected {0} Observation(s),Отклонено наблюдений: {0}
+Rejecting Observations,Отклонение наблюдений
+Relation,Родственная связь
+Remind Before,Напомнить за
+Reminded,Напоминание отправлено
+Reminder Message,Текст напоминания
+Removing Stopped Medication Orders,Удаление отмененных назначений лекарств
+Repeat,Повторять
+Repeat the test,Повторить тест
+Repeat the tests,Повторить тесты
+Replaced,Заменено
+Report Preference,Предпочтительный способ получения отчетов
+Reports,Отчеты
+Request,Запрос
+Request Date,Дата запроса
+Request Details,Детали запроса
+Request Name,Название запроса
+Request Status,Статус запроса
+Request Status Codes.,Коды статуса запроса.
+Requested,Запрошено
+Requested End Time,Запрошенное время окончания
+Requested Start Time,Запрошенное время начала
+Requesting Department,Запрашивающее отделение
+Requesting Practitioner,Запрашивающий врач
+Requesting Practitioner Name,ФИО запрашивающего врача
+Require Result Value,Требовать значение результата
+Reschedule,Перенести
+Reschedule Appointment,Перенести прием
+"Reselect, if the chosen address is edited after save","Выберите повторно, если выбранный адрес был изменен после сохранения"
+"Reselect, if the chosen contact is edited after save","Выберите повторно, если выбранный контакт был изменен после сохранения"
+Resend OTP,Повторно отправить одноразовый пароль (OTP)
+Resistant,Резистентный / Устойчивый
+Respiratory Rate,Частота дыхательных движений (ЧДД)
+Respiratory rate,Частота дыхания
+Respiratory/Pulse Rate,Частота дыхания / Пульс
+Response,Ответ / Реакция
+Response — how the patient responded,Реакция — ответные действия или состояние пациента
+Result,Результат
+Result Component,Компонент результата
+Result Date,Дата результата
+Result Emailed Message,Сообщение об отправке результатов по email
+Result Flag,Флаг результата
+Result Flag Color,Цвет флага результата
+Result Format,Формат результата
+Result Interpretation,Интерпретация результата
+Result Legend,Легенда / пояснения к результату
+Result Legend Print,Печать легенды результата
+Result Options,Варианты результатов
+Result Printed Message,Сообщение при печати результатов
+Result Template,Шаблон результата
+Result Value,Значение результата
+Resume,Возобновить
+Return,Возврат
+Return Consumables To,Вернуть расходные материалы на
+Return Medication To,Вернуть лекарства на
+Review Consumables,Проверить расходные материалы
+Review Date,Дата осмотра / проверки
+Review Details,Детали осмотра / повторного приема
+Review healthcare settings,Проверить настройки здравоохранения
+Review triage levels,Проверить уровни сортировки
+Revoke,Отозвать
+Revoked,Отозван
+Risk Factors,Факторы риска
+Role,Роль
+Route,Путь введения
+Routine,Плановый
+Row #{0} (Drug Prescription),Строка №{0} (Назначение лекарств)
+Row #{0} (Drug Prescription): Drug Code is mandatory,Строка №{0} (Назначение лекарств): код лекарства обязателен
+Row #{0} (Lab Tests): Observation Template or Lab Test Template is mandatory,Строка №{0} (Лабораторные тесты): необходим шаблон наблюдения или шаблон лабораторного теста
+"Row #{0} Item under Insurance Coverage {1}, quantity cannot be more than approved quantity <b>{2}</b>","Строка №{0}, позиция по страховому покрытию {1}: количество не может быть больше утвержденного количества <b>{2}</b>"
+"Row #{0} Item under Insurance Coverage {1}, rate should be equal to approved rate<b>{2}</b>","Строка №{0}, позиция по страховому покрытию {1}: тариф должен соответствовать утвержденному тарифу <b>{2}</b>"
+Row #{0}: Check Out cannot be before Check In,Строка №{0}: время выписки/ухода не может быть раньше времени регистрации/поступления
+Row #{0}: Check Out datetime cannot be less than Check In datetime,Строка №{0}: дата и время выписки/ухода не могут быть раньше даты и времени регистрации/поступления
+Row #{0}: Conversion Factor is mandatory,Строка №{0}: коэффициент пересчета обязателен
+Row #{0}: Document Type {1} is not submittable.,Строка №{0}: тип документа {1} не поддерживает проведение (не является Submittable).
+Row #{0}: Field {1} in Document Type {2} is not a Date / Datetime field.,Строка №{0}: поле {1} в типе документа {2} не является полем даты или даты/времени.
+Row #{0}: No such Field named {1} found in the Document Type {2}.,Строка №{0}: поле с именем {1} не найдено в типе документа {2}.
+Row #{0}: Please enter the result value for {1},"Строка №{0}: пожалуйста, введите значение результата для {1}"
+Row #{0}: Result for Secondary UOM not calculated,Строка №{0}: результат для вторичной единицы измерения не рассчитан
+Row #{0}: items consumed at {1} need Sample Collection Required,"Строка №{0}: для позиций, расходуемых на этапе {1}, требуется включить обязательный забор биоматериала (Sample Collection Required)"
+Row #{0}: {1} has no conversion from {2} to its stock UOM,Строка №{0}: для {1} не настроен пересчет из {2} в складскую единицу измерения
+Row #{0}: {1} is already listed for {2}. List it once with the total quantity.,Строка №{0}: {1} уже указан для {2}. Укажите его один раз с общим количеством.
+Row #{0}: {1} is not a stock item,Строка №{0}: {1} не является складским товаром
+Row #{1} No Approved Insurance Claim found for Journal Entry {0},Строка №{1}: не найдено утвержденного страхового иска для журнальной записи {0}
+Row ID,ID строки
+Row added,Строка добавлена
+Row in Inpatient Medication Order Entry this dose came from,"Строка в назначении лекарств стационара, из которой взята эта доза"
+Row {0}: Cannot create Inpatient Medication Entry against cancelled Inpatient Medication Order {1},Строка {0}: невозможно создать запись о введении лекарства на основании отмененного стационарного назначения {1}
+Row {0}: This Medication Order is already {1},Строка {0}: это назначение лекарств уже имеет статус {1}
+Rows {0} reference stopped medication orders. Do you want to remove them from this draft?,Строки {0} ссылаются на приостановленные назначения лекарств. Вы хотите удалить их из этого черновика?
+Run your emergency department,Организация работы отделения скорой/экстренной помощи
+Run your outpatient clinic,Организация работы амбулатории/поликлиники
+RxNorm,RxNorm
+SBAR,SBAR (техника передачи смены)
+SC,п/к (подкожно)
+SMS Sent,SMS отправлено
+"SMS not sent, please check SMS Settings","SMS не отправлено, пожалуйста, проверьте настройки SMS"
+SNOMED CT,SNOMED CT
+STAT,STAT (немедленно / экстренно)
+Sales Invoice,Счет на оплату (продажа)
+Sales Invoice Item,Позиция счета на оплату
+Sales Invoice Item Amount,Сумма по позиции счета на оплату
+Sales Invoice Posting Date,Дата проведения счета на оплату
+Sales Invoice Reference,Связанный счет на оплату
+Sales Invoice Status,Статус счета на оплату
+Sales Invoice or Patient Encounter is required to create Lab Tests,Для создания лабораторных тестов требуется счет на оплату или прием пациента
+Sales Invoice {0} created,Счет на оплату {0} создан
+Sample,Образец / Биоматериал
+Sample Collection,Забор биоматериала
+Sample Collection Required,Требуется забор биоматериала
+Sample Collection Time,Время забора биоматериала
+Sample Collection {0} has been created,Забор биоматериала {0} создан
+Sample Collection {0} is already submitted,Забор биоматериала {0} уже проведен
+Sample Details,Детали биоматериала
+Sample HTML,HTML-код биоматериала
+Sample ID,ID биоматериала
+Sample Quantity cannot be negative or 0,Количество биоматериала не может быть отрицательным или равным 0
+Sample Status,Статус биоматериала
+Sample Type,Тип биоматериала
+Sample UOM,ЕИ биоматериала
+Samples,Образцы биоматериалов
+Samples can only be collected on a draft Sample Collection,Биоматериал может быть взят только для черновика документа «Забор биоматериала»
+Saturday,Суббота
+Save,Сохранить
+Save Goal,Сохранить цель
+Save Note,Сохранить заметку
+Save Vitals,Сохранить показатели жизнедеятельности
+Scale Max,Макс. значение шкалы
+Scale Maximum,Максимальное значение шкалы
+Scale Min,Мин. значение шкалы
+Scale Minimum,Минимальное значение шкалы
+Scan,Сканировать
+Scan a wristband or type a patient to search,Отсканируйте браслет или введите ФИО пациента для поиска
+Scan wristband or search patient,Отсканируйте браслет или найдите пациента
+Schedule,Расписание
+Schedule Admission,Запланировать госпитализацию
+Schedule Details,Детали расписания
+Schedule Discharge,Запланировать выписку
+Schedule Dose Before (Minutes),Запланировать прием дозы заранее (в минутах)
+Schedule Name,Название расписания
+Scheduled,Запланировано
+Scheduled Billing Time,Запланированное время выставления счета
+Scheduled Time,Запланированное время
+"Schedules for {0} overlaps, do you want to proceed after skipping overlapped slots ?","Расписания для {0} пересекаются. Вы хотите продолжить, пропустив пересекающиеся слоты?"
+Scheduling Patient Admission,Планирование госпитализации пациента
+Scope,Область действия / Объект привязки
+Scope Type,Тип области действия
+Score,Балл / Оценка
+Score Obtained,Полученный балл
+Search,Поиск
+Second Check By,Второй контролирующий (кто проверил)
+Secondary UOM,Вторичная единица измерения
+Secondary UOM Result,Результат во вторичной единице измерения
+Select,Выбрать
+Select All,Выбрать все
+Select Assessment Parameter,Выбрать параметр оценки
+Select Assessment Template,Выбрать шаблон оценки
+Select Bed,Выбрать койку
+Select Days,Выбрать дни
+Select Document Type,Выбрать тип документа
+Select Fields,Выбрать поля
+Select Insurance Policy,Выбрать страховой полис
+Select Patient,Выбрать пациента
+Select Therapy Type,Выбрать тип терапии
+Select a Service Request,Выбрать заявку на медицинскую услугу
+Select a different Patient to merge into,Выберите другого пациента для объединения записей
+Select a type,Выберите тип
+Select an Item Group for the Clinical Procedure Item.,Выберите группу позиций для услуги клинической процедуры.
+Select an item,Выберите позицию
+Select if you want to chose an existing Item,"Отметьте, если хотите выбрать существующий товар / позицию номенклатуры"
+"Select, to make the practitioner searchable with these fields","Активируйте, чтобы сделать врача доступным для поиска по этим полям"
+Selected Fields,Выбранные поля
+Selected service unit type doesn't have any item linked,С выбранным типом медицинского отделения / кабинета не связана ни одна услуга (номенклатурная позиция)
+Sell Medication to Patient,Продать лекарство пациенту
+Selling Price List not found. Please configure a valid Price List in the document.,"Прайс-лист продаж не найден. Пожалуйста, настройте корректный прайс-лист в документе."
+Send,Отправить
+Send SMS,Отправить SMS
+Send to Emergency,Направить в экстренную помощь
+Sending OTP...,Отправка OTP...
+Sensitivity,Чувствительность (антибиотикограмма)
+Sensitivity Test Result,Результат теста на чувствительность
+Sensitivity Toggle,Переключатель чувствительности
+Sequence in Order Group,Порядковый номер в группе назначений
+Series,Серия нумерации
+Service,Медицинская услуга
+Service Definitions,Определения медицинских услуг
+Service Details,Детали медицинской услуги
+Service Request,Заявка на медицинскую услугу
+Service Request Category,Категория заявок на услуги
+Service Request Defaults,Значения по умолчанию для заявок на услуги
+Service Request Reason,Причина заявки на услугу
+Service Request Reason ,Причина заявки на услугу 
+Service Request need to be invoiced before proceeding,Для продолжения необходимо выставить счет по заявке на услугу
+Service Request(s) Created,Заявки на медицинские услуги созданы
+Service Requests,Заявки на медицинские услуги
+Service Template,Шаблон медицинской услуги
+Service Template Type,Тип шаблона медицинской услуги
+Service Type,Тип медицинской услуги
+Service Unit,Медицинское отделение / Кабинет
+Service Unit Capacity,Вместимость медицинского отделения
+Service Unit Name,Название медицинского отделения / кабинета
+Service Unit Name and Company are mandatory to create Healthcare Service Units,Название медицинского отделения и компания обязательны для создания объектов структуры
+Service Unit Not Found,Медицинское отделение / Кабинет не найден
+Service Unit Occupied,Медицинское отделение / Кабинет занят
+Service Unit Tree,Дерево медицинских отделений
+Service Unit Type,Тип медицинского отделения / кабинета
+Service Unit Type Item,Связанная услуга типа медицинского отделения
+"Service Unit {0} cannot perform this observation, it needs a {1}","Медицинское отделение {0} не может выполнить данное наблюдение, требуется {1}"
+Service Unit {0} is already occupied. Please choose a vacant one.,"Медицинское отделение / Кабинет {0} уже занят. Пожалуйста, выберите свободный."
+Service Unit:,Медицинское отделение / Кабинет:
+Sessions,Сеансы
+Sessions Completed,Пройдено сеансов
+Set Disposition,Установить исход обращения / маршрутизацию
+Set a Warehouse to issue the consumables from,Укажите склад для списания расходных материалов
+Set a quantity to 0 to leave an item out.,"Установите количество в 0, чтобы исключить позицию."
+Set at least one goal to start the plan,Для запуска плана установите как минимум одну цель
+Set if you want to create a new Item,"Отметьте, если хотите создать новую номенклатурную позицию"
+Set the Item Code which will be used for billing the Clinical Procedure.,"Укажите код услуги, который будет использоваться для выставления счета за клиническую процедуру."
+Set the Out Patient Consulting Charge for this Practitioner.,Установите стоимость амбулаторной консультации для этого врача.
+Set the Practitioner Schedule you just created. This will be used while booking appointments.,Укажите только что созданное расписание врача. Оно будет использоваться при записи на прием.
+Set up default Accounts for the Healthcare Facility,Настройте счета по умолчанию для медицинского учреждения
+Set up diagnostics,Настройка диагностики
+Set up insurance,Настройка страхования
+Set up your healthcare facility,Настройка вашего медицинского учреждения
+Set when the status is Completed,"Устанавливается, когда статус принимает значение «Выполнено»"
+Sets the number of concurrent appointments allowed,Устанавливает количество одновременно разрешенных записей на прием
+Settle Bed Stock,Расчет и освобождение коечного фонда
+Setup,Настройка
+Severe,Тяжелая
+Severe Pain,Сильная боль
+Severity,Степень тяжести / Критичность
+Shift,Смена
+Shift Handover,Передача смены
+Short Interpretation,Краткая интерпретация
+Shortage Qty,Количество дефицита
+Show All Orders,Показать все назначения
+Show Components,Показать компоненты
+Show Diagnostics Tab on Portal,Показывать вкладку диагностики на портале
+Show Indicator on Report,Показывать индикатор в отчете
+Show Payment Popup,Показывать всплывающее окно оплаты
+Show Payment Prompt in Appointment,Запрашивать оплату при записи на прием
+Show in Portal,Показывать на портале
+Shown to the prescriber when this interaction is detected,Показывается врачу при обнаружении данного лекарственного взаимодействия
+Siblings,Братья / Сестры
+Signature,Подпись
+Single,Холост / Не замужем
+Site,Место введения / Анатомическая область
+Situation,Ситуация
+Situation — why this patient needs attention now,Ситуация — почему этот пациент требует внимания прямо сейчас
+Slots for {0} are not added to the schedule,Слоты для {0} не добавлены в расписание
+Social History,Социальный анамнез
+"Social History Observations define the patient's occupational, personal (e.g., lifestyle), social, familial, and environmental history and health risk factors that may impact the patient's health.","Наблюдения социального анамнеза определяют профессиональную, личную (например, образ жизни), социальную, семейную и экологическую историю пациента, а также факторы риска, которые могут повлиять на его здоровье."
+Some selected medication rows are no longer Pending. Please refresh the document and try again.,"Некоторые выбранные строки лекарств больше не находятся в статусе ожидания. Пожалуйста, обновите документ и попробуйте снова."
+Some selected medication rows do not belong to this order.,Некоторые выбранные строки лекарств не принадлежат этому назначению.
+Soon,Скоро
+Source,Источник
+Source Doc,Документ-источник
+Source Document Type,Тип документа-источника
+Source Name,Имя источника
+SpO2,SpO2
+Specimen,Образец / Биоматериал
+Specimen Type,Тип биоматериала
+Specimen: once per container. Sample Collection: once per draw. Items shared by tests are counted once.,"Биоматериал: один раз на контейнер. Забор биоматериала: один раз на процедуру. Позиции, общие для тестов, учитываются один раз."
+Spouse,Супруг / Супруга
+Staff Role,Роль сотрудника
+Standard Document Types,Стандартные типы документов
+Standard Selling Rate should be greater than zero.,Стандартная цена продажи должна быть больше нуля.
+Start,Начать
+Start Care Plan,Запустить план ухода
+Start Date,Дата начала
+Start Date should be before End Date,Дата начала должна быть раньше даты окончания
+Start Time,Время начала
+Started,Начат
+Started By,Кем начат
+Started On,Дата и время начала
+Started by {0},Начат пользователем {0}
+State,Область / Штат
+Status,Статус
+Steps,Шаги / Этапы
+Steps Table,Таблица этапов упражнения
+Stock Consumption,Расход запасов / Списание материалов
+Stock Details,Данные о запасах / Складские детали
+Stock Entry,Складское перемещение / Операция с запасами
+Stock Entry {0} created,Операция с запасами {0} создана
+Stock Entry {0} created and ,Операция с запасами {0} создана и 
+Stock Qty,Складское количество
+Stock UOM,Складская единица измерения
+Stock quantity to start the Procedure is not available in the Warehouse {0}. Do you want to record a Stock Entry?,Складской запас для начала процедуры отсутствует на складе {0}. Хотите оформить складскую операцию (Stock Entry)?
+Stool,Стул / Кал
+Stop,Остановить
+Stop Medication Order,Отменить / остановить назначение лекарств
+Stop Reason,Причина отмены
+Stop Reason is mandatory.,Причина отмены обязательна к заполнению.
+Stopped,Приостановлено / Отменено
+Stopping Medication Orders,Отмена назначений лекарственных средств
+Strength,Дозировка / Концентрация
+Strength UOM,ЕИ дозировки
+Subject,Тема / Предмет
+Sublingual,Сублингвально (под язык)
+Submit,Провести
+Submit Orders on Save,Проводить назначения при сохранении
+Submitted,Проведено
+Submitted Date,Дата проведения
+"Subsequent to being Final, the observation has been modified subsequent. This includes updates/new information and corrections.","После присвоения статуса «Окончательно» в наблюдение были внесены последующие изменения. Это включает обновления, новую информацию и исправления."
+"Subsequent to being Final, the observation has been modified to correct an error in the test result.",После присвоения статуса «Окончательно» наблюдение было изменено для исправления ошибки в результате теста.
+Substance,Вещество / Аллерген
+Substance Type,Тип вещества
+Substance Type and Substance are mandatory for a medication allergen,Тип вещества и само вещество обязательны для лекарственного аллергена
+Success,Успешно
+Sunday,Воскресенье
+Supplier,Поставщик
+Surgery and Nursing,Хирургия и сестринское дело
+Surgical History,Хирургический анамнез
+Surgical history,Хирургический анамнез
+Survey,Опрос / Анкетирование
+Susceptible,Чувствительный
+Symptoms,Симптомы
+Sync,Синхронизировать
+Syncing Documents ...,Синхронизация документов...
+System,Система классификации
+System Manager,Системный менеджер
+System URI,URI системы
+"System will validate if a document of this type is created and linked before completing the Nursing Task - for example, Vital Signs if the task is supposed to capture the vitals of the Patient","Система проверит, создан ли и привязан ли документ этого типа перед завершением сестринской задачи — например, «Показатели жизнедеятельности», если задача предполагает фиксацию основных показателей пациента"
+Systolic,Систолическое (давление)
+Target,Цель / Целевой показатель
+Target Reassessment (Minutes),Целевое время повторной оценки (в минутах)
+Targetted,Целевой / Запланированный
+Task,Задача
+Task Details,Детали задачи
+Task DocType,Тип документа задачи
+Task Doctype,Тип документа задачи
+Task Document Name,Имя документа задачи
+Task Duration,Длительность задачи
+Task End Time,Время окончания задачи
+Task Resolution,Резолюция / Результат выполнения задачи
+Task Schedule,Расписание задач
+Task Start Time,Время начала задачи
+Task updated,Задача обновлена
+Tasks,Задачи
+Tele,Удаленно / Телемедицина
+Temperature,Температура
+Template,Шаблон
+Template Details,Детали шаблона
+Template DocName,Имя документа шаблона
+Template DocType,Тип документа шаблона
+Template Name,Название шаблона
+Terminology,Терминология / Справочники
+Terms,Условия
+Terms and Conditions,Правила и условия
+Terms and Conditions Details,Подробные правила и условия
+Territory,Территория
+Test,Тест / Исследование
+Test :,Тест :
+Test Created,Тест создан
+Test Group,Группа тестов
+Test Name,Название теста
+Test Template,Шаблон теста
+Tests,Тесты
+Text,Текст
+That goal is not on this plan,Эта цель отсутствует в данном плане
+The Stock Entry that issued the consumables cannot be changed,"Складской документ, списавший расходные материалы, изменить нельзя"
+The activity described by the request has been fully performed. No further activity will occur.,"Действие, описанное в запросе, полностью выполнено. Никаких дальнейших действий производиться не будет."
+"The acuity levels, with their priority and colour, used to sort patients in the emergency queue.","Уровни тяжести состояния пациента (с указанием их приоритета и цвета), используемые для сортировки пациентов в очереди экстренного приема."
+"The allergen as a clinician would name it, for example Penicillin, Peanut, Latex","Аллерген в том виде, в каком его назвал бы врач, например: Пенициллин, Арахис, Латекс"
+"The authoring/source system does not know which of the status values currently applies for this observation. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.","Система-источник/автор не имеет данных о том, какой из статусов применим к этому наблюдению в данный момент. Примечание: это понятие не должно использоваться в значении «другое» — предполагается, что применим один из перечисленных статусов, но системе-источнику неизвестно, какой именно."
+"The authoring/source system does not know which of the status values currently applies for this request. Note: This concept is not to be used for 'other' - one of the listed statuses is presumed to apply, but the authoring/source system does not know which.","Система-источник/автор не имеет данных о том, какой из статусов применим к этому запросу в данный момент. Примечание: это понятие не должно использоваться в значении «другое» — предполагается, что применим один из перечисленных статусов, но системе-источнику неизвестно, какой именно."
+The bed this patient occupies has no warehouse to issue medication from,"Для койки, которую занимает этот пациент, не настроен склад для списания лекарств"
+The consumables were issued in {0} and can no longer be changed,Расходные материалы были списаны в документе {0} и больше не могут быть изменены
+The item referenced by {0} - {1} is already invoiced,"Для позиции, на которую ссылается {0} - {1}, счет уже выставлен"
+"The kind of visit, such as a consultation or follow-up, with its duration and charges.","Тип визита, например первичная консультация или повторный прием, с указанием его длительности и стоимости."
+The lifecycle status of an artifact.,Статус жизненного цикла артефакта.
+The number of free follow ups (Patient Encounters in valid days) allowed,"Количество бесплатных повторных приемов (в течение установленного периода действия), разрешенных пациенту"
+The nurse taking over; they accept the handover,Принимающая медсестра; она подтверждает прием смены
+The nurse who first took the patient over,"Медсестра, которая первой приняла пациента"
+"The observation has been withdrawn following previous final release. This electronic record should never have existed, though it is possible that real-world decisions were based on it. (If real-world activity has occurred, the status should be 'cancelled' rather than 'entered-in-error'.).","Наблюдение было отозвано после его окончательной публикации. Электронной записи не должно было существовать, хотя на ее основе могли приниматься клинические решения. (Если действия на практике уже были совершены, статус должен быть «Отменено», а не «Ошибочный ввод»)."
+The observation is complete and there are no further actions needed.),"Наблюдение завершено, дальнейших действий не требуется.)"
+The observation is unavailable because the measurement was not started or not completed (also sometimes called 'aborted').,"Наблюдение недоступно, так как измерение не было начато или не было завершено (также называется «прерванным»)."
+The optimal range for best therapeutic outcomes for a specimen taken immediately after administration.,"Оптимальный диапазон для достижения наилучшего терапевтического эффекта для образца, взятого сразу после введения препарата."
+The optimal range for best therapeutic outcomes for a specimen taken immediately before administration.,"Оптимальный диапазон для достижения наилучшего терапевтического эффекта для образца, взятого непосредственно перед введением препарата."
+The optimal range for best therapeutic outcomes.,Оптимальный диапазон для достижения наилучшего терапевтического эффекта.
+"The problem, symptom or concern this entry is about","Проблема, симптом или жалоба, к которой относится эта запись"
+The quantity is in this unit; it needs a conversion on the Item unless it is the stock unit,"Количество указано в этой единице измерения; для нее необходимо настроить коэффициент пересчета в карточке товара, если она не является базовой складской единицей"
+The range at which treatment would/should be considered.,"Диапазон значений, при котором следует рассмотреть возможность назначения лечения."
+The range that is recommended by a relevant professional body.,"Диапазон, рекомендованный профильной профессиональной организацией."
+The request (and any implicit authorization to act) has been temporarily withdrawn but is expected to resume in the future.,"Запрос (и любое подразумеваемое разрешение на действия) временно отозван, но ожидается его возобновление в будущем."
+The request (and any implicit authorization to act) has been terminated prior to the known full completion of the intended actions. No further activity should occur.,Запрос (и любое подразумеваемое разрешение на действия) был прекращен до полного завершения запланированных мероприятий. Дальнейшие действия производиться не должны.
+The request has been created but is not yet complete or ready for action.,"Запрос создан, но еще не завершен или не готов к исполнению."
+The request has been withdrawn before any administrations have occurred,"Запрос был отозван до того, как было выполнено какое-либо введение препарата"
+The request has normal priority.,Запрос имеет стандартный приоритет.
+"The request is 'actionable', but not all actions that are implied by it have occurred yet.","Запрос готов к исполнению («actionable»), но не все вытекающие из него действия еще были совершены."
+The request is a suggestion made by someone/something that does not have an intention to ensure it occurs and without providing an authorization to act.,"Запрос представляет собой рекомендацию, сделанную кем-то или чем-то без обязательства по ее исполнению и без предоставления официального разрешения на действия."
+The request is in force and ready to be acted upon.,Запрос имеет законную силу и готов к исполнению.
+The request is no longer active and the subject should no longer be taking the medication.,"Запрос больше не активен, и пациент больше не должен принимать данный препарат."
+"The request is not yet 'actionable', e.g. it is a work in progress, requires sign-off, verification or needs to be run through decision support process.","Запрос еще не готов к исполнению; например, он находится в процессе разработки, требует утверждения, проверки или прохождения через систему поддержки принятия решений."
+"The request represents a component or option for a RequestOrchestration that establishes timing, conditionality and/or other constraints among a set of requests.","Запрос представляет собой компонент или параметр для оркестрации запросов (RequestOrchestration), определяющий сроки, условия и/или другие ограничения для группы связанных запросов."
+The request represents a legally binding instruction authored by a Patient or RelatedPerson.,"Запрос представляет собой юридически обязывающее распоряжение, составленное пациентом или связанным с ним лицом."
+The request represents a request/demand and authorization for action by the requestor.,Запрос представляет собой требование/распоряжение и разрешение на действия со стороны запрашивающего лица.
+The request represents an automatically generated supplemental authorization for action based on a parent authorization together with initial results of the action taken against that parent authorization.,"Запрос представляет собой автоматически сгенерированное дополнительное разрешение на действия, основанное на родительском назначении и первичных результатах выполнения этого родительского назначения."
+The request represents an intention to ensure something occurs without providing an authorization for others to act.,Запрос отражает намерение обеспечить выполнение действия без предоставления права совершать эти действия другим лицам.
+The request represents an original authorization for action.,Запрос представляет собой исходное разрешение на совершение действий.
+The request represents the view of an authorization instantiated by a fulfilling system representing the details of the fulfiller's intention to act upon a submitted order.,"Запрос представляет собой форму назначения, созданную в исполняющей системе и содержащую подробную информацию о намерении исполнителя обработать поступивший заказ."
+The request should be actioned as soon as possible - higher priority than urgent.,"Запрос должен быть обработан как можно быстрее — приоритет выше, чем у срочного."
+The request should be actioned immediately - highest possible priority. E.g. an emergency.,"Запрос должен быть исполнен немедленно — максимально возможный приоритет (например, экстренная помощь)."
+The request should be actioned promptly - higher priority than routine.,"Запрос должен быть обработан оперативно — приоритет выше, чем у планового."
+"The request was recorded against the wrong patient or for some reason should not have been recorded (e.g. wrong medication, wrong dose, etc.). Some of the actions that are implied by the medication request may have occurred. For example, the medication may have been dispensed and the patient may have taken some of the medication.","Запрос был ошибочно записан не на того пациента или по какой-то причине не должен был регистрироваться (например, неверный препарат, неверная доза и т. д.). Часть действий, вытекающих из этого назначения, могла уже произойти. Например, лекарственное средство могло быть выдано, и пациент мог успеть принять его часть."
+"The results of observations generated by laboratories. Laboratory results are typically generated by laboratories providing analytic services in areas such as chemistry, hematology, serology, histology, cytology, anatomic pathology (including digital pathology), microbiology, and/or virology. These observations are based on analysis of specimens obtained from the patient and submitted to the laboratory.","Результаты наблюдений, полученные в лабораториях. Лабораторные результаты обычно формируются лабораториями, предоставляющими аналитические услуги в таких областях, как биохимия, гематология, серология, гистология, цитология, анатомическая патология (включая цифровую патологию), микробиология и/или вирусология. Данные наблюдения основаны на анализе биоматериалов, взятых у пациента и направленных в лабораторию."
+The role responsible for performing the medication request,"Роль, ответственная за выполнение назначения лекарственных средств"
+The role responsible for performing the service,"Роль, ответственная за выполнение медицинской услуги"
+The selected Clinical Procedure Template does not have any consumables configured.,В выбранном шаблоне клинической процедуры не настроены расходные материалы.
+The selected Service Unit <strong>{0}</strong> is already occupied. Please choose a vacant Service Unit.,"Выбранное медицинское отделение / кабинет <strong>{0}</strong> уже занято. Пожалуйста, выберите свободное."
+The services a payor covers and the share it pays.,"Услуги, покрываемые плательщиком/страховой компанией, и доля ее участия в оплате."
+The specimens collected from a patient for the ordered investigations.,"Биоматериалы, взятые у пациента для назначенных исследований."
+The therapies and number of sessions planned for a patient.,"Процедуры терапии и количество сеансов, запланированных для пациента."
+The time duration before or after the event on which the Nursing Task is to be performed. The Nursing Task start time will be set based on this.,"Продолжительность времени до или после события, в течение которого должна быть выполнена сестринская задача. Время начала выполнения сестринской задачи будет установлено на основе этого параметра."
+The time slots in which a practitioner accepts appointments.,"Временные интервалы (слоты), в которые врач ведет прием пациентов."
+Therapeutic Desired Level,Целевой терапевтический уровень
+Therapies,Процедуры терапии
+Therapy,Терапия
+Therapy For,Терапия для
+Therapy Plan,План терапии
+Therapy Plan Detail,Детали плана терапии
+Therapy Plan Details,Подробности плана терапии
+Therapy Plan Required,Требуется план терапии
+Therapy Plan Template,Шаблон плана терапии
+Therapy Plan Template Detail,Детали шаблона плана терапии
+Therapy Plan is required to create Therapy Session,Для создания сеанса терапии необходим план терапии
+Therapy Plan {0} created successfully.,План терапии {0} успешно создан.
+Therapy Plans,Планы терапии
+Therapy Session,Сеанс терапии
+Therapy Session Charges: {0},Стоимость сеанса терапии: {0}
+Therapy Session is already created,Сеанс терапии уже создан
+Therapy Session overlaps with {0},Сеанс терапии пересекается по времени с {0}
+Therapy Session {0} already created from service request {1},Сеанс терапии {0} уже создан на основании заявки на услугу {1}
+Therapy Sessions,Сеансы терапии
+Therapy Sessions Overlapping,Пересечение сеансов терапии
+Therapy Type,Тип терапии
+Therapy Types,Типы терапии
+There are Orders yet to be carried out<b> {0},Остались невыполненные назначения:<b> {0}
+There is no medication left at this bed to sell,У этой койки не осталось медикаментов для продажи
+There is no patient to merge,Нет пациента для объединения
+There is nothing left at this bed,У этой койки ничего не осталось
+These options will be available for selection in Observation. No need to add a blank space before the first option,Эти варианты будут доступны для выбора в документе наблюдения. Перед первым вариантом не нужно добавлять пробел
+These service units have no warehouse to transfer medication to: {0},Для данных медицинских отделений / кабинетов не настроен склад для перемещения лекарств: {0}
+This action cannot be undone.,Это действие нельзя отменить.
+This admission already has an active care plan: {0},Для этой госпитализации уже есть активный план ухода: {0}
+This error can be due to invalid formula.,Эта ошибка может быть вызвана неверной формулой.
+This handover was given to {0},Эта смена была передана сотруднику {0}
+This interaction is already recorded in {0},Данное лекарственное взаимодействие уже зафиксировано в {0}
+This is a root healthcare service unit and cannot be edited.,"Это корневой элемент структуры медицинского учреждения, его нельзя редактировать."
+This is an initial or interim observation: data may be incomplete or unverified.,Это первоначальное или промежуточное наблюдение: данные могут быть неполными или непроверенными.
+This is based on transactions against this Healthcare Practitioner.,Данные основаны на транзакциях по этому медицинскому специалисту.
+This is based on transactions against this Patient. See timeline below for details,Данные основаны на транзакциях по этому пациенту. Подробности смотрите на временной шкале ниже
+This method is only meant for developer mode,Этот метод предназначен только для режима разработчика
+"This request should never have existed and should be considered 'void'. (It is possible that real-world decisions were based on it. If real-world activity has occurred, the status should be 'revoked' rather than 'entered-in-error'.).","Этого запроса не должно было существовать, он должен считаться аннулированным («void»). (Возможно, на его основе принимались реальные решения. Если действия на практике уже были совершены, статус должен быть «Отозван», а не «Ошибочный ввод»)."
+This value is updated in the Default Sales Price List.,Это значение обновляется в Прайс-листе продаж по умолчанию.
+Thursday,Четверг
+Tick New Container when this collect used a new tube or draw instead of one counted earlier.,"Отметьте «Новый контейнер», если при этом заборе использовалась новая пробирка или инструмент вместо учтенных ранее."
+Tick if the test is run again. Its consumables are issued again when the new result is approved.,"Отметьте, если тест запускается повторно. Расходные материалы для него будут списаны снова, когда будет утвержден новый результат."
+Tick if the tests are run again. Their consumables are issued again when the new results are approved.,"Отметьте, если тесты запускаются повторно. Расходные материалы для них будут списаны снова, когда будут утверждены новые результаты."
+Time,Время
+Time Off,Отгул
+Time Offset,Смещение по времени
+Time Slots,Временные слоты
+Time of Approval,Время утверждения
+Time of Result,Время получения результата
+Time period (Valid number of days) for free consultations,Период времени (количество дней действия) для бесплатных консультаций
+"Time slot skiped, the slot {0} to {1} overlap exisiting slot {2} to {3}",Временной слот пропущен: слот с {0} по {1} пересекается с существующим слотом с {2} по {3}
+Time slots added,Временные слоты добавлены
+Title,Заголовок
+To,По
+To Admit,К госпитализации
+To Age Type,До типа возраста
+To Date,По дату
+To Datetime,По дату/время
+To Discharge,К выписке
+To Duration,По длительность
+To Issue,К выдаче
+To Shift,На смену
+To Time,По время
+To enable this feature need Payments App,Для включения этой функции требуется приложение Payments App
+Tobacco Consumption (Past),Употребление табака (в прошлом)
+Tobacco Consumption (Present),Употребление табака (в настоящее время)
+Tobacco past use,Употребление табака в прошлом
+Tobacco use,Употребление табака
+Today,Сегодня
+Tongue,Язык
+Top,Вверху
+Topical,Местное (наружное)
+Total,Итого
+Total Amount,Итоговая сумма
+Total Counts Completed,Всего выполнено повторений
+Total Counts Targeted,Всего запланировано повторений
+Total Coverage Amount Invoiced,Итоговая сумма покрытия по счету
+Total Dispensable Quantity,Общее количество к выдаче
+Total IP Records,Всего карт стационара
+Total Insurance Claim Amount,Общая сумма страхового требования
+Total Orders,Всего назначений
+Total Patients,Всего пациентов
+Total Patients Admitted,Всего госпитализировано пациентов
+Total Qty Invoiced,Общее выставленное количество
+Total Score,Общий балл
+Total Score Obtained,Всего набрано баллов
+Total Sessions,Всего сеансов
+Total Sessions Completed,Всего завершено сеансов
+Total Sessions to Bill,Всего сеансов к оплате
+Total Therapy Sessions: ,Всего сеансов терапии: 
+Traceback,След ошибки (Traceback)
+Training,Обучение
+Transactions,Транзакции
+Transfer,Перевод
+Transfer Bed,Перевести на другую койку
+Transfer Note,Заметка о переводе
+Transfer Qty,Переведенное количество
+"Transfer medication to the warehouse of the bed the patient occupies, and issue it when a dose is administered. A warehouse is created for every inpatient bed that does not have one","Перемещать лекарственные средства на склад койки, которую занимает пациент, и списывать их при введении дозы. Склад создается для каждой больничной койки стационара, если он отсутствует"
+Transferred,Переведен
+Transferred For Procedure,Переведен для проведения процедуры
+Travel,Командировка / Поездка
+Treatment Counselling,Консультирование по вопросам лечения
+Treatment Counselling Required for IP,Требуется консультация по лечению для стационара
+Treatment Done,Проведенное лечение
+Treatment Plan Template,Шаблон плана лечения
+Treatment Plan Template Item,Элемент шаблона плана лечения
+Treatment Plan Template Items,Элементы шаблона плана лечения
+Treatment Plan Template Practitioner,Врач в шаблоне плана лечения
+Treatment Range,Диапазон лечения
+Tree Details,Сведения об иерархии (дереве)
+Tree Type,Тип дерева
+Triage,Сортировка (Триаж)
+Triage Date and Time,Дата и время медицинской сортировки
+Triage Level,Уровень сортировки (триажа)
+Triage Practitioner,Специалист по медицинской сортировке
+Triage Queue,Очередь на сортировку
+Triaged,Сортировка пройдена
+Tuesday,Вторник
+Type,Тип
+Type of the new Service Unit,Тип нового медицинского отделения (сервисной единицы)
+UOM,Ед. изм.
+UOM Conversion in Hours,Коэффициент пересчета ед. изм. в часы
+URI,URI
+URL,URL
+Unavailable,Недоступно
+Unavailable block for a practitioner must overlap at least partially with an existing Availability or Practitioner Schedule,Блок недоступности практикующего врача должен хотя бы частично пересекаться с существующим графиком доступности или расписанием врача
+Unbilled Services,Неоплаченные услуги
+"Uncheck for a record that exists only as an ingredient of a combination. It stays available for allergy and interaction checking, but cannot be prescribed or linked to an Item","Снимите флажок для записей, которые существуют только как ингредиент комбинированного препарата. Препарат останется доступен для проверки на аллергию и лекарственное взаимодействие, но его нельзя будет выписать в рецепте или связать с товарной позицией"
+Underline,Подчеркивание
+Underweight,Дефицит массы тела
+Unidentified Patient,Неопознанный пациент
+Unknown,Неизвестно
+Unsatisfactory,Неудовлетворительно
+Unscheduled,Внепланово
+Unselect All,Снять выделение со всех
+Update,Обновить
+Update Claim Status,Обновить статус требования
+Update Schedule,Обновить расписание
+Update Status,Обновить статус
+Update Stock,Обновить остатки на складе
+Urgent,Срочно
+Urine,Моча
+Use Serial / Batch fields,Использовать поля серийных номеров / серий
+Use for an unidentified patient (e.g. unconscious arrival). A provisional Patient is created from this.,"Используйте для неопознанного пациента (например, доставленного без сознания). На основании этого создается предварительная карточка пациента."
+User,Пользователь
+User ID,ID пользователя
+User exists with Email {},Пользователь с Email {} уже существует
+User {0} does not exist,Пользователь {0} не существует
+User {0} is already assigned to Healthcare Practitioner {1},Пользователь {0} уже назначен медицинскому работнику {1}
+User {0} is disabled,Пользователь {0} отключен
+Using ICD-[x] with HL7 Standards. https://terminology.hl7.org/ICD.html,Использование МКБ-[x] со стандартами HL7. https://terminology.hl7.org/ICD.html
+Using LOINC with HL7 Standards. https://terminology.hl7.org/LOINC.html,Использование LOINC со стандартами HL7. https://terminology.hl7.org/LOINC.html
+Using RxNorm with HL7 Standards. https://terminology.hl7.org/RxNorm.html,Использование RxNorm со стандартами HL7. https://terminology.hl7.org/RxNorm.html
+Using SNOMED CT with HL7 Standards. https://terminology.hl7.org/SNOMEDCT.html\n\t\t\t\tSee also the SNOMED CT Usage Summary (link below) which summarizes the use of SNOMED CT in the base FHIR Specification.\n\t\t\t\thttps://www.hl7.org/fhir/snomedct-usage.html,"Использование SNOMED CT со стандартами HL7. https://terminology.hl7.org/SNOMEDCT.html\n\t\t\t\tСм. также сводную информацию об использовании SNOMED CT (ссылка ниже), которая кратко описывает применение SNOMED CT в базовой спецификации FHIR.\n\t\t\t\thttps://www.hl7.org/fhir/snomedct-usage.html"
+Using UCUM with HL7 Standards. https://terminology.hl7.org/UCUM.html,Использование UCUM со стандартами HL7. https://terminology.hl7.org/UCUM.html
+Vacant,Свободно
+Valid From,Действительно с
+Valid Number of Days,Срок действия (дней)
+Valid Till,Действительно до
+Validate Nursing Checklists,Проверять сестринские чек-листы
+Validates all mandatory tasks in nursing checklist to be Completed before a Patient transactional event.,Проверяет выполнение всех обязательных задач в сестринском чек-листе перед проведением транзакционного события пациента.
+"Validates all mandatory tasks in nursing checklist to be Completed before a Patient transactional event. For example, if any of the tasks as part of the Discharge Checklist is not in status Completed, system will alert the user while trying to Discharge the Patient from inpatient facility","Проверяет выполнение всех обязательных задач в сестринском чек-листе перед проведением транзакционного события пациента. Например, если какая-либо из задач в рамках выписного чек-листа не имеет статуса «Выполнено», система выдаст предупреждение пользователю при попытке оформить выписку пациента из стационара."
+Validation Error,Ошибка проверки (валидации)
+Validity,Срок действия
+Value,Значение
+Value Set,Набор значений
+Values expected for a normal member of the relevant control population being measured. Typically each results producer such as a laboratory has specific normal ranges and they are usually defined as within two standard deviations from the mean and account for 95.45% of this population.,"Значения, ожидаемые для здорового представителя соответствующей контрольной популяции. Обычно у каждого учреждения, выдающего результаты (например, у лаборатории), есть свои референсные значения, которые чаще всего определяются в пределах двух стандартных отклонений от среднего и охватывают 95,45% данной популяции."
+Verification Failed,Проверка не удалась
+Verified,Проверено
+Verify ABHA,Проверить ABHA
+Verify ABHA Number,Проверить номер ABHA
+Version,Версия
+Very Coated,Сильный налет
+Very Hyper,Значительно повышены (гиперрефлексия)
+Video Conferencing disabled for group consultations,Видеоконференцсвязь отключена для групповых консультаций
+"Video conferencing enabled for {}, \t\t\t\t\t\t\t\t\t\t\tplease link {} or configure Default Google Calendar in {}","Видеоконференцсвязь включена для {}, свяжите {} или настройте Google Календарь по умолчанию в {}"
+View,Посмотреть
+View Lab Tests,Посмотреть лабораторные анализы
+Visits Completed,Посещений выполнено
+Vital Signs,Основные показатели состояния (Жизненные показатели)
+Vitals,Жизненные показатели
+Vitals & Pain,Жизненные показатели и боль
+Volume,Объем
+Volume must be greater than zero,Объем должен быть больше нуля
+Waiting for you,Ожидает вас
+Waiting for {0} to accept before this patient can be handed on again,"Ожидание подтверждения от {0}, прежде чем этого пациента можно будет передать снова"
+Walk-in,Самообращение
+Warehouse,Склад
+Warehouse from where medication stock should be consumed,"Склад, с которого должны списываться запасы лекарственных средств"
+Warn,Предупреждать
+Warning,Предупреждение
+Warning!,Предупреждение!
+Website,Веб-сайт
+Wednesday,Среда
+Week,Неделя
+Weekly,Еженедельно
+Weight (In Kilogram),Вес (в килограммах)
+"What a prescription is checked against. Point at a Medication Class to cover every medication in that class, and every class under it","То, по чему проверяется рецепт. Укажите класс лекарственных средств, чтобы охватить все препараты в этом классе и все подчиненные ему классы"
+What are you aiming for?,К какому результату вы стремитесь? (Цели)
+What the incoming nurse needs to know,Что необходимо знать принимающей смену медсестре (Анамнез / Контекст)
+What was done,Что было сделано
+What was observed,Что было обнаружено (объективные данные)
+What you are asking them to do,Рекомендации / Ваши указания для принимающего смену
+What you think is going on,Предполагаемый диагноз / Оценка ситуации
+When,Когда
+Where the observation is performed,Место проведения исследования/наблюдения
+"While booking tele-consultation appointments via Google Meet, this Google Calendar will be used. You can also configure separate Google Calender for each Practitioner if required",Этот Google Календарь будет использоваться при бронировании приемов для телеконсультаций через Google Meet. При необходимости вы также можете настроить отдельный Google Календарь для каждого медицинского работника
+Why this patient needs attention now,"Причина, по которой пациент требует немедленного внимания (Текущая ситуация)"
+Why was this dose {0}?,Почему эта доза была {0}?
+Widow,Вдова / Вдовец
+Will be serially suffixed to maintain uniqueness. Example: 'Ward' will be named as 'Ward-####',Будет добавлен порядковый суффикс для сохранения уникальности. Пример: «Палата» будет переименована в «Палата-####»
+Will be set as the default Code System selected in the Codification Table,"Будет установлено в качестве системы кодирования по умолчанию, выбранной в таблице кодификации"
+Worklist,Рабочий список (Задачи)
+Worksheet & Legend,Рабочий лист и условные обозначения
+Worksheet Instructions,Инструкции к рабочему листу
+Worksheet Print,Печать рабочего листа
+Write the goal first,Сначала укажите цель
+Write the note before saving,Напишите заметку перед сохранением
+Written,Написано
+Year(s),Лет
+Yearly,Ежегодно
+Years,Лет
+Years(s),Лет
+Yes,Да
+Yesterday,Вчера
+You are about to discharge,Вы собираетесь оформить выписку
+You are not linked to any patient. Please contact the administration.,"Вы не связаны ни с одной карточкой пациента. Пожалуйста, обратитесь к администрации."
+"You can also set the Medical Department for the template. After saving the document, an Item will automatically be created for billing this Clinical Procedure. You can then use this template while creating Clinical Procedures for Patients. Templates save you from filling up redundant data every single time. You can also create templates for other operations like Lab Tests, Therapy Sessions, etc.","Вы также можете указать медицинское отделение для данного шаблона. После сохранения документа автоматически создастся номенклатурная позиция (услуга) для выставления счетов за эту клиническую процедуру. Затем вы сможете использовать этот шаблон при назначении клинических процедур пациентам. Шаблоны избавляют вас от необходимости каждый раз вводить одни и те же данные. Кроме того, можно создавать шаблоны для других видов деятельности: лабораторных анализов, сеансов терапии и т. д."
+"You can configure default Items for billing consultation charges, procedure consumption items and inpatient visits","Вы можете настроить номенклатурные позиции по умолчанию для выставления счетов за консультации, расходные материалы для процедур и визиты в стационар"
+"You can create a service item for Inpatient Visit Charge and set it here. Similarly, you can set up other Healthcare Service Items for billing in this section. Click",Вы можете создать услугу «Плата за пребывание в стационаре» и указать её здесь. Аналогичным образом в этом разделе настраиваются другие медицинские услуги для выставления счетов. Нажмите
+You can only cancel Insurance Coverage with Status {},Вы можете отменить страховое покрытие только со статусом {}
+You cannot Cancel Service Request in {} status,Вы не можете отменить направление на услугу (сервисный запрос) в статусе {}
+You cannot add '{0}' because it already contains {1} levels of nested components. The maximum allowed depth is {2}.,"Вы не можете добавить «{0}», так как элемент уже содержит {1} уровней вложенности компонентов. Максимально допустимая глубина: {2}."
+You cannot book an appointment for {0},Вы не можете записаться на прием к {0}
+You cannot provide more than 2 options for Boolean result,Вы не можете указать более 2 вариантов для логического (Boolean) результата
+You need to be logged in to access this page,Для доступа к этой странице необходимо войти в систему
+Your Shortcuts,Ваши быстрые клавиши / ярлыки
+ZIP Code,Почтовый индекс
+free visits,бесплатные визиты
+last Name,фамилия
+last {0} hours,последние {0} ч.
+lft,lft
+mL,мл
+old_parent,old_parent
+on {0},в {0}
+pCLUCUMOCD,pCLUCUMOCD
+rgt,rgt
+slots available for booking,слотов доступно для бронирования
+the patient is not in a bed,пациент не привязан к койке
+to know more,чтобы узнать больше
+validate_nursing_checklists,validate_nursing_checklists
+{0},{0}
+{0} - {1},{0} - {1}
+{0} Fields,Поля {0}
+{0} Service Units created,Создано медицинских отделений (сервисных единиц): {0}
+{0} as on {1},{0} на {1}
+{0} at {1},{0} в {1}
+{0} cannot act more weakly than {1},"{0} не может действовать слабее, чем {1}"
+{0} cannot be a parent because it is not a group,"{0} не может быть вышестоящим элементом (parent), так как не является группой"
+{0} changed while it was being reviewed. Review it again.,{0} изменился во время проверки. Проверьте его еще раз.
+{0} does not have a Healthcare Practitioner Schedule / Availability. Add it in Healthcare Practitioner master / Practitioner Availability,Для {0} не настроено расписание или доступность врача. Добавьте его в карточку медицинского работника или в форму доступности врачей
+{0} for {1},{0} для {1}
+{0} has fee validity till {1},Оплата для {0} действительна до {1}
+{0} has narrower classes under it and must stay a group,{0} имеет подчиненные более узкие классы и должен оставаться группой
+{0} interacts with {1},{0} взаимодействует с {1}
+{0} is already recorded as an active allergy for this patient in {1},{0} уже записан как активная аллергия у этого пациента в {1}
+{0} is not a visit,{0} не является визитом
+{0} is not in a unit you are assigned to,"{0} не находится в отделении, за которым вы закреплены"
+"{0} is not orderable, so its linked Items have been removed and disabled","{0} недоступен для заказа, поэтому связанные с ним номенклатурные позиции были удалены и отключены"
+{0} is on Leave on {1},{0} находится в отпуске/отгуле {1}
+{0} is on a Half day Leave on {1},{0} находится в отпуске на полдня {1}
+{0} is required when medication alerts are enabled,"{0} требуется, когда включены оповещения о лекарствах"
+{0} medication order completed,Выполнено назначений лекарств: {0}
+{0} medication orders completed,Выполнено назначений лекарств: {0}
+{0} missed,{0} пропущено
+{0} on {1},{0} на {1}
+{0} out of {1},{0} из {1}
+{0} recorded,{0} записано
+{0} selected,{0} выбрано
+{0} session completed,Завершен {0} сеанс
+{0} sessions completed,Завершено сеансов: {0}
+"{0} was given and issued from the ward, so it cannot be changed to {1}","Препарат {0} уже был выдан и списан из отделения, поэтому его нельзя изменить на {1}"
+{0} was issued in {1} and can no longer be changed,{0} выдано в {1} и больше не может быть изменено
+{0} was issued in {1} and cannot be removed,{0} выдано в {1} и не может быть удалено
+{0} with {1},{0} с {1}
+{0} {1} does not belong to this patient,{0} {1} не принадлежит этому пациенту
+"{0} {1} of {2} is {3} in its stock UOM, finer than stock quantities are kept. Stock the item in a smaller unit, or raise the Float Precision.","{0} {1} из {2} составляет {3} в складской ед. изм., что превышает точность хранения складских остатков. Оприходуйте позицию в меньших единицах или увеличьте точность дробных чисел (Float Precision)."
+{0}: the patient has a recorded allergy to {1},{0}: у пациента зарегистрирована аллергия на {1}
+{0}: {1} exists only as an ingredient and cannot be ordered,{0}: {1} существует только в качестве ингредиента и не может быть заказан
+{},{}
+{} Active,Активных: {}
+{} Admitted,Госпитализировано: {}
+{} Draft,Черновиков: {}
+{} Open,Открытых: {}
+{} Pending,В ожидании: {}
+{} Vacant,Свободных: {}
