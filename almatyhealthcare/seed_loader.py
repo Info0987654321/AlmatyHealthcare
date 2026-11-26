@@ -1,3 +1,4 @@
+from almatyhealthcare.api.mz_connector import setup_mz_connector_fields
 from almatyhealthcare.api.eds import setup_eds_fields
 import os
 import zipfile
@@ -126,7 +127,8 @@ def import_medications(filepath):
     print(f"Итого добавлено препаратов в справочник: {count}")
 
 def create_role_profiles()
-    setup_eds_fields():
+    setup_eds_fields()
+    setup_mz_connector_fields():
     profiles = {
         "Клиника: Главврач / Администратор": [
             "Healthcare Administrator",
