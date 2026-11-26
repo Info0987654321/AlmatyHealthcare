@@ -52,14 +52,18 @@ def setup_icu():
         {"fieldname": "icu_nurse", "label": "Медсестра ОРИТ", "fieldtype": "Data"},
         {"fieldname": "gcs_score", "label": "Шкала ком Глазго (GCS, баллы)", "fieldtype": "Int"},
         {"fieldname": "respiratory_support", "label": "Респираторная поддержка", "fieldtype": "Select", "options": "Самостоятельное дыхание\nИнсуффляция О2 (маска/канюли)\nНИВЛ (CPAP / BiPAP)\nИВЛ (интубация / трахеостома)"},
+        {"fieldname": "sec_doctor", "label": "Дневник состояния и назначения реаниматолога", "fieldtype": "Section Break"},
+        {"fieldname": "doctor_summary", "label": "Дневник состояния и назначения", "fieldtype": "Text Editor", "reqd": 1},
         {"fieldname": "sec_hourly", "label": "Почасовой мониторинг (ОРИТ)", "fieldtype": "Section Break"},
         {"fieldname": "hourly_monitoring", "label": "Почасовая карта наблюдения", "fieldtype": "Table", "options": "ICU Hourly Monitoring Item"},
-        {"fieldname": "sec_balance", "label": "Суточный водный баланс и дневник реаниматолога", "fieldtype": "Section Break"},
-        {"fieldname": "total_in_ml", "label": "Всего введено жидкости за сутки (мл)", "fieldtype": "Int"},
-        {"fieldname": "total_out_ml", "label": "Всего выделено / диурез (мл)", "fieldtype": "Int"},
-        {"fieldname": "water_balance_ml", "label": "Водный баланс (мл)", "fieldtype": "Int"},
-        {"fieldname": "doctor_summary", "label": "Дневник состояния и назначения реаниматолога", "fieldtype": "Text Editor", "reqd": 1},
+        {"fieldname": "sec_balance", "label": "Суточный водный баланс", "fieldtype": "Section Break"},
+        {"fieldname": "total_in_ml", "label": "Всего введено жидкости за сутки (мл)", "fieldtype": "Int", "read_only": 1},
+        {"fieldname": "col_bal_1", "fieldtype": "Column Break"},
+        {"fieldname": "total_out_ml", "label": "Всего выделено / диурез (мл)", "fieldtype": "Int", "read_only": 1},
+        {"fieldname": "col_bal_2", "fieldtype": "Column Break"},
+        {"fieldname": "water_balance_ml", "label": "Водный баланс (мл)", "fieldtype": "Int", "read_only": 1},
     ])
+
 
     create_custom_fields({
         "ICU Intensive Care Sheet": [
