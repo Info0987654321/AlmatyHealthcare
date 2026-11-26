@@ -54,6 +54,26 @@ $(document).ready(function () {
                                     </div>
                                 `);
                                 wrapper.find('.almaty-ai-output').scrollTop(0);
+const addMatch = (r.message || '').match(/\[ADD_MED:([^|\]]+)(?:\|([^\]]*))?\]/);
+if (addMatch) {
+    const medName = addMatch[1].trim();
+    const medInn = (addMatch[2] || '').trim();
+    const addBtn = $(`<button type="button" class="btn btn-xs btn-success" style="margin-top:8px; margin-right:6px;">+ Добавить «${frappe.utils.escape_html(medName)}» в справочник</button>`);
+    addBtn.on('click', function () {
+        addBtn.prop('disabled', true).text('Добавление...');
+        frappe.call({
+            method: 'almatyhealthcare.api.ai_assistant.add_custom_medication',
+            args: { medication_name: medName, inn: medInn },
+            callback: function (res) {
+                if (res.message) {
+                    frappe.show_alert({ message: res.message.message, indicator: 'green' });
+                    addBtn.text('Добавлено в справочник ✓');
+                }
+            }
+        });
+    });
+    wrapper.find('.almaty-copy-ai-btn').before(addBtn);
+}
                                 wrapper.find('.almaty-copy-ai-btn').on('click', function () {
                                     frappe.utils.copy_to_clipboard(r.message);
                                 });
