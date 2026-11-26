@@ -12,6 +12,16 @@ def load_all():
 
     import_icd10(os.path.join(seed_dir, "Code Value.xlsx"))
     import_medications(os.path.join(seed_dir, "reestr_2026-11-05.xlsx"))
+    create_role_profiles()
+    setup_eds_fields()
+    setup_mz_connector_fields() 
+    
+    from almatyhealthcare.surgery_forms import setup_all as setup_surgery
+    from almatyhealthcare.permissions_fix import apply as fix_perms, setup_staff_profiles
+    setup_surgery()
+    fix_perms()
+    setup_staff_profiles()
+
     frappe.db.commit()
     print("=== Импорт справочников успешно завершен! ===")
 
