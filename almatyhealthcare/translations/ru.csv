@@ -2514,3 +2514,54 @@ validate_nursing_checklists,validate_nursing_checklists
 {} Open,Открытых: {}
 {} Pending,В ожидании: {}
 {} Vacant,Свободных: {}
+Bed Map,Карта коек (палат)
+Ward Patients,Пациенты отделений
+Surgery Patients,Хирургические пациенты
+Vascular Surgery Patients,Пациенты сосудистой хирургии
+Urology Patients,Урологические пациенты
+Gynecology Patients,Гинекологические пациенты
+Cardiology Patients,Кардиологические пациенты
+Neurology Patients,Неврологические пациенты
+Internal Medicine Patients,Терапевтические пациенты
+Hematology Patients,Гематологические пациенты
+Nephrology Patients,Нефрологические пациенты
+Pediatrics Patients,Педиатрические пациенты
+Private Ward Patients,Пациенты платных палат
+ICU Patients,Пациенты реанимации (ОРИТ)
+Operating Block,Операционный блок
+Emergency OR (3 rooms),Экстренная операционная (3 зала)
+Elective OR (10 rooms),Плановая операционная (10 залов)
+Almaty Inpatient,Стационар
+Home,Главная
+Dashboard,Дашборд
+Patient,Пациент
+Practitioner,Врач
+Healthcare Practitioner,Врач
+Service Unit,Кабинет / Палата
+Healthcare Service Unit,Кабинет / Палата
+Patient Appointment,Запись на прием
+Practitioner Availability,Доступность врача
+Masters,Справочники
+Practitioner Schedule,Расписание врача
+Medical Department,Отделение
+Records & History,Медкарты и история
+Patient History,История пациента
+Patient Progress,Динамика пациента
+Patient Medical Record,Медицинская карта
+Patient Allergy,Аллергии пациента
+Nursing,Сестринский уход
+Nursing Task,Сестринское задание
+Reports,Отчеты
+Patient Appointment Analytics,Аналитика приемов
+Lab Test Report,Отчет по анализам
+Diagnosis Trends,Динамика диагнозов
+Logs,Журналы
+Medication Alert Log,Журнал предупреждений по лекарствам
+Healthcare Payment Reconciliation,Сверка медицинских платежей
+Patient Encounter,Осмотр врача
+Inpatient Record,Карта стационара
+Lab Test,Лабораторный анализ
+Vital Signs,Жизненные показатели
+Clinical Note,Клинический дневник
+Discharge Summary,Выписной эпикриз
+Drug Prescription,Назначение лекарств

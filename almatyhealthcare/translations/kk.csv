@@ -2516,3 +2516,55 @@ validate_nursing_checklists,validate_nursing_checklists
 {} Open,{} Ашық
 {} Pending,{} Күтілуде
 {} Vacant,{} Бос
+Bed Map,Төсек-орын картасы
+Ward Patients,Бөлімше пациенттері
+Surgery Patients,Хирургиялық пациенттер
+Vascular Surgery Patients,Тамыр хирургиясы пациенттері
+Urology Patients,Урологиялық пациенттер
+Gynecology Patients,Гинекологиялық пациенттер
+Cardiology Patients,Кардиологиялық пациенттер
+Neurology Patients,Неврологиялық пациенттер
+Internal Medicine Patients,Терапиялық пациенттер
+Hematology Patients,Гематологиялық пациенттер
+Nephrology Patients,Нефрологиялық пациенттер
+Pediatrics Patients,Педиатриялық пациенттер
+Private Ward Patients,Ақылы палата пациенттері
+ICU Patients,Жансақтау бөлімінің пациенттері
+Operating Block,Операциялық блок
+Emergency OR (3 rooms),Шұғыл операциялық блок (3 зал)
+Elective OR (10 rooms),Жоспарлы операциялық блок (10 зал)
+Almaty Healthcare,Almaty Healthcare
+Almaty Inpatient,Стационар
+Home,Басты бет
+Dashboard,Басқару панелі
+Patient,Пациент
+Practitioner,Дәрігер
+Healthcare Practitioner,Дәрігер
+Service Unit,Бөлімше / Кабинет
+Healthcare Service Unit,Бөлімше / Кабинет
+Patient Appointment,Қабылдауға жазылу
+Practitioner Availability,Дәрігердің қолжетімділігі
+Masters,Анықтамалықтар
+Practitioner Schedule,Дәрігер кестесі
+Medical Department,Медициналық бөлімше
+Records & History,Медициналық жазбалар мен тарих
+Patient History,Пациент тарихы
+Patient Progress,Пациент динамикасы
+Patient Medical Record,Медициналық карта
+Patient Allergy,Пациент аллергиясы
+Nursing,Мейірбике ісі
+Nursing Task,Мейірбике тапсырмасы
+Reports,Есептер
+Patient Appointment Analytics,Қабылдаулар аналитикасы
+Lab Test Report,Зертханалық талдаулар есебі
+Diagnosis Trends,Диагноздар динамикасы
+Logs,Журналдар
+Medication Alert Log,Дәрілік ескертулер журналы
+Healthcare Payment Reconciliation,Медициналық төлемдерді салыстыру
+Patient Encounter,Дәрігерлік қабылдау
+Inpatient Record,Стационарлық карта
+Lab Test,Зертханалық талдау
+Vital Signs,Өмірлік көрсеткіштер
+Clinical Note,Клиникалық жазба
+Discharge Summary,Шығару эпикризі
+Drug Prescription,Дәрі тағайындау
