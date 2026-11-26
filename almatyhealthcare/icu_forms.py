@@ -1,0 +1,74 @@
+import frappe
+from frappe.custom.doctype.custom_field.custom_field import create_custom_fields
+
+def create_doctype_if_missing(name, module, autoname, fields, istable=0):
+    if frappe.db.exists("DocType", name):
+        return
+    perms = []
+    if not istable:
+        for role in ["System Manager", "Healthcare Administrator", "Healthcare Practitioner", "Physician", "Nursing User"]:
+            if frappe.db.exists("Role", role):
+                perms.append({
+                    "role": role,
+                    "read": 1,
+                    "write": 1,
+                    "create": 1,
+                    "submit": 0 if role == "Nursing User" else 1,
+                    "cancel": 1 if role in ("System Manager", "Healthcare Administrator") else 0,
+                })
+    frappe.get_doc({
+        "doctype": "DocType",
+        "name": name,
+        "module": module,
+        "custom": 1,
+        "istable": istable,
+        "is_submittable": 0 if istable else 1,
+        "autoname": autoname,
+        "fields": fields,
+        "permissions": perms,
+    }).insert(ignore_permissions=True)
+
+def setup_icu():
+    module = "Almaty Inpatient" if frappe.db.exists("Module Def", "Almaty Inpatient") else "Healthcare"
+
+    create_doctype_if_missing("ICU Hourly Monitoring Item", module, "hash", [
+        {"fieldname": "hour_time", "label": "Время (час)", "fieldtype": "Data", "in_list_view": 1, "reqd": 1},
+        {"fieldname": "bp", "label": "АД (мм рт.ст.)", "fieldtype": "Data", "in_list_view": 1},
+        {"fieldname": "pulse", "label": "ЧСС", "fieldtype": "Int", "in_list_view": 1},
+        {"fieldname": "spo2", "label": "SpO2 (%)", "fieldtype": "Int", "in_list_view": 1},
+        {"fieldname": "temp_c", "label": "T° тела", "fieldtype": "Float", "in_list_view": 1},
+        {"fieldname": "ventilation_mode", "label": "ИВЛ / О2 (режим, FiO2)", "fieldtype": "Data", "in_list_view": 1},
+        {"fieldname": "infusion_ml", "label": "Введено (мл)", "fieldtype": "Int", "in_list_view": 1},
+        {"fieldname": "diuresis_ml", "label": "Диурез (мл)", "fieldtype": "Int", "in_list_view": 1},
+        {"fieldname": "notes", "label": "Препараты / Примечание", "fieldtype": "Data", "in_list_view": 1},
+    ], istable=1)
+    create_doctype_if_missing("ICU Intensive Care Sheet", module, "ICU-.YYYY.-.#####", [
+        {"fieldname": "patient", "label": "Пациент", "fieldtype": "Link", "options": "Patient", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "inpatient_record", "label": "Карта стационара", "fieldtype": "Link", "options": "Inpatient Record"},
+        {"fieldname": "service_unit", "label": "Койка ОРИТ", "fieldtype": "Link", "options": "Healthcare Service Unit"},
+        {"fieldname": "sheet_date", "label": "Дата наблюдения (сутки)", "fieldtype": "Date", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "col_1", "fieldtype": "Column Break"},
+        {"fieldname": "intensivist", "label": "Врач-реаниматолог", "fieldtype": "Link", "options": "Healthcare Practitioner", "reqd": 1, "in_list_view": 1},
+        {"fieldname": "icu_nurse", "label": "Медсестра ОРИТ", "fieldtype": "Data"},
+        {"fieldname": "gcs_score", "label": "Шкала ком Глазго (GCS, баллы)", "fieldtype": "Int"},
+        {"fieldname": "respiratory_support", "label": "Респираторная поддержка", "fieldtype": "Select", "options": "Самостоятельное дыхание\nИнсуффляция О2 (маска/канюли)\nНИВЛ (CPAP / BiPAP)\nИВЛ (интубация / трахеостома)"},
+        {"fieldname": "sec_hourly", "label": "Почасовой мониторинг (ОРИТ)", "fieldtype": "Section Break"},
+        {"fieldname": "hourly_monitoring", "label": "Почасовая карта наблюдения", "fieldtype": "Table", "options": "ICU Hourly Monitoring Item"},
+        {"fieldname": "sec_balance", "label": "Суточный водный баланс и дневник реаниматолога", "fieldtype": "Section Break"},
+        {"fieldname": "total_in_ml", "label": "Всего введено жидкости за сутки (мл)", "fieldtype": "Int"},
+        {"fieldname": "total_out_ml", "label": "Всего выделено / диурез (мл)", "fieldtype": "Int"},
+        {"fieldname": "water_balance_ml", "label": "Водный баланс (мл)", "fieldtype": "Int"},
+        {"fieldname": "doctor_summary", "label": "Дневник состояния и назначения реаниматолога", "fieldtype": "Text Editor", "reqd": 1},
+    ])
+
+    create_custom_fields({
+        "ICU Intensive Care Sheet": [
+            {"fieldname": "eds_section", "label": "Электронная цифровая подпись (НУЦ РК)", "fieldtype": "Section Break", "collapsible": 1},
+            {"fieldname": "eds_signed", "label": "Подписано ЭЦП", "fieldtype": "Check", "read_only": 1, "no_copy": 1},
+            {"fieldname": "eds_signed_by", "label": "Кем и когда подписано", "fieldtype": "Data", "read_only": 1, "no_copy": 1},
+            {"fieldname": "eds_signature", "label": "Подпись CAdES (CMS)", "fieldtype": "Long Text", "read_only": 1, "no_copy": 1},
+        ]
+    }, update=True)
+
+    frappe.db.commit()
+    print("Лист интенсивной терапии ОРИТ успешно создан!")
