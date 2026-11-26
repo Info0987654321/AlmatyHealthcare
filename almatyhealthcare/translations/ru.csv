@@ -2565,3 +2565,16 @@ Vital Signs,Жизненные показатели
 Clinical Note,Клинический дневник
 Discharge Summary,Выписной эпикриз
 Drug Prescription,Назначение лекарств
+Ward Tree View,Дерево палат и коек
+Surgery (30 beds),Хирургия (30 коек)
+Vascular Surgery (20 beds),Сосудистая хирургия (20 коек)
+Urology (30 beds),Урология (30 коек)
+Gynecology (30 beds),Гинекология (30 коек)
+Cardiology (30 beds),Кардиология (30 коек)
+Neurology (30 beds),Неврология (30 коек)
+Internal Medicine (60 beds),Терапия (60 коек)
+Hematology (20 beds),Гематология (20 коек)
+Nephrology (20 beds),Нефрология (20 коек)
+Pediatrics (30 beds),Педиатрия (30 коек)
+Private / Paid Ward (20 beds),Платная палата (20 коек)
+ICU / Resuscitation (12 beds),Реанимация / ОРИТ (12 коек)

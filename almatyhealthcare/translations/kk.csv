@@ -2568,3 +2568,16 @@ Vital Signs,Өмірлік көрсеткіштер
 Clinical Note,Клиникалық жазба
 Discharge Summary,Шығару эпикризі
 Drug Prescription,Дәрі тағайындау
+Ward Tree View,Палаталар мен төсек-орындар ағашы
+Surgery (30 beds),Хирургия (30 төсек)
+Vascular Surgery (20 beds),Тамыр хирургиясы (20 төсек)
+Urology (30 beds),Урология (30 төсек)
+Gynecology (30 beds),Гинекология (30 төсек)
+Cardiology (30 beds),Кардиология (30 төсек)
+Neurology (30 beds),Неврология (30 төсек)
+Internal Medicine (60 beds),Терапия (60 төсек)
+Hematology (20 beds),Гематология (20 төсек)
+Nephrology (20 beds),Нефрология (20 төсек)
+Pediatrics (30 beds),Педиатрия (30 төсек)
+Private / Paid Ward (20 beds),Ақылы палата (20 төсек)
+ICU / Resuscitation (12 beds),Жансақтау бөлімі / ОРИТ (12 төсек)
