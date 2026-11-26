@@ -81,3 +81,23 @@ def setup_staff_profiles():
 
     frappe.db.commit()
     print("Профили для Регистратуры, Медсестер и Лаборантов созданы!")
+
+def fix_service_unit_permissions():
+    doctypes = ["Company", "Healthcare Service Unit Type", "Healthcare Service Unit", "Medical Department"]
+    roles = ["Healthcare Practitioner", "Physician", "Healthcare User", "Nursing User", "Laboratory User"]
+    for dt in doctypes:
+        if not frappe.db.exists("DocType", dt):
+            continue
+        for role in roles:
+            if frappe.db.exists("Role", role) and not frappe.db.exists("Custom DocPerm", {"parent": dt, "role": role}):
+                frappe.get_doc({
+                    "doctype": "Custom DocPerm",
+                    "parent": dt,
+                    "parenttype": "DocType",
+                    "parentfield": "permissions",
+                    "role": role,
+                    "read": 1,
+                    "select": 1,
+                }).insert(ignore_permissions=True)
+    frappe.db.commit()
+    print("Права на чтение отделений и типов коек для персонала настроены!")
