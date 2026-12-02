@@ -1,0 +1,41 @@
+[
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "ru",
+  "modified": "2026-12-02 23:17:54.561412",
+  "name": "i1qh8f2ff2",
+  "source_text": "is required",
+  "translated_text": "требуется"
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "ru",
+  "modified": "2026-12-02 23:20:56.468867",
+  "name": "jqmo7s7srl",
+  "source_text": "is required.",
+  "translated_text": "обязательно для заполнения."
+ },
+ {
+  "context": null,
+  "contributed": 0,
+  "contribution_docname": null,
+  "contribution_status": "",
+  "docstatus": 0,
+  "doctype": "Translation",
+  "language": "ru",
+  "modified": "2026-12-02 23:20:57.437548",
+  "name": "jqulau9fcm",
+  "source_text": "Please fill the following mandatory fields before saving:",
+  "translated_text": "Пожалуйста, заполните обязательные поля перед сохранением:"
+ }
+]

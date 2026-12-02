@@ -1,0 +1,101 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-02 21:26:16.972617",
+  "name": "Клиника: Главврач / Администратор",
+  "role_profile": "Клиника: Главврач / Администратор",
+  "roles": [
+   {
+    "role": "Healthcare Administrator"
+   },
+   {
+    "role": "HR Manager"
+   },
+   {
+    "role": "Report Manager"
+   },
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "LabTest Approver"
+   },
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "Accounts User"
+   },
+   {
+    "role": "Stock User"
+   },
+   {
+    "role": "Auditor"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-02 17:08:58.347584",
+  "name": "Клиника: Регистратор (Ресепшен)",
+  "role_profile": "Клиника: Регистратор (Ресепшен)",
+  "roles": [
+   {
+    "role": "Healthcare Receptionist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-02 21:24:37.898590",
+  "name": "Клиника: Медсестра",
+  "role_profile": "Клиника: Медсестра",
+  "roles": [
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Employee"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-01 19:09:56.382338",
+  "name": "Клиника: Лаборант",
+  "role_profile": "Клиника: Лаборант",
+  "roles": [
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "LabTest Approver"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-02 21:21:37.451929",
+  "name": "Клиника: Врач",
+  "role_profile": "Клиника: Врач",
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Employee"
+   }
+  ]
+ }
+]

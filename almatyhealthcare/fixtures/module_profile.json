@@ -1,0 +1,485 @@
+[
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "Almatyhealthcare"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-02 22:04:25.634382",
+  "module_profile_name": "Модули: Только медицина (Врач)",
+  "name": "Модули: Только медицина (Врач)"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almatyhealthcare"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-02 22:08:37.066609",
+  "module_profile_name": "Модули: Медсестра",
+  "name": "Модули: Медсестра"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Utilities"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-01 19:35:41.334591",
+  "module_profile_name": "Главный врач",
+  "name": "Главный врач"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Surgery"
+   },
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almaty Rehabilitation"
+   },
+   {
+    "module": "Almaty Inpatient"
+   },
+   {
+    "module": "Almaty Emergency"
+   },
+   {
+    "module": "Almaty Outpatient"
+   },
+   {
+    "module": "Almatyhealthcare"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-11-26 13:17:09.014927",
+  "module_profile_name": "Модули: Лаборант",
+  "name": "Модули: Лаборант"
+ }
+]

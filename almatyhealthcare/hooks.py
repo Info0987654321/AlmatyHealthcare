@@ -334,9 +334,22 @@ fixtures = [
     {"dt": "Sidebar", "filters": [["app", "=", "almatyhealthcare"]]},
 
 
-
     # 2. Права и роли (если вы настраивали доступ для врачей, медсестер, лаборантов)
     {"dt": "Custom DocPerm"},
+    {"dt": "Role", "filters": [["name", "in", ["Healthcare Receptionist"]]]},
+    {"dt": "Role Profile", "filters": [["name", "like", "Клиника:%"]]},
+    {"dt": "Module Profile", "filters": [["name", "in", [
+        "Главный врач",
+        "Модули: Лаборант",
+        "Модули: Медсестра",
+        "Модули: Регистратура",
+        "Модули: Только медицина (Врач)"
+    ]]]},
+    {"dt": "Custom Role"},
+    {"dt": "Translation", "filters": [["language", "=", "ru"]]},
+    {"dt": "Report", "filters": [["module", "like", "Almaty%"]]},
+
+
 
     # 3. Обезличенные медицинские справочники
     "Medical Department",
