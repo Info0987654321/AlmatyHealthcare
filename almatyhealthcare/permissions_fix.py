@@ -101,3 +101,29 @@ def fix_service_unit_permissions():
                 }).insert(ignore_permissions=True)
     frappe.db.commit()
     print("Права на чтение отделений и типов коек для персонала настроены!")
+
+def harden_medical_permissions():
+    restricted_roles = ["Physician", "Healthcare Practitioner", "Nursing User", "Laboratory User", "Healthcare User"]
+    medical_doctypes = [
+        "Patient", "Patient Encounter", "Inpatient Record",
+        "Inpatient Medication Order", "Inpatient Medication Entry",
+        "ICU Intensive Care Sheet", "Operation Protocol", "Anesthesia Record",
+        "Pretransfusion Epicrisis", "Transfusion Protocol",
+        "Clinical Procedure", "Lab Test", "Vital Signs"
+    ]
+    for dt in medical_doctypes:
+        if not frappe.db.exists("DocType", dt):
+            continue
+        for role in restricted_roles:
+            frappe.db.sql("""
+                UPDATE `tabDocPerm`
+                SET `delete` = 0, `export` = 0
+                WHERE parent = %s AND role = %s
+            """, (dt, role))
+            frappe.db.sql("""
+                UPDATE `tabCustom DocPerm`
+                SET `delete` = 0, `export` = 0
+                WHERE parent = %s AND role = %s
+            """, (dt, role))
+    frappe.db.commit()
+    print("Жесткая матрица прав ИБ (запрет удаления и экспорта ПДн) применена!")
