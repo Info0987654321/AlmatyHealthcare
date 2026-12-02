@@ -24,10 +24,10 @@
                     if (res.code === "200" && res.responseObject) {
                         resolve(res.responseObject);
                     } else {
-                        reject(res.message || "Подписание отменено пользователем");
+                        reject(res.message || "Signing cancelled by user");
                     }
                 } catch (e) {
-                    reject("Ошибка ответа от NCALayer");
+                    reject("NCALayer response error");
                 }
             };
 
@@ -51,9 +51,9 @@
                     return;
                 }
 
-                frm.add_custom_button(__("Через NCALayer (ПК)"), async function () {
+                frm.add_custom_button(__("Sign via NCALayer (PC)"), async function () {
                     try {
-                        frappe.dom.freeze("Подготовка документа и ожидание NCALayer...");
+                        frappe.dom.freeze("Preparing document and waiting for NCALayer...");
                         const r = await frappe.call({
                             method: "almatyhealthcare.api.eds.get_document_payload_for_signing",
                             args: { doctype: frm.doctype, docname: frm.docname }
@@ -73,18 +73,18 @@
 
                         frappe.dom.unfreeze();
                         if (saveRes.message && saveRes.message.status === "ok") {
-                            frappe.show_alert({ message: "Документ успешно подписан ЭЦП!", indicator: "green" });
+                            frappe.show_alert({ message: "Document successfully signed with EDS!", indicator: "green" });
                             frm.reload_doc();
                         }
                     } catch (err) {
                         frappe.dom.unfreeze();
                         frappe.msgprint({
-                            title: "Подписание ЭЦП (NCALayer)",
+                            title: "EDS Signing (NCALayer)",
                             message: String(err),
                             indicator: "orange"
                         });
                     }
-                }, __("Подписать ЭЦП"));
+                }, __("Sign with EDS"));
             }
         });
     });

@@ -1,5 +1,5 @@
- Quantity, Саны
- out of {0}, ішінен {0}
+Quantity,Қатыс
+out of {0},ішінен {0}
 ", Mobile {}",", Ұялы {}"
 5.0.0,5.0.0
 <b><a href='/app/Form/Healthcare Settings'>Healthcare Settings</a></b>,<b><a href='/app/Form/Healthcare Settings'>Денсаулық сақтау параметрлері</a></b>
@@ -17,7 +17,7 @@
 #: healthcare/regional/india/abdm/js/patient.js:620
 #: healthcare/regional/india/abdm/js/patient.js:980
 #: healthcare/regional/india/abdm/js/patient.js:1064
-msgid "
+msgid"
 <br>Please check email / mobile or disable 'Invite as User' to skip creating User,<br>Электрондық поштаңызды немесе ұялы телефоныңызды тексеріңіз немесе пайдаланушы жасау қадамын өткізіп жіберу үшін «Пайдаланушы ретінде шақыру» опциясын өшіріңіз.
 "<p>Notes:</p>\n\n<ol>\n<li>Keywords Available : \n<code>age</code></li>\n<li>Tables Available : <code>Patient, Healthcare Settings, Observation, Observation Template</code></li>\n</ol>","<p>Ескертпелер:</p>\n\n<ol>\n<li>Қолжетімді кілт сөздер : \n<code>age</code></li>\n<li>Қолжетімді кестелер : <code>Patient, Healthcare Settings, Observation, Observation Template</code></li>\n</ol>"
 A Negative,А Теріс
@@ -156,7 +156,7 @@ Against Inpatient Medication Order Entry,Стационарлық дәрі-дә�
 Age,Жасы
 Age From,Жасы (бастап)
 Age To,Жасы (дейін)
-Age: ,Жасы: 
+Age:,Жасы:
 Alcohol Consumption (Past),Алкоголь тұтынуы (бұрын)
 Alcohol Consumption (Present),Алкоголь тұтынуы (қазіргі уақытта)
 Alcohol past use,Бұрын алкоголь тұтынуы
@@ -310,7 +310,7 @@ Billing Status,Шот ұсыну мәртебесі
 Billing Summary,Төлем қорытындысы
 Billing Type,Шот ұсыну түрі
 Billing and Insurance,Шот ұсыну және сақтандыру
-Billing and Payments,Шоттар және төлемдер
+Billing and Payments,Шоттар мен төлемдер
 Biologic,Биологиялық фактор (зат)
 Birth Date,Туған күні
 Bloated,Кепкен (іштің кебуі)
@@ -326,7 +326,7 @@ Blood Product,Қан препараты (компоненті)
 Body Part,Дене мүшесі
 Body Part Link,Дене мүшесінің сілтемесі
 Body Parts,Дене мүшелері
-Body Temperature,Дене температурасы
+Body Temperature,Дене қызуы
 Bold,Жуан қаріп (Bold)
 Book,Брондау (Жазылу)
 Book an appointment,Қабылдауға жазылуды тіркеу
@@ -345,10 +345,10 @@ Cancelled,Бас тартылды (Болдырылмады)
 "Cannot Submit, not all samples are marked as 'Collected'.","Жіберу мүмкін емес, барлық үлгілер 'Жиналды' деп белгіленбеген."
 "Cannot cancel, {0} taken against Fee Validity {1}. Cancel {2} first.","Бас тарту мүмкін емес, {0} төлем мерзімі {1} бойынша қабылданған. Алдымен {2} күшін жойыңыз."
 Cannot check in a {0} appointment,Мәртебесі {0} қабылдауға келуді белгілеу (check in) мүмкін емес
-Cannot create Unavailable block: it conflicts with existing Patient Appointment(s): ,Қолжетімсіздік блогын жасау мүмкін емес: ол бұрыннан бар пациент қабылдауларымен сәйкес келмейді: 
+Cannot create Unavailable block: it conflicts with existing Patient Appointment(s):,Қолжетімсіздік блогын жасау мүмкін емес: ол бұрыннан бар пациент қабылдауларымен сәйкес келмейді:
 Cannot create an active care plan for a {0} admission,Мәртебесі {0} стационарға жатқызу үшін белсенді күтім жоспарын жасау мүмкін емес
 "Cannot link existing Item Code {}, UOM {} does not match with Item Stock UOM","Бұрыннан бар {} номенклатура кодын байланыстыру мүмкін емес, өлшем бірлігі {} қоймалық өлшем бірлігіне сәйкес келмейді"
-Cannot mark Inpatient Record as Discharged since there are unbilled services. ,"Стационарлық картаны 'Шығарылды' деп белгілеу мүмкін емес, себебі шот ұсынылмаған қызметтер бар. "
+Cannot mark Inpatient Record as Discharged since there are unbilled services.,"Стационарлық картаны 'Шығарылды' деп белгілеу мүмкін емес, себебі шот ұсынылмаған қызметтер бар."
 Cannot set the status of {0},{0} мәртебесін орнату мүмкін емес
 Canonical Mapping,Канондық сәйкестендіру
 Captured,Бекітілді (Төлем алынды)
@@ -407,7 +407,7 @@ Claims Receivable Account is mandatory for Company {},{} компаниясы ү
 Client ID,Клиент ID-і
 Client Secret,Клиент құпия кілті (Client Secret)
 Clinical,Клиникалық
-Clinical Note,Клиникалық жазба
+Clinical Note,Клиникалық күнделік
 Clinical Note Type,Клиникалық жазба түрі
 Clinical Notes,Клиникалық жазбалар
 Clinical Procedure,Клиникалық процедура
@@ -502,7 +502,7 @@ Consumption Details,Пайдалану мәліметтері
 Consumption Invoiced,Пайдаланылған материалдарға шот ұсынылды
 Contact & Address,Байланыс және мекенжай
 Contact HTML,Байланыс мәліметтерінің HTML коды
-Contact: ,Байланыс телефоны: 
+Contact:,Байланыс телефоны:
 Container Closure Color,Контейнер қақпағының түсі
 Contract Details,Келісімшарт мәліметтері
 Contraindicated,Қарсы көрсетілімді (Қарсы көрсетілген)
@@ -594,7 +594,7 @@ Customer {0} is created.,Клиент {0} жасалды.
 Customer {0} updated,Клиент {0} жаңартылды
 Cuts,Тілінген жерлер (жарақаттар)
 Daily,Күнделікті
-Dashboard,Ақпараттық панель (Индикаторлар)
+Dashboard,Басқару панелі
 Data,Деректер
 Data — what you observed,Деректер — сіз бақылаған мәліметтер
 Date,Күні
@@ -650,7 +650,6 @@ Denied,Бас тартылды (Қабылданбады)
 Department,Бөлім (Бөлімше)
 Department wise Patient Appointments,Пациенттердің бөлімдер бойынша қабылдауға жазылуы
 Description,Сипаттамасы
-Description ,Сипаттамасы 
 Descriptive,Сипаттамалық
 Descriptive Result,Сипаттамалық нәтиже
 Descriptive Test,Сипаттамалық талдау (тест)
@@ -660,7 +659,7 @@ Descriptive Toggle,Сипаттамалық режимге ауыстырғыш
 Designation,Лауазымы
 Details,Мәліметтер (Толығырақ)
 Diagnosis,Диагноз
-Diagnosis Trends,Диагноздар тренді (динамикасы)
+Diagnosis Trends,Диагноздар динамикасы
 Diagnostic,Диагностикалық
 Diagnostic Report,Диагностикалық қорытынды
 Diagnostics,Диагностика
@@ -683,7 +682,7 @@ Discharge Notes,Ауруханадан шығару жазбалары
 Discharge Nursing Checklist Template,Шығару кезіндегі мейіргерлік бақылау парағының шаблоны
 Discharge Ordered Date,Шығаруға бұйрық берілген күн
 Discharge Scheduled,Ауруханадан шығару жоспарланды
-Discharge Summary,Шығару эпикризі (Қорытынды)
+Discharge Summary,Шығару эпикризі
 Discharged,Ауруханадан шығарылды
 Discharging Practitioner,Шығарушы дәрігер (клиникалық маман)
 Discount %,Жеңілдік %
@@ -722,7 +721,7 @@ Drug,Дәрі-дәрмек (Препарат)
 Drug Code,Дәрі-дәрмек коды
 Drug Name,Дәрі-дәрмек атауы
 Drug Name / Description,Дәрі атауы / Сипаттамасы
-Drug Prescription,Дәрілік рецепт
+Drug Prescription,Дәрі тағайындау
 Due,Мерзімі келді
 Due Date,Төлем мерзімі
 Duplicate,Дубликат (Көшірме)
@@ -738,7 +737,7 @@ Edit Exercise Step,Жаттығу қадамын өңдеу
 Eligibility,Сәйкестік (Құқықтылық)
 Eligibility Applicable for,Келесі үшін қолданылатын сәйкестік
 Eligibility Details,Сәйкестік мәліметтері
-Eligibility For ,Келесі үшін сәйкестік 
+Eligibility For,Келесі үшін сәйкестік
 Eligibility Plan,Сәйкестік жоспары
 Email,Электрондық пошта (Email)
 Email Id,Электрондық пошта (Email Id)
@@ -747,7 +746,7 @@ Emergency,Шұғыл көмек (Жедел жәрдем)
 Emergency Beds,Шұғыл көмек төсек-орындары
 Emergency Consultation Fee,Шұғыл консультация төлемі
 Emergency Occupancy,Шұғыл көмек орындарының бос еместігі
-Emergency Record,Шұғыл көмек жазбасы
+Emergency Record,Шұғыл көмек картасы
 Emergency Triage Queue,Шұғыл медициналық сұрыптау (триаж) кезегі
 Emesis,Құсу (Emesis)
 Employee,Қызметкер
@@ -806,7 +805,6 @@ Expected Result Time,Нәтиженің күтілетін уақыты
 Expected a Patient Appointment,Пациентті қабылдауға жазылу құжаты күтілуде
 Expected and Discharge dates cannot be less than Admission Schedule date,Болжамды және нақты шығару күндері ауруханаға жатқызуды жоспарлау күнінен бұрын болмауы тиіс
 Experimental,Эксперименттік
-Experimental ,Эксперименттік 
 Expired,Мерзімі өтіп кеткен
 Expiry Date for the Insurance Policy cannot be a past date,Сақтандыру полисінің мерзімі өткен күн болмауы тиіс
 External,Сыртқы
@@ -865,7 +863,7 @@ Furry,Түкті (тілдің өңездену түрі)
 Gateway Name,Шлюз атауы (Gateway Name)
 Gender,Жынысы
 Gender (if unidentified),Жынысы (егер анықталмаған болса)
-Gender: ,Жынысы: 
+Gender:,Жынысы:
 General types of reference range.,Анықтамалық диапазондардың жалпы түрлері.
 Generate Billables,Шот ұсынылатын позицияларды жасау
 Generating OTP...,OTP кодын жасау...
@@ -910,7 +908,7 @@ Healthcare Activity,Медициналық белсенділік (Шара)
 Healthcare Administrator,Денсаулық сақтау әкімшісі (Администратор)
 Healthcare Insurance Policy,Медициналық сақтандыру полисі
 Healthcare Payment Record,Медициналық төлем жазбасы
-Healthcare Practitioner,Медицина қызметкері (Дәрігер)
+Healthcare Practitioner,Дәрігер
 Healthcare Practitioner (Primary),Негізгі емдеуші дәрігер
 Healthcare Practitioner (Secondary),Қосымша (қосалқы) дәрігер
 Healthcare Practitioner not available on {0},Медицина қызметкері {0} күні бос емес
@@ -920,7 +918,7 @@ Healthcare Service,Медициналық қызмет
 Healthcare Service Insurance Coverage,Медициналық қызметтің сақтандыру қамтуы
 Healthcare Service Items,Медициналық қызмет позициялары
 Healthcare Service Template,Медициналық қызмет шаблоны
-Healthcare Service Unit,Медициналық қызмет көрсету бірлігі (Орын)
+Healthcare Service Unit,Бөлімше / Кабинет
 Healthcare Service Unit Tree,Медициналық қызмет көрсету бірліктерінің ағашы
 Healthcare Service Unit Type,Медициналық қызмет көрсету бірлігінің түрі
 Healthcare Service Unit Type cannot have both {0} and {1},Медициналық қызмет көрсету бірлігінің түрінде {0} және {1} қатар болмауы тиіс
@@ -934,7 +932,7 @@ Held,Тоқтатылды (Кейінге қалдырылды)
 Hidden when writing a new note; existing notes keep their type,Жаңа жазба жазу кезінде жасырылады; бұрыннан бар жазбалар өз түрін сақтайды
 High Sensitivity,Жоғары сезімталдық
 Hold,Күту (Кідірту)
-Home,Басты бет (Үй)
+Home,Басты бет
 Hospital,Аурухана
 Hour,Сағат
 "How the patient reacted, for example rash, angioedema, anaphylaxis","Пациенттің реакциясы, мысалы: бөртпе, ангионевротикалық ісіну, анафилаксия"
@@ -956,7 +954,7 @@ If New Container,Егер жаңа контейнер болса
 "If enabled, diagnostic details tab will show on patient portal","Егер қосылса, диагностика мәліметтері қойындысы пациент порталында көрсетіледі"
 "If this Healthcare Practitioner also works for the In-Patient Department, set the inpatient visit charge for this Practitioner.","Егер бұл медицина қызметкері стационар бөлімшесінде де жұмыс істесе, осы Дәрігер үшін стационарлық келу құнын орнатыңыз."
 "If this Healthcare Practitioner works for the In-Patient Department, create a service item for Inpatient Visits.","Егер бұл медицина қызметкері стационар бөлімшесінде жұмыс істесе, стационарлық барулар үшін қызмет позициясын жасаңыз."
-"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation. ","Егер белгі алынса, бұл позиция Сату шоттарында есептен шығару үшін қолжетімсіз болады, бірақ оны топтық талдауларды құруда пайдалануға болады."
+"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation.","Егер белгі алынса, бұл позиция Сату шоттарында есептен шығару үшін қолжетімсіз болады, бірақ оны топтық талдауларды құруда пайдалануға болады."
 "If you want to send SMS alert on Patient Registration, you can enable this option. Similary, you can set up Out Patient SMS alerts for other functionalities in this section. Click","Пациентті тіркеу кезінде SMS ескерту жібергіңіз келсе, осы параметрді қосуға болады. Сол сияқты, осы бөлімдегі басқа функциялар үшін амбулаториялық SMS ескертулерді баптай аласыз. Басыңыз"
 "If you want to track Payroll and other HRMS operations for a Practitoner, create an Employee and link it here.","Егер сіз Дәрігер үшін жалақыны және басқа да HRMS операцияларын бақылағыңыз келсе, Қызметкер құрып, оны осы жерге байланыстырыңыз."
 "If you wish to override default accounts settings and configure the Income and Receivable accounts for Healthcare, you can do so here.","Егер сіз әдепкі шот баптауларын өзгертіп, Денсаулық сақтау үшін табыс пен дебиторлық берешек шоттарын баптағыңыз келсе, оны осы жерде жасай аласыз."
@@ -964,8 +962,7 @@ If New Container,Егер жаңа контейнер болса
 Image,Сурет (Бейне)
 Imaging,Визуалды диагностика (Рентген/УЗИ/КТ)
 Imaging Toggle,Визуалды диагностика режиміне ауыстырғыш
-Immutable,Өзгермейтін (Тұрақты)
-Immutable ,Өзгермейтін 
+Immutable,Өзгермейтін
 In Months,Аймен
 In Process,Өңделуде
 In Progress,Орындалуда
@@ -981,7 +978,7 @@ Indicates the mechanism used to compare versions to determine which is more curr
 Indicator Color,Индикатор түсі
 "Information to help easily interpret the test report, will be printed as part of the Lab Test result.","Талдау қорытындысын оңай түсінуге көмектесетін ақпарат, Зертханалық талдау нәтижесінің бөлігі ретінде басып шығарылады."
 Inhalation,Ингаляциялық (Тыныс алу арқылы)
-Inpatient,Стационар (Ауруханаға жатқызылған)
+Inpatient,Стационар
 Inpatient Billables,Шот ұсынылатын стационарлық қызметтер
 Inpatient Consulting Charge is mandatory if you are setting Inpatient Consulting Charge Item,"Егер сіз стационарлық консультациялық қызмет позициясын орнатсаңыз, стационарлық консультация құнын көрсету міндетті"
 Inpatient Details,Стационар мәліметтері
@@ -992,7 +989,7 @@ Inpatient Medication Order Entry,Стационарлық дәрі-дәрмек 
 Inpatient Medication Orders,Стационарлық дәрі-дәрмек тағайындаулары
 Inpatient Medication Orders updated successfully,Стационарлық дәрі-дәрмек тағайындаулары сәтті жаңартылды
 Inpatient Occupancy,Стационарлық орындардың бос еместігі
-Inpatient Record,Стационарлық пациент картасы
+Inpatient Record,Стационар картасы
 Inpatient Record Item,Стационарлық карта позициясы
 Inpatient Settings,Стационар баптаулары
 Inpatient Status,Стационардағы мәртебесі
@@ -1004,7 +1001,6 @@ Instructions to be printed on the worksheet,Жұмыс парағында бас
 Insufficient Data,Мәліметтер жеткіліксіз
 Insufficient Stock,Қоймадағы мөлшер жеткіліксіз
 Insurance,Сақтандыру
-Insurance ,Сақтандыру 
 Insurance Claim,Сақтандыру талабы (Претензия)
 Insurance Claim Coverage,Сақтандыру талабының қамтылуы
 Insurance Claim Credit Days,Сақтандыру талабы бойынша несие күндері
@@ -1109,11 +1105,11 @@ Lab Routine,Күнделікті зертханалық талдаулар
 Lab Technician,Зертханашы
 Lab Technician Designation,Зертханашының лауазымы
 Lab Technician Name,Зертханашының аты-жөні
-Lab Test,Зертханалық талдау (Тест)
+Lab Test,Зертханалық талдау
 Lab Test Group Template,Топтық зертханалық талдау шаблоны
 Lab Test Item {0} already exist,Зертханалық талдау позициясы {0} бұрыннан бар
 Lab Test Name,Зертханалық талдау атауы
-Lab Test Report,Зертханалық талдау есебі
+Lab Test Report,Зертханалық талдаулар есебі
 Lab Test Sample,Зертханалық талдау үлгісі
 Lab Test Template,Зертханалық талдау шаблоны
 Lab Test UOM,Зертханалық талдаудың өлшем бірлігі
@@ -1143,7 +1139,7 @@ Linked Items,Байланысқан номенклатуралар
 Linked Party (Customer),Байланысқан тарап (Клиент)
 Loading...,Жүктелуде...
 Location,Орналасқан жері
-Logs,Журналдар (Логтар)
+Logs,Журналдар
 Long Interpretation,Толық интерпретация
 Low Sensitivity,Төмен сезімталдық
 Lower number means higher acuity. 1 is the most urgent.,"Сан неғұрлым аз болса, шұғылдық соғұрлым жоғары болады. 1 — ең шұғыл."
@@ -1167,7 +1163,7 @@ Mark Rejected,Қабылданбады деп белгілеу
 Marking Collected...,Жиналды деп белгілеу...
 Marley Health,Marley Health
 Married,Үйленген/Тұрмыста
-Masters,Анықтамалықтар (Шеберлер)
+Masters,Анықтамалықтар
 Max number of visit,Қабылдаулардың ең көп саны
 Maximum Appointments,Қабылдаулардың ең көп саны
 Maximum Capacity:,Ең жоғарғы сыйымдылық:
@@ -1177,30 +1173,29 @@ Maximum appointments cannot be more than {0} in row #{1},№{1} жолдағы �
 Maximum billable quantity exceeded by {0},Шот ұсынылатын ең жоғарғы мөлшер {0} мәніне асып кетті
 "Meaning of a reference range, used by Observation Reference Range.",Зерттеулердің анықтамалық диапазонында қолданылатын нормативті мәннің мағынасы.
 Medical Codes,Медициналық кодтар
-Medical Department,Медициналық кодтау
-Medical Department,Медициналық бөлім (Бөлімше)
+Medical Department,Медициналық бөлімше
 Medical History,Медициналық тарихы (Анамнез)
-Medical Record,Медициналық карта (Жазба)
+Medical Record,Медициналық карта
 Medical Records,Медициналық карталар (Жазбалар)
 Medical Value,Медициналық көрсеткіш (Мән)
 Medical history,Медициналық тарихы
 Medication,Дәрі-дәрмек (Медикамент)
-Medication Administration,Дәрі енгізу (Қолдануды тіркеу)
-Medication Alert Log,Дәрі-дәрмек ескертулерінің журналы
+Medication Administration,Дәрілік затты енгізу
+Medication Alert Log,Дәрілік ескертулер журналы
 Medication Alerts,Дәрі-дәрмек ескертулері
 Medication Blocked,Дәрі тағайындау бұғатталды
 Medication Class,Дәрі-дәрмек класы
 Medication Details,Дәрі-дәрмек мәліметтері
 Medication Due,Дәрі енгізу уақыты келді
-Medication Entry,Дәрі-дәрмекті қабылдау/шығындау жазбасы
+Medication Entry,Дәрі беру жазбасы
 Medication Ingredient,Дәрінің белсенді заты (Ингредиенті)
 Medication Interaction,Дәрілердің өзара әрекеттесуі
 Medication Item,Дәрі-дәрмек номенклатурасы
 Medication Item wise Sales,Сатуды дәрі-дәрмек позициялары бойынша талдау
 Medication Linked Item,Байланыстырылған дәрі-дәрмек позициясы
-Medication Order,Дәрі-дәрмек тағайындауы
+Medication Order,Дәрілік затты тағайындау
 Medication Orders,Дәрі-дәрмек тағайындаулары
-Medication Request,Дәрі-дәрмек тағайындауға сұраныс
+Medication Request,Дәрілік затқа сұраныс
 Medication Request Status,Дәрі-дәрмек сұранысының мәртебесі
 Medication Request Status Codes.,Дәрі-дәрмек сұранысы мәртебесінің кодтары.
 Medication Request(s) Created,Дәрі-дәрмек сұранысы (сұраныстары) жасалды
@@ -1235,11 +1230,10 @@ Mode of Payment,Төлем әдісі
 Moderate,Орташа
 Moderate Sensitivity,Орташа сезімталдық
 Monday,Дүйсенбі
-Monday ,Дүйсенбі 
 Month,Ай
 Month(s),Ай (айлар)
 Monthly,Айлық (Ай сайын)
-Monthly Therapy Sessions: ,Айлық терапия сеанстары: 
+Monthly Therapy Sessions:,Айлық терапия сеанстары:
 Months,Айлар
 More Info,Толығырақ мәлімет
 More Information,Толығырақ ақпарат
@@ -1345,14 +1339,14 @@ Number of Service Units,Қызмет көрсету бірліктерінің �
 Number of Service Units to be created should at least be 1,Жасалатын қызмет көрсету бірліктерінің саны кем дегенде 1 болуы тиіс
 Number of prints required for labelling the samples,Үлгілерді таңбалау (штрихкод басу) үшін қажетті басып шығару саны
 Numeric,Сандық (Деректер түрі)
-Nursing,Мейіргер ісі
-Nursing Care Plan,Мейіргерлік күтім жоспары
+Nursing,Мейірбике ісі
+Nursing Care Plan,Мейірбикелік күтім жоспары
 Nursing Checklist Template,Мейіргерлік бақылау парағының шаблоны
 Nursing Checklist Template Task,Мейіргерлік бақылау парағы шаблонының тапсырмасы
 Nursing Dialog,Мейіргер интерфейсі (Nursing Dialog)
 Nursing Progress,Мейіргерлік бақылау күнделігі (Nursing Progress)
 Nursing Snapshot,Мейіргерлік қысқаша шолу (Снапшот)
-Nursing Task,Мейіргерлік тапсырма
+Nursing Task,Мейірбике тапсырмасы
 Nursing Task cannot be 'Draft' after submission,Мейіргерлік тапсырма жіберілгеннен кейін 'Қарауыл' күйінде қала алмайды
 Nursing Tasks,Мейіргерлік тапсырмалар
 Nursing Tasks Created,Мейіргерлік тапсырмалар жасалды
@@ -1457,7 +1451,7 @@ Ordered By Practitioner,Тағайындаған медицина қызметк
 Ordered By Practitioner Name,Тағайындаған медицина қызметкерінің аты-жөні
 Ordered by Practitioner,Тағайындаған медицина қызметкері
 Ordered by Practitioner Name,Тағайындаған медицина қызметкерінің аты-жөні
-Orders,Тағайындаулар (Тапсырыстар)
+Orders,Тағайындаулар
 Orders Created from Treatment Counselling,Емдеу бойынша кеңес беру құжаты негізінде жасалған тағайындаулар
 Orders Html,Тағайындаулардың HTML коды
 Organism,Микроағза (Организм)
@@ -1473,7 +1467,7 @@ Out Patient Consulting Charge,Амбулаториялық консультац�
 Out Patient Consulting Charge Item,Амбулаториялық консультация қызметінің позициясы
 Out Patient SMS Alerts,Амбулаториялық SMS-ескертулер
 Out Patient SMS alerts,Амбулаториялық SMS-ескертулер
-Outpatient,Амбулатория (Емхана)
+Outpatient,Емхана
 Outpatient Consulting Charge is mandatory if you are setting Outpatient Consulting Charge Item,"Егер сіз амбулаториялық консультациялық қызмет позициясын орнатсаңыз, амбулаториялық консультация құнын көрсету міндетті"
 Outpatient Settings,Амбулатория баптаулары
 Outpatient Setup,Амбулаторияны баптау
@@ -1482,8 +1476,8 @@ Outstanding,Мерзімі өткен берешек (Төленбеген)
 Outstanding Amount,Қалдық (төленбеген) сомасы
 Outstanding Claims,Төленбеген сақтандыру талаптары
 Outstanding Claims Value,Төленбеген сақтандыру талаптарының құны
-Overlaps with another Availability: ,Басқа қолжетімділік уақытымен сәйкес келеді (қиылысады): 
-Overlaps with another Unavailability: ,Басқа қолжетімсіздік уақытымен сәйкес келеді (қиылысады): 
+Overlaps with another Availability:,Басқа қолжетімділік уақытымен сәйкес келеді (қиылысады):
+Overlaps with another Unavailability:,Басқа қолжетімсіздік уақытымен сәйкес келеді (қиылысады):
 Overrides the Default Price List in Insurance Payor Contract,Сақтандыру төлеушісінің келісімшартындағы әдепкі бағалар тізімін қайта анықтайды (өзгертеді)
 Overweight,Артық салмақ
 Page not found,Бет табылмады
@@ -1503,7 +1497,7 @@ Partly Collected,Жартылай жиналды
 Partly Invoiced,Жартылай шот ұсынылды
 Party (Customer),Қарсы тарап (Клиент)
 Passive,Пассивті
-Patient,Пациент
+Patient,Науқас
 Patient <b>{0}</b> is not linked to a Customer,Пациент <b>{0}</b> клиентпен байланыспаған
 Patient <b>{0}</b> is not linked to a Customer <b><a href='/app/Form/Patient/{1}'>{1}</a></b>,Пациент <b>{0}</b> мына клиентпен байланыспаған: <b><a href='/app/Form/Patient/{1}'>{1}</a></b>
 Patient Age,Пациенттің жасы
@@ -1512,9 +1506,9 @@ Patient Age From cannot be less than 0,Пациент жасы (бастап) 0-
 Patient Age To,Пациент жасы (дейін)
 Patient Age To cannot be less than 0,Пациент жасы (дейін) 0-ден кем болмауы тиіс
 Patient Age To cannot be less than Patient Age From,Пациент жасы (дейін) бастапқы жастан кем болмауы тиіс
-Patient Allergy,Пациенттің аллергиясы
-Patient Appointment,Пациентті қабылдауға жазылу құжаты
-Patient Appointment Analytics,Қабылдауға жазылу аналитикасы
+Patient Allergy,Пациент аллергиясы
+Patient Appointment,Қабылдауға жазылу
+Patient Appointment Analytics,Қабылдаулар аналитикасы
 Patient Appointment is already created,Пациентті қабылдауға жазылу құжаты бұрыннан жасалған
 Patient Appointments,Пациенттің қабылдауға жазылулары
 Patient Assessment,Пациентті бағалау
@@ -1530,11 +1524,11 @@ Patient Demographics,Пациенттің демографиялық мәлім�
 Patient Description,Пациенттің сипаттамасы
 Patient Details,Пациент мәліметтері
 Patient Education,Пациентті оқыту (ақпараттандыру)
-Patient Encounter,Пациентті қарап-тексеру (Қабылдау)
+Patient Encounter,Дәрігер қабылдауы
 Patient Encounter Diagnosis,Қарап-тексеру кезінде қойылған диагноз
 Patient Encounter Symptom,Қарап-тексеру кезіндегі симптом
 Patient Gender,Пациенттің жынысы
-Patient History,Пациенттің медициналық тарихы
+Patient History,Науқас тарихы
 Patient History Custom Document Type,Медициналық тарихтағы пайдаланушылық құжат түрі
 Patient History Settings,Медициналық тарих баптаулары
 Patient History Standard Document Type,Медициналық тарихтағы стандартты құжат түрі
@@ -1545,7 +1539,7 @@ Patient Insurance Coverage Details,Пациенттің сақтандыру қ�
 Patient Insurance Policy,Пациенттің сақтандыру полисі
 Patient Insurance Policy is required to create Insurance Coverage,Сақтандыру қамтуын жасау үшін пациенттің сақтандыру полисі қажет
 Patient Insurance Policy {0} is not valid as on {1},Пациенттің {0} сақтандыру полисі мына күнге жарамсыз: {1}
-Patient Medical Record,Пациенттің медициналық құжаты
+Patient Medical Record,Медициналық карта
 Patient Medical Record can only be created for submittable document types.,Пациенттің медициналық құжатын тек бекітуге (жіберуге) болатын құжат түрлері үшін ғана жасауға болады.
 Patient Name,Пациенттің аты-жөні
 Patient Name By,Пациенттің аты-жөнін қалыптастыру әдісі
@@ -1553,7 +1547,7 @@ Patient Payable,Пациент төлейтін сома
 Patient Portal,Пациент порталы
 Patient Prescriptions,Пациенттің рецепттері
 Patient Profile,Пациент профилі
-Patient Progress,Пациенттің емделу динамикасы (Прогресс)
+Patient Progress,Науқас динамикасы
 Patient Registration,Пациентті тіркеу
 Patient Relation,Пациенттің туыстық байланысы
 Patient already exist,Пациент бұрыннан бар
@@ -1569,7 +1563,7 @@ Patient {0} already has an active insurance policy {1} with the coverage plan {2
 Patient {0} is not admitted in the service unit {1},{0} пациенті {1} қызмет көрсету орнына (палатаға) жатқызылмаған
 Payment Account,Төлем шоты
 Payment Details,Төлем мәліметтері
-Payment Entry,Төлем құжаты
+Payment Entry,Төлем түсімі
 Payment Entry against Insurance Coverages {} via Insurance Claim {},{} сақтандыру талабы арқылы {} сақтандыру қамтуларына сәйкес төлем құжаты
 Payment Gateway,Төлем шлюзі
 Payment ID,Төлем ID-і
@@ -1652,8 +1646,8 @@ Post-Op,Отадан кейінгі (Постоперациялық)
 Post-op Nursing Checklist Template,Отадан кейінгі мейіргерлік бақылау парағының шаблоны
 Posting Date,Тіркеу күні (Өткізу күні)
 Posting Date Based on,Келесіге негізделген тіркеу күні
-Practitioner,Медицина қызметкері (Маман/Дәрігер)
-Practitioner Availability,Маманның қолжетімділігі (Жұмыс уақыты)
+Practitioner,Дәрігер
+Practitioner Availability,Дәрігердің қолжетімділігі
 Practitioner Availability End time must be after Start time.,Маман қолжетімділігінің аяқталу уақыты басталу уақытынан кейін болуы тиіс.
 Practitioner Availability Start and End times are required.,Маман қолжетімділігінің басталу және аяқталу уақыттарын көрсету міндетті.
 Practitioner Availability:,Маманның қолжетімділігі:
@@ -1661,7 +1655,7 @@ Practitioner Email,Маманның электрондық поштасы
 Practitioner Name,Маманның (дәрігердің) аты-жөні
 Practitioner Primary Address,Маманның негізгі мекенжайы
 Practitioner Primary Contact,Маманның негізгі байланыс нөмірі
-Practitioner Schedule,Маманның жұмыс кестесі
+Practitioner Schedule,Дәрігер кестесі
 Practitioner Schedule Not Found,Маманның жұмыс кестесі табылмады
 Practitioner Schedule:,Маманның жұмыс кестесі:
 Practitioner Schedules,Маманның жұмыс кестелері
@@ -1713,10 +1707,9 @@ Proposal,Ұсыныс
 PublicationStatus,ЖарияланымМәртебесі
 Pulse,Пульс
 Qty,Сен
-Quantity,Қатыс
 Quantity Invoiced,Шот-фактурадағы саны
 "Quantity in the stock UOM, which is what is issued",Берілетін тауардың қоймадағы өлшем бірлігіндегі саны
-Quantity not available for the following items in warehouse {0}. ,{0} қоймасында келесі тауарлар үшін қажетті саны қолжетімсіз. 
+Quantity not available for the following items in warehouse {0}.,{0} қоймасында келесі тауарлар үшін қажетті саны қолжетімсіз.
 Quantity:,Саны:
 Quarterly,Тоқсан сайын
 Raised For,Кім үшін жасалды
@@ -1758,7 +1751,7 @@ Recorded At,Тіркелген уақыты
 Recorded By,Тіркеген пайдаланушы
 Recorded On,Тіркелген күні
 Records,Жазбалар
-Records & History,Жазбалар және тарих
+Records & History,Медициналық жазбалар мен тарих
 Rectal,Ректальді
 Ref DocName,Сілтеме құжат атауы
 Ref DocType,Сілтеме құжат түрі
@@ -1904,7 +1897,7 @@ SMS Sent,SMS жіберілді
 "SMS not sent, please check SMS Settings","SMS жіберілмеді, SMS баптауларын тексеріңіз"
 SNOMED CT,SNOMED CT
 STAT,STAT (шұғыл)
-Sales Invoice,Сату шот-фактурасы
+Sales Invoice,Төлем шоты
 Sales Invoice Item,Шот-фактурадағы тауар/қызмет
 Sales Invoice Item Amount,Шот-фактурадағы тауар сомасы
 Sales Invoice Posting Date,Сату шот-фактурасын тіркеу күні
@@ -1992,18 +1985,17 @@ Series,Серия
 Service,Қызмет
 Service Definitions,Қызметтердің анықтамалары
 Service Details,Қызмет мәліметтері
-Service Request,Қызмет көрсетуге сұраныс
+Service Request,Медициналық қызметке өтінім
 Service Request Category,Қызмет көрсету сұранысының санаты
 Service Request Defaults,Қызмет көрсету сұранысының әдепкі баптаулары
 Service Request Reason,Қызмет көрсету сұранысының себебі
-Service Request Reason ,Қызмет көрсету сұранысының себебі 
 Service Request need to be invoiced before proceeding,Жалғастырмас бұрын қызмет көрсету сұранысына шот ұсынылуы керек
 Service Request(s) Created,Қызмет көрсетуге сұраныс(тар) жасалды
 Service Requests,Қызмет көрсету сұраныстары
 Service Template,Қызмет үлгісі
 Service Template Type,Қызмет үлгісінің түрі
 Service Type,Қызмет түрі
-Service Unit,Қызмет көрсету бөлімі
+Service Unit,Бөлімше / Кабинет
 Service Unit Capacity,Қызмет көрсету бөлімінің сыйымдылығы
 Service Unit Name,Қызмет көрсету бөлімінің атауы
 Service Unit Name and Company are mandatory to create Healthcare Service Units,Денсаулық сақтау қызмет бірліктерін жасау үшін Қызмет көрсету бөлімінің атауы мен Компания міндетті түрде қажет
@@ -2037,7 +2029,7 @@ Severe,Ауыр
 Severe Pain,Қатты ауырсыну
 Severity,Ауырлық деңгейі
 Shift,Ауысым (смена)
-Shift Handover,Ауысымды өткізу (қабылдау-өткізу)
+Shift Handover,Ауысымды тапсыру
 Short Interpretation,Қысқаша түсіндірме
 Shortage Qty,Жетіспейтін саны
 Show All Orders,Барлық тағайындауларды көрсету
@@ -2088,7 +2080,7 @@ Stock Consumption,Қорды жұмсау
 Stock Details,Қор мәліметтері
 Stock Entry,Қорды кіріске алу/шығыс ету
 Stock Entry {0} created,{0} қор құжаты жасалды
-Stock Entry {0} created and ,{0} қор құжаты жасалды және 
+Stock Entry {0} created and,{0} қор құжаты жасалды және
 Stock Qty,Қоймадағы саны
 Stock UOM,Қоймалық өлшем бірлігі
 Stock quantity to start the Procedure is not available in the Warehouse {0}. Do you want to record a Stock Entry?,Емшараны бастау үшін қажетті тауар саны {0} қоймасында жеткіліксіз. Қор құжатын тіркегіңіз келе ме?
@@ -2309,7 +2301,7 @@ Total Score Obtained,Алынған жалпы ұпай
 Total Sessions,Сеанстардың жалпы саны
 Total Sessions Completed,Аяқталған сеанстардың жалпы саны
 Total Sessions to Bill,Шот ұсынылатын сеанстардың жалпы саны
-Total Therapy Sessions: ,Терапия сеанстарының жалпы саны: 
+Total Therapy Sessions:,Терапия сеанстарының жалпы саны:
 Traceback,Қате ізі (Traceback)
 Training,Оқыту (тренинг)
 Transactions,Транзакциялар
@@ -2333,9 +2325,9 @@ Tree Details,Құрылым мәліметтері (Ағаш сипаттары)
 Tree Type,Құрылым түрі
 Triage,Триаж (Сұрыптау)
 Triage Date and Time,Триаж күні мен уақыты
-Triage Level,Триаж деңгейі
+Triage Level,Сұрыптау деңгейі (триаж)
 Triage Practitioner,Триаж жүргізген дәрігер
-Triage Queue,Триаж кезегі
+Triage Queue,Сұрыптау кезегі
 Triaged,Сұрыпталды (Триаж жасалды)
 Tuesday,Сейсенбі
 Type,Түрі
@@ -2399,7 +2391,7 @@ Video Conferencing disabled for group consultations,Топтық кеңесте�
 View,Қарау
 View Lab Tests,Зертханалық сынамаларды қарау
 Visits Completed,Аяқталған келулер (қабылдаулар)
-Vital Signs,Өмірлік маңызды көрсеткіштер
+Vital Signs,Өмірлік көрсеткіштер
 Vitals,Көрсеткіштер
 Vitals & Pain,Көрсеткіштер және ауырсыну
 Volume,Көлемі
@@ -2519,58 +2511,26 @@ validate_nursing_checklists,validate_nursing_checklists
 Bed Map,Төсек-орын картасы
 Ward Patients,Бөлімше пациенттері
 Surgery Patients,Хирургиялық пациенттер
-Vascular Surgery Patients,Тамыр хирургиясы пациенттері
+Vascular Surgery Patients,Тамырлы хирургия науқастары
 Urology Patients,Урологиялық пациенттер
 Gynecology Patients,Гинекологиялық пациенттер
 Cardiology Patients,Кардиологиялық пациенттер
 Neurology Patients,Неврологиялық пациенттер
-Internal Medicine Patients,Терапиялық пациенттер
+Internal Medicine Patients,Терапиялық науқастар
 Hematology Patients,Гематологиялық пациенттер
-Nephrology Patients,Нефрологиялық пациенттер
+Nephrology Patients,Нефрологиялық науқастар
 Pediatrics Patients,Педиатриялық пациенттер
 Private Ward Patients,Ақылы палата пациенттері
-ICU Patients,Жансақтау бөлімінің пациенттері
+ICU Patients,Реанимация науқастары
 Operating Block,Операциялық блок
 Emergency OR (3 rooms),Шұғыл операциялық блок (3 зал)
 Elective OR (10 rooms),Жоспарлы операциялық блок (10 зал)
 Almaty Healthcare,Almaty Healthcare
 Almaty Inpatient,Стационар
-Home,Басты бет
-Dashboard,Басқару панелі
-Patient,Пациент
-Practitioner,Дәрігер
-Healthcare Practitioner,Дәрігер
-Service Unit,Бөлімше / Кабинет
-Healthcare Service Unit,Бөлімше / Кабинет
-Patient Appointment,Қабылдауға жазылу
-Practitioner Availability,Дәрігердің қолжетімділігі
-Masters,Анықтамалықтар
-Practitioner Schedule,Дәрігер кестесі
-Medical Department,Медициналық бөлімше
-Records & History,Медициналық жазбалар мен тарих
-Patient History,Пациент тарихы
-Patient Progress,Пациент динамикасы
-Patient Medical Record,Медициналық карта
-Patient Allergy,Пациент аллергиясы
-Nursing,Мейірбике ісі
-Nursing Task,Мейірбике тапсырмасы
-Reports,Есептер
-Patient Appointment Analytics,Қабылдаулар аналитикасы
-Lab Test Report,Зертханалық талдаулар есебі
-Diagnosis Trends,Диагноздар динамикасы
-Logs,Журналдар
-Medication Alert Log,Дәрілік ескертулер журналы
 Healthcare Payment Reconciliation,Медициналық төлемдерді салыстыру
-Patient Encounter,Дәрігерлік қабылдау
-Inpatient Record,Стационарлық карта
-Lab Test,Зертханалық талдау
-Vital Signs,Өмірлік көрсеткіштер
-Clinical Note,Клиникалық жазба
-Discharge Summary,Шығару эпикризі
-Drug Prescription,Дәрі тағайындау
 Ward Tree View,Палаталар мен төсек-орындар ағашы
 Surgery (30 beds),Хирургия (30 төсек)
-Vascular Surgery (20 beds),Тамыр хирургиясы (20 төсек)
+Vascular Surgery (20 beds),Тамырлы хирургия (20 төсек)
 Urology (30 beds),Урология (30 төсек)
 Gynecology (30 beds),Гинекология (30 төсек)
 Cardiology (30 beds),Кардиология (30 төсек)
@@ -2593,8 +2553,156 @@ Emergency Department,Қабылдау бөлімі
 Emergency Zones,Шұғыл көмек аймақтары
 All ER Bays (9),Барлық қарау бокстары (9)
 ER Service Units,Шұғыл көмек бөлімшелері
-ICU Intensive Care Sheet,Қарқынды терапия парағы (ЖСБ)
+ICU Intensive Care Sheet,ЖТБ қарқынды терапия парағы
 Operation Protocol,Операция хаттамасы
-Anesthesia Record,Наркоз картасы және анестезия хаттамасы
+Anesthesia Record,Наркоз картасы
 Pretransfusion Epicrisis,Трансфузия алдындағы эпикриз
 Transfusion Protocol,Трансфузия хаттамасы
+No {0} created,«{0}» жазбалары әлі жасалмаған
+Create your first {0} to get started.,Жұмысты бастау үшін алғашқы «{0}» жазбасын жасаңыз.
+Add {0},{0} қосу
+AI Assistant,ЖИ-ассистент
+Inpatient Map,Стационар картасы
+Room / Ward,Кабинет / Палата
+Doctor Examination,Дәрігер қарауы
+Fluid Intake and Output,Сұйықтық теңгерімі
+Inpatient Departments,Стационар бөлімшелері
+Ward and Bed Tree,Палаталар мен төсектер ағашы
+Paid Ward (20 beds),Ақылы палата (20 төсек)
+ICU / Intensive Care (12 beds),Реанимация / ЖТБ (12 төсек)
+Department Patients,Бөлімше науқастары
+Surgical Patients,Хирургиялық науқастар
+Urological Patients,Урологиялық науқастар
+Gynecological Patients,Гинекологиялық науқастар
+Cardiological Patients,Кардиологиялық науқастар
+Neurological Patients,Неврологиялық науқастар
+Hematological Patients,Гематологиялық науқастар
+Pediatric Patients,Педиатриялық науқастар
+Paid Ward Patients,Ақылы палата науқастары
+Operating Suite,Операциялық блок
+Emergency Operating Room (3 rooms),Шұғыл операциялық бөлме (3 зал)
+Elective Operating Room (10 rooms),Жоспарлы операциялық бөлме (10 зал)
+ICU,Реанимация (ЖТБ)
+Operating Suite Home,Оперблок басты беті
+Surgery Schedule and Protocols,Операциялар жоспары мен хаттамалары
+Preoperative Assessments,Операция алдындағы қараулар
+Operating Tables,Операциялық үстелдер
+Emergency Operating Suite (6 tables),Шұғыл оперблок (6 үстел)
+Elective Operating Suite (10 tables),Жоспарлы оперблок (10 үстел)
+Operating Suite and Anesthesiology,Оперблок және Анестезиология
+Almaty Healthcare AI Assistant,Almaty Healthcare ЖИ Көмекшісі
+Your question or task,Сіздің сұрағыңыз немесе тапсырмаңыз
+Context,Контекст
+General mode,Жалпы режим
+Thinking...,Ойланудамын...
+Copy answer,Жауапты көшіру
+ICU / Surgery Protocols,ЖТБ / Хирургия хаттамалары
+Fill 24h shift hours,Ауысым сағаттарын толтыру (24 сағ)
+Hourly table is already filled.,Сағаттар кестесі толтырылған.
+Please add medications to the order table first.,Алдымен тағайындау кестесіне дәрілерді қосыңыз.
+AI is analyzing drug interactions...,ЖИ дәрілердің үйлесімділігін талдауда...
+AI Pharmacologist Report,ЖИ-фармаколог қорытындысы
+Check Compatibility (AI),Үйлесімділікті тексеру (ЖИ)
+Signing cancelled by user,Қол қоюды пайдаланушы болдырмады
+NCALayer response error,NCALayer жауап қатесі
+Sign via NCALayer (PC),NCALayer арқылы қол қою (ДК)
+Preparing document and waiting for NCALayer...,Құжатты дайындау және NCALayer күту...
+Document successfully signed with EDS!,Құжат ЭЦҚ-мен сәтті қол қойылды!
+EDS Signing (NCALayer),ЭЦҚ-мен қол қою (NCALayer)
+Sign with EDS,ЭЦҚ-мен қол қою
+Refresh 360° Summary,360° мәліметті жаңарту
+Emergency and Admission,Жедел жәрдем және қабылдау
+Admission / Examination,Қабылдау / Қарау
+All Examination Bays (9),Барлық қарау бокстары (9)
+Current Emergency Cases,Ағымдағы шұғыл жағдайлар
+Emergency Units,Шұғыл көмек бөлімшелері
+Time (Hour),Уақыт (сағат)
+BP (mmHg),АҚ (мм сын.бағ.)
+Heart Rate,ЖСЖ
+Heart Rate (bpm),ЖСЖ (соғу/мин)
+"Ventilation / O2 (mode, FiO2)","ӨЖЖ / O2 (режим, FiO2)"
+Infused (ml),Енгізілді (мл)
+Diuresis (ml),Диурез (мл)
+Medications / Notes,Дәрі-дәрмектер / Ескертпе
+Medications and Dose,Дәрі-дәрмектер және дозасы
+ICU Bed,ЖТБ төсегі
+Observation Date (Day),Бақылау күні (тәулік)
+Intensivist,Дәрігер-реаниматолог
+ICU Nurse,ЖТБ мейірбикесі
+"Glasgow Coma Scale (GCS, score)","Глазго кома шкаласы (GCS, балл)"
+Respiratory Support,Респираторлық қолдау
+Spontaneous Breathing,Өздігінен тыныс алу
+O2 Insufflation (mask/cannula),O2 инсуффляциясы (маска/канюля)
+NIV (CPAP / BiPAP),ӨЖЖ инвазивті емес (CPAP / BiPAP)
+Mechanical Ventilation (intubation / tracheostomy),ӨЖЖ (интубация / трахеостома)
+Intensivist Progress Note and Orders,Реаниматологтың жағдай күнделігі мен тағайындаулары
+Progress Note and Orders,Жағдай күнделігі мен тағайындаулар
+Hourly Monitoring (ICU),Сағаттық мониторинг (ЖТБ)
+Hourly Observation Chart,Сағаттық бақылау картасы
+24-Hour Fluid Balance,Тәуліктік су балансы
+Total Fluid Intake in 24h (ml),Тәулігіне енгізілген сұйықтық (мл)
+Total Fluid Output / Diuresis (ml),Тәулігіне бөлінген сұйықтық / диурез (мл)
+Fluid Balance (ml),Су балансы (мл)
+Electronic Digital Signature (NCA RK),Электрондық цифрлық қолтаңба (ҚР ҰКО)
+Signed with EDS,ЭЦҚ-мен қол қойылған
+Signed By and Timestamp,Кім және қашан қол қойды
+CAdES (CMS) Signature,CAdES (CMS) қолтаңбасы
+Start Date and Time,Басталу күні мен уақыты
+Operating Surgeon,Операция жасаушы хирург
+Assistants,Ассистенттер
+Anesthesiologist,Анестезиолог
+Scrub Nurse,Операциялық мейірбике
+Diagnoses and Procedure Name,Диагноздар және операция атауы
+Preoperative Diagnosis (ICD-10),Операция алдындағы диагноз (АХЖ-10)
+Operation Name,Операция атауы
+Postoperative Diagnosis,Операциядан кейінгі диагноз
+Operation Course Description,Операция барысының сипаттамасы
+Operation Course,Операция барысы
+Blood Loss (ml),Қан жоғалту (мл)
+Drains and Tampons,Дренаждар мен тампондар
+Histology Specimen,Гистологияға алынған материал
+Anesthesia Date,Анестезия күні
+Anesthesiologist-Intensivist,Анестезиолог-реаниматолог
+Nurse Anesthetist,Мейірбике-анестезист
+ASA Physical Status Score,ASA шкаласы бойынша қауіп
+Anesthesia Type,Анестезия түрі
+General (Endotracheal),Жалпы (ЭТН)
+Total Intravenous (TIVA),Тотальды к/і (ТВА)
+Spinal,Жұлындық
+Epidural,Эпидуральды
+Regional / Nerve Block,Өткізгіштік
+Local,Жергілікті
+Premedication and Induction,Премедикация және индукция
+Premedication,Премедикация
+Airway Management,Тыныс жолдарының өткізгіштігін қамтамасыз ету
+Anesthesia Chart (Monitoring),Наркоз картасы (Мониторинг)
+Anesthesia Stages,Анестезия кезеңдері
+Anesthesia Course and Emergence,Анестезия ағымы және шығу
+Infusion Volume / Diuresis,Инфузия көлемі / диурез
+Anesthesia Protocol and Emergence,Анестезия хаттамасы және шығу
+Date and Time,Күні мен уақыты
+Attending Physician,Емдеуші дәрігер
+Recipient Blood Group,Реципиенттің қан тобы
+Rh Factor,Резус-фактор (Rh)
+Phenotype / Antibodies,Фенотип / Антиденелер
+Transfusion Justification,Трансфузия негіздемесі
+"Blood Counts (Hb, Ht, Platelets)","Қан көрсеткіштері (Hb, Ht, Тромбоциттер)"
+Indications and Lack of Alternatives,Көрсеткіштер және баламалардың болмауы
+Blood Component and Volume (ml),Қан компоненті және көлемі (мл)
+Transfusion Start,Трансфузияның басталуы
+Transfusiologist,Дәрігер-трансфузиолог
+Blood Component,Қан компоненті
+Container No. / Donation Code,Контейнер № / Донация коды
+Blood Center and Expiry Date,Қан орталығы және жарамдылық мерзімі
+Volume (ml),Көлемі (мл)
+Compatibility Tests,Үйлесімділік сынамалары
+Recipient Blood Group Check,Реципиент қан тобын бақылау
+Donor Blood Group Check,Донор қан тобын бақылау
+Individual Compatibility,Жеке үйлесімділік
+Biological Compatibility Test,Биологиялық сынама
+Compatible (no reactions),Үйлесімді (реакция жоқ)
+Incompatible,Үйлесімсіз
+Observation (15 / 30 / 60 min),Бақылау (15 / 30 / 60 мин)
+"BP, HR, Temp and Diuresis Dynamics","АҚ, ЖСЖ, t° және диурез динамикасы"
+Complications,Асқынулар
+No complications observed,Асқынулар байқалмады

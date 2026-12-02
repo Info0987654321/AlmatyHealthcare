@@ -388,5 +388,65 @@
   "patient_care_type": null,
   "portal_image": null,
   "show_in_portal": 0
+ },
+ {
+  "department": "Лаборатория",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:43.681782",
+  "name": "Лаборатория",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Лучевая диагностика",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:43.893259",
+  "name": "Лучевая диагностика",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Нейрохирургия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:44.108253",
+  "name": "Нейрохирургия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Травматология",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:44.323866",
+  "name": "Травматология",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "ОРИТ",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:44.737109",
+  "name": "ОРИТ",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Приёмное отделение",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:42.953553",
+  "name": "Приёмное отделение",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
  }
 ]

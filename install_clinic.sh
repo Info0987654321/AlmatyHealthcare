@@ -51,3 +51,10 @@ echo "Готово! Откройте https://$SITE_NAME и пройдите Setu
 echo "После мастера настройки выполните: bench --site $SITE_NAME migrate"
 bench --site "$SITE_NAME" execute almatyhealthcare.seed_loader.load_all
 echo "============================================================"
+
+# 5. Настройка политик информационной безопасности (Единые требования РК)
+bench set-config -g socketio_host 127.0.0.1
+bench --site "$SITE_NAME" set-config developer_mode 0
+bench --site "$SITE_NAME" execute frappe.db.set_value --args '["System Settings", "System Settings", {"enable_password_policy": 1, "minimum_password_score": 3, "allow_consecutive_login_attempts": 5, "allow_login_after_fail": 900, "session_expiry": "00:30:00", "session_expiry_mobile": "01:00:00", "force_user_to_reset_password": 90}]'
+bench --site "$SITE_NAME" mariadb -e "SET SQL_SAFE_UPDATES=0; UPDATE \`tabDocType\` SET track_changes=1 WHERE module LIKE 'Almaty%' OR name IN ('Patient', 'Patient Encounter', 'Inpatient Record', 'Inpatient Medication Order', 'Inpatient Medication Entry', 'Clinical Procedure', 'Lab Test', 'Vital Signs');"
+bench --site "$SITE_NAME" clear-cache

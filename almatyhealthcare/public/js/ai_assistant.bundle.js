@@ -6,7 +6,7 @@ $(document).ready(function () {
                 position: fixed; bottom: 20px; right: 20px; z-index: 1050;
                 border-radius: 50px; padding: 10px 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);
             ">
-                ✨ ${__("ИИ Помощник")}
+                ✨ ${__("AI Assistant")}
             </button>
         `).appendTo('body');
 
@@ -15,23 +15,23 @@ $(document).ready(function () {
             let current_docname = (typeof cur_frm !== 'undefined' && cur_frm && cur_frm.doc) ? cur_frm.doc.name : null;
 
             let d = new frappe.ui.Dialog({
-                title: __("ИИ Ассистент Almaty Healthcare"),
+                title: __("Almaty Healthcare AI Assistant"),
                 fields: [
                     {
-                        label: __("Ваш вопрос или задача"),
+                        label: __("Your question or task"),
                         fieldname: 'prompt',
                         fieldtype: 'Small Text',
                         reqd: 1,
-                        description: current_doctype ? `${__("Контекст")}: ${__(current_doctype)} (${current_docname})` : __("Общий режим")
+                        description: current_doctype ? `${__("Context")}: ${__(current_doctype)} (${current_docname})` : __("General mode")
                     },
                     {
                         fieldname: 'response_area',
                         fieldtype: 'HTML'
                     }
                 ],
-                primary_action_label: __("Отправить"),
+                primary_action_label: __("Send"),
                 primary_action(values) {
-                    d.fields_dict.response_area.$wrapper.html(`<div class="text-muted">${__("Думаю...")}</div>`);
+                    d.fields_dict.response_area.$wrapper.html(`<div class="text-muted">${__("Thinking...")}</div>`);
                     frappe.call({
                         method: 'almatyhealthcare.api.ai_assistant.ask_gemini',
                         args: {
@@ -46,7 +46,7 @@ $(document).ready(function () {
                                 wrapper.html(`
                                     <div style="display: flex; justify-content: flex-end; margin-top: 8px;">
                                         <button type="button" class="btn btn-xs btn-default almaty-copy-ai-btn">
-                                            ${__("Копировать ответ")}
+                                            ${__("Copy answer")}
                                         </button>
                                     </div>
                                     <div class="almaty-ai-output" style="background: var(--bg-light-gray); padding: 12px; border-radius: 8px; margin-top: 6px; max-height: 350px; overflow-y: auto;">
@@ -126,7 +126,7 @@ if (addMatch) {
                 method: 'almatyhealthcare.api.locale.switch_language',
                 args: { lang: selected_lang },
                 callback: function () {
-                    window.location.reload();
+                    localStorage.clear(); sessionStorage.clear(); localStorage.clear(); sessionStorage.clear(); window.location.reload();
                 }
             });
         });

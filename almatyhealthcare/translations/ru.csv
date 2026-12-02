@@ -1,5 +1,5 @@
- Quantity, Количество
- out of {0}, из {0}
+Quantity,Количество
+out of {0},из {0}
 ", Mobile {}",", Моб. телефон {}"
 5.0.0,5.0.0
 <b><a href='/app/Form/Healthcare Settings'>Healthcare Settings</a></b>,<b><a href='/app/Form/Healthcare Settings'>Настройки здравоохранения</a></b>
@@ -152,7 +152,7 @@ Against Inpatient Medication Order Entry,На основании позиции 
 Age,Возраст
 Age From,Возраст с
 Age To,Возраст до
-Age: ,Возраст: 
+Age:,Возраст:
 Alcohol Consumption (Past),Употребление алкоголя (в прошлом)
 Alcohol Consumption (Present),Употребление алкоголя (в настоящее время)
 Alcohol past use,Употребление алкоголя в прошлом
@@ -322,7 +322,7 @@ Blood Product,Компонент крови / Препарат крови
 Body Part,Часть тела
 Body Part Link,Связь части тела
 Body Parts,Части тела
-Body Temperature,Температура тела
+Body Temperature,t° тела
 Bold,Полужирный
 Book,Записать / Забронировать
 Book an appointment,Записать на прием
@@ -341,10 +341,10 @@ Cancelled,Отменено
 "Cannot Submit, not all samples are marked as 'Collected'.","Невозможно провести, не все образцы отмечены как 'Собраны'."
 "Cannot cancel, {0} taken against Fee Validity {1}. Cancel {2} first.","Невозможно отменить, {0} оформлен по сроку действия оплаты {1}. Сначала отмените {2}."
 Cannot check in a {0} appointment,Невозможно зарегистрировать прибытие для приема со статусом {0}
-Cannot create Unavailable block: it conflicts with existing Patient Appointment(s): ,Невозможно создать блок недоступности: он конфликтует с существующими записями пациентов на прием: 
+Cannot create Unavailable block: it conflicts with existing Patient Appointment(s):,Невозможно создать блок недоступности: он конфликтует с существующими записями пациентов на прием:
 Cannot create an active care plan for a {0} admission,Невозможно создать активный план ухода для госпитализации со статусом {0}
 "Cannot link existing Item Code {}, UOM {} does not match with Item Stock UOM","Невозможно привязать существующий код номенклатуры {}, ед. изм. {} не совпадает со складской единицей измерения номенклатуры"
-Cannot mark Inpatient Record as Discharged since there are unbilled services. ,"Невозможно отметить карту стационара как выписанную, так как имеются неоплаченные услуги. "
+Cannot mark Inpatient Record as Discharged since there are unbilled services.,"Невозможно отметить карту стационара как выписанную, так как имеются неоплаченные услуги."
 Cannot set the status of {0},Невозможно установить статус для {0}
 Canonical Mapping,Каноническое сопоставление
 Captured,Заблокировано / Списано
@@ -403,7 +403,7 @@ Claims Receivable Account is mandatory for Company {},Счет дебиторс�
 Client ID,Идентификатор клиента (Client ID)
 Client Secret,Секрет клиента (Client Secret)
 Clinical,Клинический
-Clinical Note,Клиническая заметка
+Clinical Note,Клинический дневник
 Clinical Note Type,Тип клинической заметки
 Clinical Notes,Клинические заметки
 Clinical Procedure,Клиническая процедура
@@ -498,7 +498,7 @@ Consumption Details,Детали списания
 Consumption Invoiced,Списание выставлено в счет
 Contact & Address,Контакты и адрес
 Contact HTML,HTML Контакта
-Contact: ,Контакт: 
+Contact:,Контакт:
 Container Closure Color,Цвет крышки контейнера
 Contract Details,Детали договора
 Contraindicated,Противопоказано
@@ -590,7 +590,7 @@ Customer {0} is created.,Контрагент {0} успешно создан.
 Customer {0} updated,Контрагент {0} обновлен
 Cuts,Порезы / трещины
 Daily,Ежедневно
-Dashboard,Панель индикаторов
+Dashboard,Дашборд
 Data,Данные
 Data — what you observed,"Данные — то, что вы обнаружили / наблюдали"
 Date,Дата
@@ -646,7 +646,6 @@ Denied,Отклонено
 Department,Отделение
 Department wise Patient Appointments,Записи пациентов на прием по отделениям
 Description,Описание
-Description ,Описание 
 Descriptive,Описательный
 Descriptive Test,Описательный тест
 Descriptive Test Result,Результат описательного теста
@@ -655,7 +654,7 @@ Descriptive Toggle,Переключатель описательного вид�
 Designation,Должность
 Details,Подробности
 Diagnosis,Диагноз
-Diagnosis Trends,Тенденции по диагнозам
+Diagnosis Trends,Динамика диагнозов
 Diagnostic,Диагностический
 Diagnostic Report,Диагностическое заключение
 Diagnostics,Диагностика
@@ -717,7 +716,7 @@ Drug,Лекарственное средство
 Drug Code,Код лекарства
 Drug Name,Наименование лекарства
 Drug Name / Description,Наименование / Описание лекарства
-Drug Prescription,Назначение лекарственных средств
+Drug Prescription,Назначение лекарств
 Due,Ожидается / Срок
 Due Date,Срок оплаты
 Duplicate,Дубликат
@@ -733,7 +732,7 @@ Edit Exercise Step,Редактировать этап упражнения
 Eligibility,Право на страховое покрытие
 Eligibility Applicable for,Покрытие применимо для
 Eligibility Details,Детали применимости покрытия
-Eligibility For ,Страховое покрытие для 
+Eligibility For,Страховое покрытие для
 Eligibility Plan,План проверки страховых условий
 Email,Email
 Email Id,Адрес эл. почты
@@ -801,7 +800,6 @@ Expected Result Time,Планируемое время результата
 Expected a Patient Appointment,Ожидалась запись пациента на прием
 Expected and Discharge dates cannot be less than Admission Schedule date,Планируемая дата и дата выписки не могут быть раньше даты запланированной госпитализации
 Experimental,Экспериментальный
-Experimental ,Экспериментальный 
 Expired,Истек
 Expiry Date for the Insurance Policy cannot be a past date,Дата окончания действия страхового полиса не может быть в прошлом
 External,Внешний
@@ -860,7 +858,7 @@ Furry,Обложенный (язык)
 Gateway Name,Название шлюза
 Gender,Пол
 Gender (if unidentified),Пол (если не установлен)
-Gender: ,Пол: 
+Gender:,Пол:
 General types of reference range.,Основные типы референсных значений.
 Generate Billables,Сформировать счета
 Generating OTP...,Генерация одноразового пароля (OTP)...
@@ -905,7 +903,7 @@ Healthcare Activity,Медицинская деятельность
 Healthcare Administrator,Администратор здравоохранения
 Healthcare Insurance Policy,Полис медицинского страхования
 Healthcare Payment Record,Запись о медицинской оплате
-Healthcare Practitioner,Медицинский работник / Врач
+Healthcare Practitioner,Врач
 Healthcare Practitioner (Primary),Лечащий врач (основной)
 Healthcare Practitioner (Secondary),Медицинский работник (второстепенный)
 Healthcare Practitioner not available on {0},Медицинский работник недоступен: {0}
@@ -915,7 +913,7 @@ Healthcare Service,Медицинская услуга
 Healthcare Service Insurance Coverage,Страховое покрытие медицинских услуг
 Healthcare Service Items,Позиции медицинских услуг
 Healthcare Service Template,Шаблон медицинской услуги
-Healthcare Service Unit,Подразделение медицинских услуг (кабинет/палата)
+Healthcare Service Unit,Кабинет / Палата
 Healthcare Service Unit Tree,Дерево подразделений медицинских услуг
 Healthcare Service Unit Type,Тип подразделения медицинских услуг
 Healthcare Service Unit Type cannot have both {0} and {1},Тип подразделения медицинских услуг не может одновременно иметь {0} и {1}
@@ -929,7 +927,7 @@ Held,Приостановлено
 Hidden when writing a new note; existing notes keep their type,Скрыто при создании новой записи; у существующих записей тип сохраняется
 High Sensitivity,Высокая чувствительность
 Hold,Удержать / Приостановить
-Home,Главная / На дому
+Home,Главная
 Hospital,Больница / Клиника
 Hour,Час
 "How the patient reacted, for example rash, angioedema, anaphylaxis","Как отреагировал пациент, например: сыпь, ангионевротический отек, анафилаксия"
@@ -951,7 +949,7 @@ If New Container,Если новый контейнер
 "If enabled, diagnostic details tab will show on patient portal","Если включено, вкладка с диагностическими данными будет отображаться на портале пациента"
 "If this Healthcare Practitioner also works for the In-Patient Department, set the inpatient visit charge for this Practitioner.","Если этот медицинский работник также работает в стационарном отделении, установите для него стоимость визита к стационарному пациенту."
 "If this Healthcare Practitioner works for the In-Patient Department, create a service item for Inpatient Visits.","Если этот медицинский работник работает в стационарном отделении, создайте позицию услуги для стационарных визитов."
-"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation. ","Если флажок снят, позиция будет недоступна в счетах на оплату (Sales Invoices) для выставления счетов, но сможет использоваться при создании групповых тестов."
+"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation.","Если флажок снят, позиция будет недоступна в счетах на оплату (Sales Invoices) для выставления счетов, но сможет использоваться при создании групповых тестов."
 "If you want to send SMS alert on Patient Registration, you can enable this option. Similary, you can set up Out Patient SMS alerts for other functionalities in this section. Click","Если вы хотите отправлять SMS-оповещения при регистрации пациентов, вы можете включить эту опцию. Аналогично, в этом разделе можно настроить SMS-уведомления для амбулаторных пациентов и других функций. Нажмите"
 "If you want to track Payroll and other HRMS operations for a Practitoner, create an Employee and link it here.","Если вы хотите отслеживать расчет заработной платы и другие кадровые операции (HRMS) для практикующего врача, создайте сотрудника и привяжите его здесь."
 "If you wish to override default accounts settings and configure the Income and Receivable accounts for Healthcare, you can do so here.","Если вы хотите переопределить настройки учетных записей по умолчанию и настроить счета доходов и дебиторской задолженности для здравоохранения, это можно сделать здесь."
@@ -960,7 +958,6 @@ Image,Изображение
 Imaging,Визуализация / Лучевая диагностика
 Imaging Toggle,Переключатель визуализации
 Immutable,Неизменяемый
-Immutable ,Неизменяемый 
 In Months,В месяцах
 In Process,В процессе
 In Progress,Выполняется
@@ -976,7 +973,7 @@ Indicates the mechanism used to compare versions to determine which is more curr
 Indicator Color,Цвет индикатора
 "Information to help easily interpret the test report, will be printed as part of the Lab Test result.","Информация, помогающая легко интерпретировать отчет об анализе, будет распечатана как часть результатов лабораторного теста."
 Inhalation,Ингаляционно
-Inpatient,Стационар / Госпитализация
+Inpatient,Стационар
 Inpatient Billables,Оплачиваемые стационарные услуги
 Inpatient Consulting Charge is mandatory if you are setting Inpatient Consulting Charge Item,"Стоимость консультации в стационаре обязательна, если вы указываете позицию стоимости консультации в стационаре"
 Inpatient Details,Данные стационара
@@ -987,7 +984,7 @@ Inpatient Medication Order Entry,Ввод назначения лекарств 
 Inpatient Medication Orders,Назначения лекарств в стационаре
 Inpatient Medication Orders updated successfully,Назначения лекарств в стационаре успешно обновлены
 Inpatient Occupancy,Занятость мест в стационаре
-Inpatient Record,История болезни стационара
+Inpatient Record,Карта стационара
 Inpatient Record Item,Элемент истории болезни стационара
 Inpatient Settings,Настройки стационара
 Inpatient Status,Статус госпитализации
@@ -999,7 +996,6 @@ Instructions to be printed on the worksheet,Инструкции для выво
 Insufficient Data,Недостаточно данных
 Insufficient Stock,Недостаточно запасов на складе
 Insurance,Страхование
-Insurance ,Страхование 
 Insurance Claim,Страховое требование
 Insurance Claim Coverage,Покрытие страхового требования
 Insurance Claim Credit Days,Кредитные дни по страховому требованию
@@ -1107,7 +1103,7 @@ Lab Test,Лабораторный анализ
 Lab Test Group Template,Шаблон группы лабораторных анализов
 Lab Test Item {0} already exist,Позиция лабораторного анализа {0} уже существует
 Lab Test Name,Название лабораторного анализа
-Lab Test Report,Отчет по лабораторным анализам
+Lab Test Report,Отчет по анализам
 Lab Test Sample,Образец для лабораторного анализа
 Lab Test Template,Шаблон лабораторного анализа
 Lab Test UOM,Ед. изм. лабораторного анализа
@@ -1162,7 +1158,7 @@ Mark Rejected,Отметить как отклоненное
 Marking Collected...,Маркировка как собранного...
 Marley Health,Marley Health
 Married,В браке
-Masters,Основные справочники
+Masters,Справочники
 Max number of visit,Максимальное количество визитов
 Maximum Appointments,Максимум записей
 Maximum Capacity:,Максимальная вместимость:
@@ -1173,15 +1169,15 @@ Maximum billable quantity exceeded by {0},Максимальное оплачи�
 "Meaning of a reference range, used by Observation Reference Range.","Значение референсного интервала, используемое в справочнике референсных интервалов обследований."
 Medical Codes,Медицинские коды
 Medical Coding,Медицинское кодирование
-Medical Department,Медицинское отделение
+Medical Department,Отделение
 Medical History,Анамнез жизни и заболеваний
-Medical Record,Медицинская карта
+Medical Record,Медкарта
 Medical Records,Медицинские карты
 Medical Value,Медицинское значение
 Medical history,Анамнез
 Medication,Лекарственное средство
 Medication Administration,Введение (применение) лекарственного средства
-Medication Alert Log,Журнал предупреждений по лекарственным средствам
+Medication Alert Log,Журнал предупреждений по лекарствам
 Medication Alerts,Предупреждения по лекарственным средствам
 Medication Blocked,Применение лекарственного средства заблокировано
 Medication Class,Класс лекарственных средств
@@ -1230,11 +1226,10 @@ Mode of Payment,Способ оплаты
 Moderate,Умеренная степень
 Moderate Sensitivity,Умеренная чувствительность
 Monday,Понедельник
-Monday ,Понедельник 
 Month,Месяц
 Month(s),Месяц(ев)
 Monthly,Ежемесячно
-Monthly Therapy Sessions: ,Сеансы терапии за месяц: 
+Monthly Therapy Sessions:,Сеансы терапии за месяц:
 Months,Месяцы
 More Info,Дополнительная информация
 More Information,Дополнительная информация
@@ -1341,14 +1336,14 @@ Number of Service Units,Количество медицинских подраз
 Number of Service Units to be created should at least be 1,Количество создаваемых медицинских подразделений должно быть не менее 1
 Number of prints required for labelling the samples,"Количество этикеток, необходимое для маркировки образцов"
 Numeric,Числовой
-Nursing,Сестринское дело
+Nursing,Сестринский уход
 Nursing Care Plan,План сестринского ухода
 Nursing Checklist Template,Шаблон сестринского чек-листа
 Nursing Checklist Template Task,Задача из шаблона сестринского чек-листа
 Nursing Dialog,Сестринское диалоговое окно
 Nursing Progress,Динамика сестринского ухода
 Nursing Snapshot,Сводка сестринского ухода
-Nursing Task,Задача медсестры
+Nursing Task,Сестринское задание
 Nursing Task cannot be 'Draft' after submission,Задача медсестры не может оставаться в статусе «Черновик» после отправки
 Nursing Tasks,Задачи медсестры
 Nursing Tasks Created,Задачи медсестры созданы
@@ -1469,7 +1464,7 @@ Out Patient Consulting Charge,Стоимость амбулаторной кон
 Out Patient Consulting Charge Item,Услуга амбулаторной консультации
 Out Patient SMS Alerts,SMS-уведомления для амбулаторных пациентов
 Out Patient SMS alerts,SMS-уведомления для амбулаторных пациентов
-Outpatient,Амбулатория
+Outpatient,Поликлиника
 Outpatient Consulting Charge is mandatory if you are setting Outpatient Consulting Charge Item,"Стоимость амбулаторной консультации обязательна, если вы указываете услугу амбулаторной консультации"
 Outpatient Settings,Настройки амбулатории
 Outpatient Setup,Настройка амбулатории
@@ -1478,8 +1473,8 @@ Outstanding,Ожидает оплаты
 Outstanding Amount,Оставшаяся сумма к оплате
 Outstanding Claims,Неоплаченные требования
 Outstanding Claims Value,Сумма неоплаченных требований
-Overlaps with another Availability: ,Пересекается с другим временем доступности: 
-Overlaps with another Unavailability: ,Пересекается с другим временем недоступности: 
+Overlaps with another Availability:,Пересекается с другим временем доступности:
+Overlaps with another Unavailability:,Пересекается с другим временем недоступности:
 Overrides the Default Price List in Insurance Payor Contract,Переопределяет прайс-лист по умолчанию в договоре со страховщиком
 Overweight,Избыточный вес
 Page not found,Страница не найдена
@@ -1508,9 +1503,9 @@ Patient Age From cannot be less than 0,Значение «Возраст пац�
 Patient Age To,Возраст пациента до
 Patient Age To cannot be less than 0,Значение «Возраст пациента до» не может быть меньше 0
 Patient Age To cannot be less than Patient Age From,Значение «Возраст пациента до» не может быть меньше значения «Возраст пациента от»
-Patient Allergy,Аллергия пациента
-Patient Appointment,Запись пациента на прием
-Patient Appointment Analytics,Аналитика записей пациентов на прием
+Patient Allergy,Аллергии пациента
+Patient Appointment,Запись на прием
+Patient Appointment Analytics,Аналитика приемов
 Patient Appointment is already created,Запись пациента на прием уже создана
 Patient Appointments,Записи пациента на прием
 Patient Assessment,Оценка состояния пациента
@@ -1526,11 +1521,11 @@ Patient Demographics,Демографические данные пациент�
 Patient Description,Описание состояния пациента
 Patient Details,Данные пациента
 Patient Education,Обучение пациента
-Patient Encounter,Прием / случай медицинского обслуживания
+Patient Encounter,Консультирование по вопросам лечения
 Patient Encounter Diagnosis,Диагноз амбулаторного приема
 Patient Encounter Symptom,Симптом амбулаторного приема
 Patient Gender,Пол пациента
-Patient History,История болезни пациента
+Patient History,История пациента
 Patient History Custom Document Type,Пользовательский тип документа истории болезни
 Patient History Settings,Настройки истории болезни пациента
 Patient History Standard Document Type,Стандартный тип документа истории болезни
@@ -1541,7 +1536,7 @@ Patient Insurance Coverage Details,Детали страхового покры�
 Patient Insurance Policy,Страховой полис пациента
 Patient Insurance Policy is required to create Insurance Coverage,Для создания страхового покрытия требуется страховой полис пациента
 Patient Insurance Policy {} is not valid as on {},Страховой полис пациента {} недействителен на дату {}
-Patient Medical Record,Медицинская карта пациента
+Patient Medical Record,Медицинская карта
 Patient Medical Record can only be created for submittable document types.,Медицинская карта пациента может быть создана только для типов документов с возможностью отправки (проведения).
 Patient Name,ФИО пациента
 Patient Name By,Формат ФИО пациента
@@ -1549,7 +1544,7 @@ Patient Payable,К оплате пациентом
 Patient Portal,Портал пациента
 Patient Prescriptions,Назначения рецептов пациентам
 Patient Profile,Профиль пациента
-Patient Progress,Динамика состояния пациента
+Patient Progress,Динамика пациента
 Patient Registration,Регистрация пациента
 Patient Relation,Родственник / связанное лицо пациента
 Patient already exist,Пациент уже существует
@@ -1648,8 +1643,8 @@ Post-Op,Послеоперационный
 Post-op Nursing Checklist Template,Шаблон послеоперационного сестринского чек-листа
 Posting Date,Дата проведения
 Posting Date Based on,Дата проведения на основании
-Practitioner,Медицинский специалист
-Practitioner Availability,Доступность медицинского специалиста
+Practitioner,Врач
+Practitioner Availability,Доступность врача
 Practitioner Availability End time must be after Start time.,Время окончания доступности специалиста должно быть позже времени начала.
 Practitioner Availability Start and End times are required.,Требуется указать время начала и окончания доступности медицинского специалиста.
 Practitioner Availability:,Доступность медицинского специалиста:
@@ -1657,7 +1652,7 @@ Practitioner Email,Электронная почта медицинского с
 Practitioner Name,ФИО медицинского специалиста
 Practitioner Primary Address,Основной адрес медицинского специалиста
 Practitioner Primary Contact,Основной контакт медицинского специалиста
-Practitioner Schedule,График работы медицинского специалиста
+Practitioner Schedule,Расписание врача
 Practitioner Schedule Not Found,График работы медицинского специалиста не найден
 Practitioner Schedule:,График работы медицинского специалиста:
 Practitioner Schedules,Графики работы медицинского специалиста
@@ -1710,10 +1705,9 @@ Proposal,Предложение
 PublicationStatus,СтатусПубликации
 Pulse,Пульс
 Qty,Кол-во
-Quantity,Количество
 Quantity Invoiced,Количество к оплате
 "Quantity in the stock UOM, which is what is issued","Количество в складских единицах измерения (ЕИ), в которых производится выдача"
-Quantity not available for the following items in warehouse {0}. ,Недостаточно количества для следующих позиций на складе {0}. 
+Quantity not available for the following items in warehouse {0}.,Недостаточно количества для следующих позиций на складе {0}.
 Quantity:,Количество:
 Quarterly,Ежеквартально
 Raised For,Создано для
@@ -1755,7 +1749,7 @@ Recorded At,Время записи
 Recorded By,Кто записал
 Recorded On,Дата записи
 Records,Записи
-Records & History,Записи и история
+Records & History,Медкарты и история
 Rectal,Ректально
 Ref DocName,Имя связанного документа
 Ref DocType,Тип связанного документа
@@ -1993,14 +1987,13 @@ Service Request,Заявка на медицинскую услугу
 Service Request Category,Категория заявок на услуги
 Service Request Defaults,Значения по умолчанию для заявок на услуги
 Service Request Reason,Причина заявки на услугу
-Service Request Reason ,Причина заявки на услугу 
 Service Request need to be invoiced before proceeding,Для продолжения необходимо выставить счет по заявке на услугу
 Service Request(s) Created,Заявки на медицинские услуги созданы
 Service Requests,Заявки на медицинские услуги
 Service Template,Шаблон медицинской услуги
 Service Template Type,Тип шаблона медицинской услуги
 Service Type,Тип медицинской услуги
-Service Unit,Медицинское отделение / Кабинет
+Service Unit,Кабинет / Палата
 Service Unit Capacity,Вместимость медицинского отделения
 Service Unit Name,Название медицинского отделения / кабинета
 Service Unit Name and Company are mandatory to create Healthcare Service Units,Название медицинского отделения и компания обязательны для создания объектов структуры
@@ -2086,7 +2079,7 @@ Stock Consumption,Расход запасов / Списание материа�
 Stock Details,Данные о запасах / Складские детали
 Stock Entry,Складское перемещение / Операция с запасами
 Stock Entry {0} created,Операция с запасами {0} создана
-Stock Entry {0} created and ,Операция с запасами {0} создана и 
+Stock Entry {0} created and,Операция с запасами {0} создана и
 Stock Qty,Складское количество
 Stock UOM,Складская единица измерения
 Stock quantity to start the Procedure is not available in the Warehouse {0}. Do you want to record a Stock Entry?,Складской запас для начала процедуры отсутствует на складе {0}. Хотите оформить складскую операцию (Stock Entry)?
@@ -2307,7 +2300,7 @@ Total Score Obtained,Всего набрано баллов
 Total Sessions,Всего сеансов
 Total Sessions Completed,Всего завершено сеансов
 Total Sessions to Bill,Всего сеансов к оплате
-Total Therapy Sessions: ,Всего сеансов терапии: 
+Total Therapy Sessions:,Всего сеансов терапии:
 Traceback,След ошибки (Traceback)
 Training,Обучение
 Transactions,Транзакции
@@ -2331,7 +2324,7 @@ Tree Details,Сведения об иерархии (дереве)
 Tree Type,Тип дерева
 Triage,Сортировка (Триаж)
 Triage Date and Time,Дата и время медицинской сортировки
-Triage Level,Уровень сортировки (триажа)
+Triage Level,Уровень сортировки (триаж)
 Triage Practitioner,Специалист по медицинской сортировке
 Triage Queue,Очередь на сортировку
 Triaged,Сортировка пройдена
@@ -2397,7 +2390,7 @@ Video Conferencing disabled for group consultations,Видеоконференц
 View,Посмотреть
 View Lab Tests,Посмотреть лабораторные анализы
 Visits Completed,Посещений выполнено
-Vital Signs,Основные показатели состояния (Жизненные показатели)
+Vital Signs,Жизненные показатели
 Vitals,Жизненные показатели
 Vitals & Pain,Жизненные показатели и боль
 Volume,Объем
@@ -2532,39 +2525,7 @@ Operating Block,Операционный блок
 Emergency OR (3 rooms),Экстренная операционная (3 зала)
 Elective OR (10 rooms),Плановая операционная (10 залов)
 Almaty Inpatient,Стационар
-Home,Главная
-Dashboard,Дашборд
-Patient,Пациент
-Practitioner,Врач
-Healthcare Practitioner,Врач
-Service Unit,Кабинет / Палата
-Healthcare Service Unit,Кабинет / Палата
-Patient Appointment,Запись на прием
-Practitioner Availability,Доступность врача
-Masters,Справочники
-Practitioner Schedule,Расписание врача
-Medical Department,Отделение
-Records & History,Медкарты и история
-Patient History,История пациента
-Patient Progress,Динамика пациента
-Patient Medical Record,Медицинская карта
-Patient Allergy,Аллергии пациента
-Nursing,Сестринский уход
-Nursing Task,Сестринское задание
-Reports,Отчеты
-Patient Appointment Analytics,Аналитика приемов
-Lab Test Report,Отчет по анализам
-Diagnosis Trends,Динамика диагнозов
-Logs,Журналы
-Medication Alert Log,Журнал предупреждений по лекарствам
 Healthcare Payment Reconciliation,Сверка медицинских платежей
-Patient Encounter,Осмотр врача
-Inpatient Record,Карта стационара
-Lab Test,Лабораторный анализ
-Vital Signs,Жизненные показатели
-Clinical Note,Клинический дневник
-Discharge Summary,Выписной эпикриз
-Drug Prescription,Назначение лекарств
 Ward Tree View,Дерево палат и коек
 Surgery (30 beds),Хирургия (30 коек)
 Vascular Surgery (20 beds),Сосудистая хирургия (20 коек)
@@ -2592,6 +2553,154 @@ All ER Bays (9),Все смотровые боксы (9)
 ER Service Units,Подразделения экстренной помощи
 ICU Intensive Care Sheet,Лист интенсивной терапии ОРИТ
 Operation Protocol,Протокол операции
-Anesthesia Record,Наркозная карта и протокол анестезии
+Anesthesia Record,Наркозная карта
 Pretransfusion Epicrisis,Претрансфузионный эпикриз
 Transfusion Protocol,Протокол трансфузии
+No {0} created,Записи «{0}» ещё не созданы
+Create your first {0} to get started.,"Создайте первую запись «{0}», чтобы начать работу."
+Add {0},Добавить {0}
+AI Assistant,ИИ-ассистент
+Inpatient Map,Карта стационара
+Room / Ward,Кабинет / Палата
+Doctor Examination,Осмотр врача
+Fluid Intake and Output,Регистрация поступления и выделения жидкости
+Inpatient Departments,Отделения стационара
+Ward and Bed Tree,Дерево палат и коек
+Paid Ward (20 beds),Платная палата (20 коек)
+ICU / Intensive Care (12 beds),Реанимация / ОРИТ (12 коек)
+Department Patients,Пациенты отделений
+Surgical Patients,Хирургические пациенты
+Urological Patients,Урологические пациенты
+Gynecological Patients,Гинекологические пациенты
+Cardiological Patients,Кардиологические пациенты
+Neurological Patients,Неврологические пациенты
+Hematological Patients,Гематологические пациенты
+Pediatric Patients,Педиатрические пациенты
+Paid Ward Patients,Пациенты платных палат
+Operating Suite,Операционный блок
+Emergency Operating Room (3 rooms),Экстренная операционная (3 зала)
+Elective Operating Room (10 rooms),Плановая операционная (10 залов)
+ICU,ОРИТ
+Operating Suite Home,Главная оперблока
+Surgery Schedule and Protocols,План и протоколы операций
+Preoperative Assessments,Предоперационные осмотры
+Operating Tables,Операционные столы
+Emergency Operating Suite (6 tables),Экстренный оперблок (6 столов)
+Elective Operating Suite (10 tables),Плановый оперблок (10 столов)
+Operating Suite and Anesthesiology,Оперблок и Анестезиология
+Almaty Healthcare AI Assistant,ИИ Ассистент Almaty Healthcare
+Your question or task,Ваш вопрос или задача
+Context,Контекст
+General mode,Общий режим
+Thinking...,Думаю...
+Copy answer,Копировать ответ
+ICU / Surgery Protocols,Протоколы ОРИТ / Хирургии
+Fill 24h shift hours,Заполнить часы смены (24 ч)
+Hourly table is already filled.,Таблица часов уже заполнена.
+Please add medications to the order table first.,Сначала добавьте препараты в таблицу назначений.
+AI is analyzing drug interactions...,ИИ анализирует совместимость препаратов...
+AI Pharmacologist Report,Заключение ИИ-фармаколога
+Check Compatibility (AI),Проверить совместимость (ИИ)
+Signing cancelled by user,Подписание отменено пользователем
+NCALayer response error,Ошибка ответа от NCALayer
+Sign via NCALayer (PC),Через NCALayer (ПК)
+Preparing document and waiting for NCALayer...,Подготовка документа и ожидание NCALayer...
+Document successfully signed with EDS!,Документ успешно подписан ЭЦП!
+EDS Signing (NCALayer),Подписание ЭЦП (NCALayer)
+Sign with EDS,Подписать ЭЦП
+Refresh 360° Summary,Обновить сводку 360°
+Emergency and Admission,Скорая помощь и прием
+Admission / Examination,Прием / Осмотр
+All Examination Bays (9),Все смотровые боксы (9)
+Current Emergency Cases,Текущие экстренные случаи
+Emergency Units,Подразделения экстренной помощи
+Time (Hour),Время (час)
+BP (mmHg),АД (мм рт.ст.)
+Heart Rate,ЧСС
+Heart Rate (bpm),ЧСС (уд/мин)
+"Ventilation / O2 (mode, FiO2)","ИВЛ / O2 (режим, FiO2)"
+Infused (ml),Введено (мл)
+Diuresis (ml),Диурез (мл)
+Medications / Notes,Препараты / Примечание
+Medications and Dose,Препараты и доза
+ICU Bed,Койка ОРИТ
+Observation Date (Day),Дата наблюдения (сутки)
+Intensivist,Врач-реаниматолог
+ICU Nurse,Медсестра ОРИТ
+"Glasgow Coma Scale (GCS, score)","Шкала ком Глазго (GCS, баллы)"
+Respiratory Support,Респираторная поддержка
+Spontaneous Breathing,Самостоятельное дыхание
+O2 Insufflation (mask/cannula),Инсуффляция O2 (маска/канюли)
+NIV (CPAP / BiPAP),НИВЛ (CPAP / BiPAP)
+Mechanical Ventilation (intubation / tracheostomy),ИВЛ (интубация / трахеостома)
+Intensivist Progress Note and Orders,Дневник состояния и назначения реаниматолога
+Progress Note and Orders,Дневник состояния и назначения
+Hourly Monitoring (ICU),Почасовой мониторинг (ОРИТ)
+Hourly Observation Chart,Почасовая карта наблюдения
+24-Hour Fluid Balance,Суточный водный баланс
+Total Fluid Intake in 24h (ml),Всего введено жидкости за сутки (мл)
+Total Fluid Output / Diuresis (ml),Всего выделено / диурез (мл)
+Fluid Balance (ml),Водный баланс (мл)
+Electronic Digital Signature (NCA RK),Электронная цифровая подпись (НУЦ РК)
+Signed with EDS,Подписано ЭЦП
+Signed By and Timestamp,Кем и когда подписано
+CAdES (CMS) Signature,Подпись CAdES (CMS)
+Start Date and Time,Дата и время начала
+Operating Surgeon,Оперирующий хирург
+Assistants,Ассистенты
+Anesthesiologist,Анестезиолог
+Scrub Nurse,Операционная медсестра
+Diagnoses and Procedure Name,Диагнозы и название операции
+Preoperative Diagnosis (ICD-10),Предоперационный диагноз (МКБ-10)
+Operation Name,Название операции
+Postoperative Diagnosis,Послеоперационный диагноз
+Operation Course Description,Описание хода операции
+Operation Course,Ход операции
+Blood Loss (ml),Кровопотеря (мл)
+Drains and Tampons,Дренажи и тампоны
+Histology Specimen,Материал на гистологию
+Anesthesia Date,Дата анестезии
+Anesthesiologist-Intensivist,Анестезиолог-реаниматолог
+Nurse Anesthetist,Медсестра-анестезист
+ASA Physical Status Score,Риск по шкале ASA
+Anesthesia Type,Вид анестезии
+General (Endotracheal),Общая (ЭТН)
+Total Intravenous (TIVA),Тотальная в/в (ТВА)
+Spinal,Спинальная
+Epidural,Эпидуральная
+Regional / Nerve Block,Проводниковая
+Local,Местная
+Premedication and Induction,Премедикация и индукция
+Premedication,Премедикация
+Airway Management,Обеспечение проходимости ДП
+Anesthesia Chart (Monitoring),Наркозная карта (Мониторинг)
+Anesthesia Stages,Этапы анестезии
+Anesthesia Course and Emergence,Течение и выход из анестезии
+Infusion Volume / Diuresis,Объем инфузии / диурез
+Anesthesia Protocol and Emergence,Протокол анестезии и выход
+Date and Time,Дата и время
+Attending Physician,Лечащий врач
+Recipient Blood Group,Группа крови реципиента
+Rh Factor,Резус-фактор (Rh)
+Phenotype / Antibodies,Фенотип / Антитела
+Transfusion Justification,Обоснование трансфузии
+"Blood Counts (Hb, Ht, Platelets)","Показатели крови (Hb, Ht, Тромбоциты)"
+Indications and Lack of Alternatives,Показания и отсутствие альтернатив
+Blood Component and Volume (ml),Компонент крови и объем (мл)
+Transfusion Start,Начало трансфузии
+Transfusiologist,Врач-трансфузиолог
+Blood Component,Компонент крови
+Container No. / Donation Code,№ контейнера / Код донации
+Blood Center and Expiry Date,Центр крови и срок годности
+Volume (ml),Объем (мл)
+Compatibility Tests,Пробы на совместимость
+Recipient Blood Group Check,Контроль группы реципиента
+Donor Blood Group Check,Контроль группы донора
+Individual Compatibility,Индивидуальная совместимость
+Biological Compatibility Test,Биологическая проба
+Compatible (no reactions),Совместима (реакций нет)
+Incompatible,Несовместима
+Observation (15 / 30 / 60 min),Наблюдение (15 / 30 / 60 мин)
+"BP, HR, Temp and Diuresis Dynamics","Динамика АД, ЧСС, t° и диуреза"
+Complications,Осложнения
+No complications observed,Осложнений не наблюдалось

@@ -13,7 +13,6 @@ def load_all():
     import_icd10(os.path.join(seed_dir, "Code Value.xlsx"))
     import_medications(os.path.join(seed_dir, "reestr_2026-11-05.xlsx"))
     create_role_profiles()
-    setup_eds_fields()
     setup_mz_connector_fields() 
     
     from almatyhealthcare.surgery_forms import setup_all as setup_surgery
@@ -136,9 +135,7 @@ def import_medications(filepath):
 
     print(f"Итого добавлено препаратов в справочник: {count}")
 
-def create_role_profiles()
-    setup_eds_fields()
-    setup_mz_connector_fields():
+def create_role_profiles():
     profiles = {
         "Клиника: Главврач / Администратор": [
             "Healthcare Administrator",

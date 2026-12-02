@@ -1,9 +1,9 @@
 app_name = "almatyhealthcare"
 app_title = "Almatyhealthcare"
-app_publisher = "AlmatyHealthcare"
+app_publisher = "Tleubaev Erkin Junusbekovich"
 app_description = "Almatyhealthcare"
 app_email = "info@almaty.one"
-app_license = "gpl-3.0"
+app_license = "Proprietary"
 
 required_apps = ["frappe", "erpnext", "healthcare"]
 
@@ -30,7 +30,7 @@ override_doctype_class = {
 add_to_apps_screen = [
 	{
 		"name": "almatyhealthcare",
-		"logo": "/assets/healthcare/images/healthcare.svg",
+		"logo": "/assets/almatyhealthcare/images/healthcare.svg",
 		"title": "Almaty Healthcare",
 		"route": "/desk/almaty-healthcare",
 	}
@@ -84,6 +84,13 @@ add_to_apps_screen = [
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {
+    "Patient": "public/js/patient_360.js",
+    "Patient Encounter": "public/js/drug_interaction.js",
+    "Inpatient Medication Order": "public/js/drug_interaction.js"
+}
+
+
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -340,8 +347,6 @@ fixtures = [
     {"dt": "Item", "filters": [["is_stock_item", "=", 0]]},
     "Lab Test Template"
 ]
-
-#app_include_js = "/assets/almatyhealthcare/js/almatyhealthcare.js"
 
 #------------------
 after_migrate = ["almatyhealthcare.seed_rk.run"]
