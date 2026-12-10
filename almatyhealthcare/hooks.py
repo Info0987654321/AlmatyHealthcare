@@ -98,6 +98,10 @@ doctype_js = {
 doc_events = {
     "Patient": {
         "validate": "almatyhealthcare.patient_validation.validate_patient_iin"
+    },
+    "Sales Invoice": {
+        "on_submit": "almatyhealthcare.utils.medical_bridge.on_sales_invoice_submit",
+        "on_cancel": "almatyhealthcare.utils.medical_bridge.on_sales_invoice_cancel"
     }
 }
 
@@ -323,44 +327,54 @@ doc_events = {
 # ignore_translatable_strings_from = []
 
 fixtures = [
-    # 1. Весь ваш интерфейс, поля и скрипты
+    # 1. Интерфейс, поля, скрипты и печатные формы ТОЛЬКО вашего модуля
     {"dt": "Form Tour", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Workspace", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Custom Field", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Property Setter", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Client Script", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Server Script", "filters": [["module", "like", "Almaty%"]]},
-    {"dt": "Print Format", "filters": [["standard", "=", "No"]]},
+    {"dt": "Print Format", "filters": [["module", "like", "Almaty%"]]},
     {"dt": "Sidebar", "filters": [["app", "=", "almatyhealthcare"]]},
-
-
-    # 2. Права и роли (если вы настраивали доступ для врачей, медсестер, лаборантов)
-    {"dt": "Custom DocPerm"},
-    {"dt": "Role", "filters": [["name", "in", ["Healthcare Receptionist"]]]},
-    {"dt": "Role Profile", "filters": [["name", "like", "Клиника:%"]]},
-    {"dt": "Module Profile", "filters": [["name", "in", [
-        "Главный врач",
-        "Модули: Лаборант",
-        "Модули: Медсестра",
-        "Модули: Регистратура",
-        "Модули: Только медицина (Врач)"
-    ]]]},
-    {"dt": "Custom Role"},
-    {"dt": "Translation", "filters": [["language", "=", "ru"]]},
     {"dt": "Report", "filters": [["module", "like", "Almaty%"]]},
 
+    # 2. Права и роли ТОЛЬКО для медицинского персонала
+    {
+        "dt": "Role",
+        "filters": [["name", "in", [
+            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User"
+        ]]]
+    },
+    {
+        "dt": "Custom DocPerm",
+        "filters": [["role", "in", [
+            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User"
+        ]]]
+    },
+    {"dt": "Role Profile", "filters": [["name", "like", "Клиника:%"]]},
+    {
+        "dt": "Module Profile",
+        "filters": [["name", "in", [
+            "Главный врач",
+            "Модули: Лаборант",
+            "Модули: Медсестра",
+            "Модули: Регистратура",
+            "Модули: Только медицина (Врач)"
+        ]]]
+    },
 
-
-    # 3. Обезличенные медицинские справочники
+    # 3. Медицинские справочники (без общих услуг бухгалтерии)
     "Medical Department",
     "Healthcare Service Unit Type",
     "Sample Type",
     "Appointment Type",
     {"dt": "Item Group", "filters": [["name", "in", ["Services", "Laboratory", "Diagnostics"]]]},
-    {"dt": "Item", "filters": [["is_stock_item", "=", 0]]},
+    {
+        "dt": "Item",
+        "filters": [["item_group", "in", ["Laboratory", "Diagnostics"]]]
+    },
     "Lab Test Template"
 ]
-
 #------------------
 after_migrate = ["almatyhealthcare.seed_rk.run"]
 

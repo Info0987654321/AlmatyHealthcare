@@ -2771,3 +2771,14 @@ Specialty,Специальность
 Specimen {0} not found,Образец (проба) {0} не найден
 Urgency,Срочность
 specimen_id and non-empty results list are required,Требуется указать specimen_id и непустой список результатов
+GCS Score,Оценка по шкале комы Глазго (GCS)
+ICU Doctor,Врач ОРИТ (реаниматолог)
+ICU Observation Order,Лист наблюдения в ОРИТ
+ICU Vital Log,Журнал витальных показателей ОРИТ
+MAP,Среднее артериальное давление (СрАД)
+RASS Score,Оценка по шкале возбуждения-седации Ричмонда (RASS)
+SpO2 (%),Сатурация SpO2 (%)
+Spontaneous,Спонтанное дыхание
+Total Qty (Units),Общее количество (ед.)
+Ventilation / O2 Mode,Режим ИВЛ / оксигенотерапии
+Ventilation Mode,Режим ИВЛ
