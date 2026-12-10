@@ -5,132 +5,6 @@
     "module": "Almaty Setup"
    },
    {
-    "module": "EDI"
-   },
-   {
-    "module": "Subcontracting"
-   },
-   {
-    "module": "Bulk Transaction"
-   },
-   {
-    "module": "Telephony"
-   },
-   {
-    "module": "Communication"
-   },
-   {
-    "module": "Quality Management"
-   },
-   {
-    "module": "ERPNext Integrations"
-   },
-   {
-    "module": "Regional"
-   },
-   {
-    "module": "Maintenance"
-   },
-   {
-    "module": "Portal"
-   },
-   {
-    "module": "Assets"
-   },
-   {
-    "module": "Utilities"
-   },
-   {
-    "module": "Support"
-   },
-   {
-    "module": "Stock"
-   },
-   {
-    "module": "Manufacturing"
-   },
-   {
-    "module": "Setup"
-   },
-   {
-    "module": "Selling"
-   },
-   {
-    "module": "Projects"
-   },
-   {
-    "module": "Buying"
-   },
-   {
-    "module": "CRM"
-   },
-   {
-    "module": "Accounts"
-   },
-   {
-    "module": "Users"
-   },
-   {
-    "module": "Data"
-   },
-   {
-    "module": "Build"
-   },
-   {
-    "module": "System"
-   },
-   {
-    "module": "Flow"
-   },
-   {
-    "module": "Studio"
-   },
-   {
-    "module": "Automation"
-   },
-   {
-    "module": "Printing"
-   },
-   {
-    "module": "Integrations"
-   },
-   {
-    "module": "Desk"
-   },
-   {
-    "module": "Geo"
-   },
-   {
-    "module": "Custom"
-   },
-   {
-    "module": "Email"
-   },
-   {
-    "module": "Workflow"
-   },
-   {
-    "module": "Website"
-   },
-   {
-    "module": "Core"
-   },
-   {
-    "module": "Almatyhealthcare"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Module Profile",
-  "modified": "2026-12-02 22:04:25.634382",
-  "module_profile_name": "Модули: Только медицина (Врач)",
-  "name": "Модули: Только медицина (Врач)"
- },
- {
-  "block_modules": [
-   {
-    "module": "Almaty Setup"
-   },
-   {
     "module": "Almaty Insurance"
    },
    {
@@ -337,6 +211,132 @@
   "modified": "2026-12-01 19:35:41.334591",
   "module_profile_name": "Главный врач",
   "name": "Главный врач"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "Almatyhealthcare"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-02 22:04:25.634382",
+  "module_profile_name": "Модули: Только медицина (Врач)",
+  "name": "Модули: Только медицина (Врач)"
  },
  {
   "block_modules": [

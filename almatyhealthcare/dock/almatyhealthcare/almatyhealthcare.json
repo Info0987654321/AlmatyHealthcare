@@ -35,7 +35,7 @@
    "icon": "siren",
    "link_to": "Almaty Emergency",
    "link_type": "Sidebar",
-   "title": "Almaty Emergency"
+   "title": "Emergency"
   },
   {
    "added": 0,
@@ -68,9 +68,17 @@
    "link_to": "Almaty Setup",
    "link_type": "Sidebar",
    "title": "Setup"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "calendar-heart",
+   "link_to": "Almaty ICU",
+   "link_type": "Sidebar",
+   "title": "ICU"
   }
  ],
- "modified": "2026-11-24 17:13:36.733893",
+ "modified": "2026-12-05 23:53:25.564031",
  "modified_by": "Administrator",
  "name": "almatyhealthcare",
  "owner": "Administrator",

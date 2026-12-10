@@ -338,7 +338,7 @@ Bottom,Төменгі жағы
 Brand,Бренд (Саудалық атауы)
 Break,Үзіліс
 Browse Medication,Дәрі-дәрмектерді қарап шығу
-Cancel,Бас тарту (Болдырмау)
+Cancel,Бас тарту
 Cancel Admission,Ауруханаға жатқызудан бас тарту
 Cancelled,Бас тартылды (Болдырылмады)
 "Cannot Cancel, Insurance Claim already Completed / Partly Paid","Бас тарту мүмкін емес, сақтандыру талабы (претензия) аяқталған немесе ішінара төленген"
@@ -1343,7 +1343,7 @@ Nursing,Мейірбике ісі
 Nursing Care Plan,Мейірбикелік күтім жоспары
 Nursing Checklist Template,Мейіргерлік бақылау парағының шаблоны
 Nursing Checklist Template Task,Мейіргерлік бақылау парағы шаблонының тапсырмасы
-Nursing Dialog,Мейіргер интерфейсі (Nursing Dialog)
+Nursing Dialog,Мейіргер интерфейсі
 Nursing Progress,Мейіргерлік бақылау күнделігі (Nursing Progress)
 Nursing Snapshot,Мейіргерлік қысқаша шолу (Снапшот)
 Nursing Task,Мейірбике тапсырмасы
@@ -1933,9 +1933,9 @@ Scan,Сканерлеу
 Scan a wristband or type a patient to search,Іздеу үшін білезікті сканерлеңіз немесе пациенттің атын теріңіз
 Scan wristband or search patient,Білезікті сканерлеңіз немесе пациентті іздеңіз
 Schedule,Кесте
-Schedule Admission,Қабылдауды жоспарлау
+Schedule Admission,Госпитализация
 Schedule Details,Кесте мәліметтері
-Schedule Discharge,Шығаруды жоспарлау
+Schedule Discharge,Шығару
 Schedule Dose Before (Minutes),Дозаны жоспарлау алдында (минут)
 Schedule Name,Кесте атауы
 Scheduled,Жоспарланды
@@ -2596,7 +2596,7 @@ Context,Контекст
 General mode,Жалпы режим
 Thinking...,Ойланудамын...
 Copy answer,Жауапты көшіру
-ICU / Surgery Protocols,ЖТБ / Хирургия хаттамалары
+ICU / Surgery Protocols,Протоколдар
 Fill 24h shift hours,Ауысым сағаттарын толтыру (24 сағ)
 Hourly table is already filled.,Сағаттар кестесі толтырылған.
 Please add medications to the order table first.,Алдымен тағайындау кестесіне дәрілерді қосыңыз.
@@ -2609,7 +2609,7 @@ Sign via NCALayer (PC),NCALayer арқылы қол қою (ДК)
 Preparing document and waiting for NCALayer...,Құжатты дайындау және NCALayer күту...
 Document successfully signed with EDS!,Құжат ЭЦҚ-мен сәтті қол қойылды!
 EDS Signing (NCALayer),ЭЦҚ-мен қол қою (NCALayer)
-Sign with EDS,ЭЦҚ-мен қол қою
+Sign with EDS,ЭЦҚ
 Refresh 360° Summary,360° мәліметті жаңарту
 Emergency and Admission,Жедел жәрдем және қабылдау
 Admission / Examination,Қабылдау / Қарау
@@ -2706,3 +2706,79 @@ Observation (15 / 30 / 60 min),Бақылау (15 / 30 / 60 мин)
 "BP, HR, Temp and Diuresis Dynamics","АҚ, ЖСЖ, t° және диурез динамикасы"
 Complications,Асқынулар
 No complications observed,Асқынулар байқалмады
+Quantity,Саны
+out of {0},{0} ішінен
+Age:,Жасы:
+"Cannot create Unavailable block: it conflicts with existing Patient Appointment(s):","Қолжетімсіздік блогын жасау мүмкін емес: пациенттің бар жазбаларымен сәйкессіздік бар:"
+Cannot mark Inpatient Record as Discharged since there are unbilled services.,Пациентті шығару мүмкін емес: төленбеген қызметтер бар.
+Citizenship (Country),Азаматтығы (елі)
+Completed Sessions,Аяқталған сеанстар
+Contact:,Байланыс:
+Description,Сипаттамасы
+Descriptive Result,Сипаттамалық нәтиже
+Eligibility For,Алу құқығы
+Escape,Шығу
+Experimental,Эксперименттік
+Foreign Passport Number,Шетелдік төлқұжат нөмірі
+Gender:,Жынысы:
+Healthcare Receptionist,Тіркеу орнының әкімшісі
+IIN (UID),ЖСН (Бірегей сәйкестендіргіш)
+Immutable,Өзгертілмейтін
+Inpatient Record {0} does not belong to patient {1},{0} стационар картасы {1} пациентіне тиесілі емес
+Insurance,Сақтандыру
+Interactant B Type,Өзара әрекеттесуші екінші компоненттің түрі
+Monday,Дүйсенбі
+Monthly Therapy Sessions:,Ай сайынғы терапия сеанстары:
+No IIN (Unknown / Foreigner),ЖСН жоқ (Белгісіз / Шетелдік)
+No active orders found for selected Patient,Таңдалған пациент үшін белсенді тағайындаулар табылмады
+No active procedure orders found for the selected Patient,Таңдалған пациент үшін белсенді емшара тағайындаулары табылмады
+Only a Pending procedure can be started,Тек «Күтуде» мәртебесіндегі емшараны бастауға болады
+Only a procedure that is In Progress can be completed,Тек «Орындалуда» мәртебесіндегі емшараны аяқтауға болады
+Overlaps with another Availability:,Басқа қолжетімділік уақытымен сәйкес келеді:
+Overlaps with another Unavailability:,Басқа қолжетімсіздік блогымен сәйкес келеді:
+"Position In Queue after ""Check In""","Тіркеуден (Check In) кейінгі кезектегі орны"
+Quantity not available for the following items in warehouse {0}.,{0} қоймасында келесі позициялар үшін жеткілікті мөлшер жоқ.
+Sales Date,Сату күні
+Save the Patient change before selecting a report template.,Есеп үлгісін таңдамас бұрын пациент картасындағы өзгерістерді сақтаңыз.
+Service Request Reason,Қызметке жолдама беру себебі
+Stock Entry {0} created and,{0} қойма өткізбесі жасалды және
+Total Sales,Барлық сатылымдар
+Total Therapy Sessions:,Барлық терапия сеанстары:
+"Video conferencing enabled for {},",{} үшін бейнеконференцбайланыс қосылды,
+Almaty Surgery,Хирургия (Almaty Surgery)
+Anesthesia Monitoring Item,Анестезиологиялық мониторинг параметрі
+CITO,CITO (Шұғыл)
+Comment / Hours,Түсініктеме / Сағаттар
+Conclusion,Қорытынды
+Consult Time,Кеңес беру уақыты
+Dosage / Route,Дозасы / Енгізу жолы
+Examinations,Зерттеулер
+Help Tour,Оқыту туры
+ICU Hourly Monitoring Item,РҚТБ сағаттық мониторинг көрсеткіші
+ICU Medication Order,РҚТБ тағайындау парағы
+ICU Specialist Consultation,РҚТБ-дағы маман кеңесі
+Infusion Rate,Инфузия жылдамдығы
+Laboratory tests,Зертханалық талдаулар
+Medication/Treatment Chart (24h),Тағайындаулар мен емшаралар парағы (24 сағ)
+Ordering tests,Талдауларды тағайындау
+Prescribing medications,Дәрі-дәрмектерді тағайындау
+Received from analyzer: {0},Анализатордан алынды: {0}
+Specialists,Мамандар
+Specialty,Мамандығы
+Specimen {0} not found,{0} үлгісі (сынама) табылмады
+Urgency,Шұғылдық
+specimen_id and non-empty results list are required,specimen_id және бос емес нәтижелер тізімін көрсету қажет
+API-ключ Gemini не настроен,Gemini API-кілті бапталмаған
+Добавьте хотя бы один препарат,Кем дегенде бір дәрілік препарат қосыңыз
+Доступ запрещен,Қолжетімділікке тыйым салынған
+"ИВЛ / O2 (режим, FiO2)","ӨЖЖ / O2 (режим, FiO2)"
+Недостаточно прав для загрузки результатов анализатора,Анализатор нәтижелерін жүктеу үшін құқықтар жеткіліксіз
+Некорректный формат JSON в параметре results,results параметріндегі JSON пішімі қате
+Ошибка при обращении к ИИ-сервису. Проверьте логи.,ЖИ-сервисіне жүгіну кезінде қате пайда болды. Логтарды тексеріңіз.
+Пациент не найден,Пациент табылмады
+Подпись CAdES (CMS),CAdES (CMS) қолтаңбасы
+Превышен максимальный размер пакета (не более 200 показателей),Пакеттің максималды өлшемі асып кетті (200 көрсеткіштен аспауы тиіс)
+Заключение ИИ-фармаколога,ЖИ-фармакологтың қорытындысы
+ID документа в ЭПЗ МЗ РК,ҚР ДСМ ЭДС-дағы құжат ID-і
+SHA-256 слепок документа,Құжаттың SHA-256 ізі
+Интеграция с МЗ РК (ЭПЗ / Smart Bridge),ҚР ДСМ-мен интеграция (ЭДС / Smart Bridge)

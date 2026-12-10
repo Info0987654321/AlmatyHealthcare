@@ -2,6 +2,33 @@
  {
   "docstatus": 0,
   "doctype": "Role Profile",
+  "modified": "2026-12-02 17:08:58.347584",
+  "name": "Клиника: Регистратор (Ресепшен)",
+  "role_profile": "Клиника: Регистратор (Ресепшен)",
+  "roles": [
+   {
+    "role": "Healthcare Receptionist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-02 21:24:37.898590",
+  "name": "Клиника: Медсестра",
+  "role_profile": "Клиника: Медсестра",
+  "roles": [
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Employee"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
   "modified": "2026-12-02 21:26:16.972617",
   "name": "Клиника: Главврач / Администратор",
   "role_profile": "Клиника: Главврач / Администратор",
@@ -35,33 +62,6 @@
    },
    {
     "role": "Auditor"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-12-02 17:08:58.347584",
-  "name": "Клиника: Регистратор (Ресепшен)",
-  "role_profile": "Клиника: Регистратор (Ресепшен)",
-  "roles": [
-   {
-    "role": "Healthcare Receptionist"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-12-02 21:24:37.898590",
-  "name": "Клиника: Медсестра",
-  "role_profile": "Клиника: Медсестра",
-  "roles": [
-   {
-    "role": "Nursing User"
-   },
-   {
-    "role": "Employee"
    }
   ]
  },

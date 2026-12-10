@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-11-26 13:55:17.132664",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "hour_time",
+  "bp",
+  "pulse",
+  "spo2",
+  "temp_c",
+  "ventilation_mode",
+  "infusion_ml",
+  "diuresis_ml",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "hour_time",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Time (Hour)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bp",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BP (mmHg)"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Heart Rate"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "temp_c",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Body Temperature"
+  },
+  {
+   "fieldname": "ventilation_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ventilation / O2 Mode"
+  },
+  {
+   "fieldname": "infusion_ml",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Infused (ml)"
+  },
+  {
+   "fieldname": "diuresis_ml",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Diuresis (ml)"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Medications / Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-05 12:08:38.701363",
+ "modified_by": "Administrator",
+ "module": "Almaty ICU",
+ "name": "ICU Hourly Monitoring Item",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

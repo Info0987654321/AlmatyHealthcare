@@ -230,16 +230,6 @@
   "show_in_portal": 0
  },
  {
-  "department": "Хирургия",
-  "docstatus": 0,
-  "doctype": "Medical Department",
-  "modified": "2026-11-24 13:06:29.207496",
-  "name": "Хирургия",
-  "patient_care_type": null,
-  "portal_image": null,
-  "show_in_portal": 0
- },
- {
   "department": "Неврология",
   "docstatus": 0,
   "doctype": "Medical Department",
@@ -370,16 +360,6 @@
   "show_in_portal": 0
  },
  {
-  "department": "Отделение диагностики",
-  "docstatus": 0,
-  "doctype": "Medical Department",
-  "modified": "2026-11-24 13:14:05.927730",
-  "name": "Отделение диагностики",
-  "patient_care_type": null,
-  "portal_image": null,
-  "show_in_portal": 0
- },
- {
   "department": "Гинекология",
   "docstatus": 0,
   "doctype": "Medical Department",
@@ -410,16 +390,6 @@
   "show_in_portal": 0
  },
  {
-  "department": "Нейрохирургия",
-  "docstatus": 0,
-  "doctype": "Medical Department",
-  "modified": "2026-11-26 22:20:44.108253",
-  "name": "Нейрохирургия",
-  "patient_care_type": null,
-  "portal_image": null,
-  "show_in_portal": 0
- },
- {
   "department": "Травматология",
   "docstatus": 0,
   "doctype": "Medical Department",
@@ -430,11 +400,41 @@
   "show_in_portal": 0
  },
  {
-  "department": "ОРИТ",
+  "department": "Intensive Care Unit (ICU)",
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:44.737109",
-  "name": "ОРИТ",
+  "name": "Intensive Care Unit (ICU)",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Хирургия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:06:29.207496",
+  "name": "Хирургия",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Отделение диагностики",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:14:05.927730",
+  "name": "Отделение диагностики",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Нейрохирургия",
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:44.108253",
+  "name": "Нейрохирургия",
   "patient_care_type": null,
   "portal_image": null,
   "show_in_portal": 0

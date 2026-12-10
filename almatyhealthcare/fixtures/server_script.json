@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "allow_guest": 0,
+  "api_method": null,
+  "cron_format": null,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Server Script",
+  "doctype_event": "After Submit",
+  "enable_rate_limit": 0,
+  "event_frequency": "All",
+  "modified": "2026-12-05 22:08:06.929195",
+  "module": "Almaty ICU",
+  "name": "ICU Sheet Stock Deduction",
+  "rate_limit_count": 5,
+  "rate_limit_seconds": 86400,
+  "reference_doctype": "ICU Intensive Care Sheet",
+  "script": "# Автоматическое списание медикаментов со склада ОРИТ при проведении ICU Intensive Care Sheet\r\nicu_warehouse = \"ICU Pharmacy & Consumables - A\"\r\n\r\nif doc.service_unit:\r\n    su_wh = frappe.db.get_value(\"Healthcare Service Unit\", doc.service_unit, \"warehouse\")\r\n    if su_wh:\r\n        icu_warehouse = su_wh\r\n\r\nitems_to_issue = []\r\n\r\nfor row in (doc.drug_prescription or []):\r\n    if not row.medication:\r\n        continue\r\n\r\n    # Ищем привязанный складской товар в дочерней таблице Medication Linked Item\r\n    item_code = frappe.db.get_value(\r\n        \"Medication Linked Item\",\r\n        {\"parent\": row.medication, \"parenttype\": \"Medication\"},\r\n        \"item\"\r\n    )\r\n\r\n    # Запасной вариант: если имя Medication совпадает с Item Code\r\n    if not item_code and frappe.db.exists(\"Item\", row.medication):\r\n        item_code = row.medication\r\n\r\n    if not item_code:\r\n        continue\r\n\r\n    is_stock_item = frappe.db.get_value(\"Item\", item_code, \"is_stock_item\")\r\n    if not is_stock_item:\r\n        continue\r\n\r\n    qty = frappe.utils.flt(row.get(\"total_qty\")) or 1.0\r\n    items_to_issue.append({\r\n        \"item_code\": item_code,\r\n        \"qty\": qty,\r\n        \"s_warehouse\": icu_warehouse\r\n    })\r\n\r\nif items_to_issue:\r\n    se = frappe.get_doc({\r\n        \"doctype\": \"Stock Entry\",\r\n        \"stock_entry_type\": \"Material Issue\",\r\n        \"posting_date\": doc.sheet_date or frappe.utils.today(),\r\n        \"company\": frappe.db.get_value(\"Warehouse\", icu_warehouse, \"company\") or \"AlmatyHealthcare\",\r\n        \"remarks\": f\"ICU Sheet {doc.name} | Patient: {doc.patient_name or doc.patient}\",\r\n        \"items\": items_to_issue\r\n    })\r\n    se.insert(ignore_permissions=True)\r\n    se.submit()\r\n    frappe.msgprint(f\"Created Stock Entry {se.name} from {icu_warehouse}\", alert=True)\r\n",
+  "script_type": "DocType Event"
+ }
+]

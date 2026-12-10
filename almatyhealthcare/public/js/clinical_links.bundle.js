@@ -76,4 +76,171 @@
         frm.set_value("total_out_ml", total_out);
         frm.set_value("water_balance_ml", total_in - total_out);
     }
+// === Интерактивная 24-часовая сетка назначений ОРИТ (08:00 - 08:00) ===
+frappe.ui.form.on("ICU Intensive Care Sheet", {
+    refresh(frm) {
+        render_icu_med_grid(frm);
+    },
+    drug_prescription_add(frm) {
+        render_icu_med_grid(frm);
+    },
+    drug_prescription_remove(frm) {
+        render_icu_med_grid(frm);
+    }
+});
+
+frappe.ui.form.on("ICU Medication Order", {
+    medication(frm) { render_icu_med_grid(frm); },
+    dosage(frm) { render_icu_med_grid(frm); },
+    rate(frm) { render_icu_med_grid(frm); }
+});
+
+function render_icu_med_grid(frm) {
+    if (!frm.fields_dict.icu_med_grid_html) return;
+
+    const hours = [
+        "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19",
+        "20", "21", "22", "23", "00", "01", "02", "03", "04", "05", "06", "07", "08*"
+    ];
+
+    // Ищем точное имя Link-поля лекарства в таблице
+    const grid = frm.fields_dict.drug_prescription && frm.fields_dict.drug_prescription.grid;
+    const link_field = grid && grid.docfields.find(f => f.fieldtype === "Link");
+    const med_fieldname = link_field ? link_field.fieldname : "medication";
+
+    const rows = frm.doc.drug_prescription || [];
+    let th_hours = hours.map(h => `<th style="padding: 5px 2px; text-align: center; font-size: 11px; border: 1px solid #cbd5e1; background: #f1f5f9; min-width: 26px;">${h}</th>`).join("");
+
+    let tbody = rows.length ? rows.map((row, idx) => {
+        let match = (row.comment || "").match(/\[HOURS:(.*?)\]/);
+        let active_hours = match ? match[1].split(",") : [];
+
+        let tds = hours.map(h => {
+            let is_active = active_hours.includes(h);
+            let bg = is_active ? "#fde047" : "#ffffff";
+            let mark = is_active ? "●" : "";
+            return `<td class="icu-hour-cell" data-idx="${idx}" data-hour="${h}" 
+                style="cursor: pointer; text-align: center; border: 1px solid #cbd5e1; background: ${bg}; font-weight: bold; color: #1e293b; user-select: none;">
+                ${mark}
+            </td>`;
+        }).join("");
+
+        // Берем название препарата из найденного поля или любого непустого строкового поля
+        let drug_name = row[med_fieldname] || row.medication || row.drug_name || row.drug_code || row.medication_name || "Нажмите, чтобы выбрать препарат";
+        let dosage = [row.dosage, row.rate ? `${row.rate} мл/ч` : ""].filter(Boolean).join(" | ");
+        let del_btn = frm.doc.docstatus === 0
+            ? `<span class="icu-del-row" data-idx="${idx}" title="Удалить" style="cursor: pointer; color: #ef4444; float: right; font-weight: bold; padding-left: 6px;">✕</span>`
+            : "";
+
+        return `
+            <tr>
+                <td class="icu-edit-row" data-idx="${idx}" title="Нажмите, чтобы изменить препарат или дозу"
+                    style="cursor: pointer; padding: 6px 8px; border: 1px solid #cbd5e1; background: #fff; font-size: 12px; min-width: 210px; position: sticky; left: 0; z-index: 1;">
+                    ${del_btn}<b>${drug_name}</b><br><span style="color: #64748b; font-size: 11px;">${dosage || "Указать дозу..."}</span>
+                </td>
+                ${tds}
+            </tr>
+        `;
+    }).join("") : `
+        <tr>
+            <td colspan="26" style="padding: 16px; text-align: center; color: #64748b; font-size: 13px;">
+                Назначений пока нет. Нажмите <b>«+ Добавить препарат»</b>.
+            </td>
+        </tr>
+    `;
+
+    let add_btn = frm.doc.docstatus === 0
+        ? `<div style="margin-bottom: 10px;">
+               <button type="button" class="btn btn-xs btn-primary icu-add-med-btn">+ Добавить препарат</button>
+           </div>`
+        : "";
+
+    let html = `
+        ${add_btn}
+        <div style="overflow-x: auto; margin-bottom: 15px; border: 1px solid #cbd5e1; border-radius: 6px;">
+            <table style="width: 100%; border-collapse: collapse; background: #fff;">
+                <thead>
+                    <tr>
+                        <th style="padding: 6px 8px; text-align: left; font-size: 12px; border: 1px solid #cbd5e1; background: #f1f5f9; position: sticky; left: 0; z-index: 2;">
+                            Назначение / Доза (клик для ред.)
+                        </th>
+                        ${th_hours}
+                    </tr>
+                </thead>
+                <tbody>${tbody}</tbody>
+            </table>
+        </div>
+    `;
+
+    const $wrapper = frm.fields_dict.icu_med_grid_html.$wrapper;
+    $wrapper.html(html);
+
+    if (frm.doc.docstatus === 0) {
+        const open_med_dialog = (existing_row) => {
+            let d = new frappe.ui.Dialog({
+                title: existing_row ? "Редактировать назначение" : "Добавить препарат",
+                fields: [
+                    { label: "Препарат", fieldname: "med", fieldtype: "Link", options: "Medication", reqd: 1, default: existing_row ? (existing_row[med_fieldname] || existing_row.medication) : "" },
+                    { label: "Дозировка и путь введения", fieldname: "dosage", fieldtype: "Data", default: existing_row ? existing_row.dosage : "", placeholder: "Напр.: 1.0 г в/в кап." },
+                    { label: "Скорость инфузии (мл/ч)", fieldname: "rate", fieldtype: "Data", default: existing_row ? existing_row.rate : "", placeholder: "Необязательно" }
+                ],
+                primary_action_label: "Сохранить",
+                primary_action(values) {
+                    let target = existing_row || frm.add_child("drug_prescription");
+                    frappe.model.set_value(target.doctype, target.name, med_fieldname, values.med);
+                    frappe.model.set_value(target.doctype, target.name, "dosage", values.dosage);
+                    frappe.model.set_value(target.doctype, target.name, "rate", values.rate);
+                    frm.refresh_field("drug_prescription");
+                    render_icu_med_grid(frm);
+                    d.hide();
+                }
+            });
+            d.show();
+        };
+
+        // Добавление новой строки
+        $wrapper.find(".icu-add-med-btn").on("click", () => open_med_dialog(null));
+
+        // Редактирование при клике по левой ячейке с препаратом
+        $wrapper.find(".icu-edit-row").on("click", function (e) {
+            if ($(e.target).hasClass("icu-del-row")) return;
+            const idx = $(this).data("idx");
+            open_med_dialog(frm.doc.drug_prescription[idx]);
+        });
+
+        // Удаление строки
+        $wrapper.find(".icu-del-row").on("click", function (e) {
+            e.stopPropagation();
+            const idx = $(this).data("idx");
+            const row = frm.doc.drug_prescription[idx];
+            frappe.model.clear_doc(row.doctype, row.name);
+            frm.refresh_field("drug_prescription");
+            render_icu_med_grid(frm);
+        });
+
+        // Клик по ячейке часа
+        $wrapper.find(".icu-hour-cell").on("click", function () {
+            const idx = $(this).data("idx");
+            const hour = String($(this).data("hour"));
+            const row = frm.doc.drug_prescription[idx];
+
+            let comment = row.comment || "";
+            let match = comment.match(/\[HOURS:(.*?)\]/);
+            let active_hours = match ? match[1].split(",").filter(Boolean) : [];
+
+            if (active_hours.includes(hour)) {
+                active_hours = active_hours.filter(x => x !== hour);
+            } else {
+                active_hours.push(hour);
+            }
+
+            let clean_comment = comment.replace(/\[HOURS:.*?\]/, "").trim();
+            let new_tag = active_hours.length ? `[HOURS:${active_hours.join(",")}]` : "";
+            frappe.model.set_value(row.doctype, row.name, "comment", `${clean_comment} ${new_tag}`.trim());
+
+            render_icu_med_grid(frm);
+        });
+    }
+}
+
 })();

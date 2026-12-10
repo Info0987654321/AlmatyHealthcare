@@ -7,3 +7,4 @@ Almaty Rehabilitation
 Almaty Insurance
 Almaty Setup
 Almaty Surgery
+Almaty ICU

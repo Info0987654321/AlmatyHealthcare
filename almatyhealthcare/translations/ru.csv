@@ -1340,7 +1340,7 @@ Nursing,Сестринский уход
 Nursing Care Plan,План сестринского ухода
 Nursing Checklist Template,Шаблон сестринского чек-листа
 Nursing Checklist Template Task,Задача из шаблона сестринского чек-листа
-Nursing Dialog,Сестринское диалоговое окно
+Nursing Dialog,Сестринское окно
 Nursing Progress,Динамика сестринского ухода
 Nursing Snapshot,Сводка сестринского ухода
 Nursing Task,Сестринское задание
@@ -1931,9 +1931,9 @@ Scan,Сканировать
 Scan a wristband or type a patient to search,Отсканируйте браслет или введите ФИО пациента для поиска
 Scan wristband or search patient,Отсканируйте браслет или найдите пациента
 Schedule,Расписание
-Schedule Admission,Запланировать госпитализацию
+Schedule Admission,Госпитализация
 Schedule Details,Детали расписания
-Schedule Discharge,Запланировать выписку
+Schedule Discharge,Выписка
 Schedule Dose Before (Minutes),Запланировать прием дозы заранее (в минутах)
 Schedule Name,Название расписания
 Scheduled,Запланировано
@@ -2594,7 +2594,7 @@ Context,Контекст
 General mode,Общий режим
 Thinking...,Думаю...
 Copy answer,Копировать ответ
-ICU / Surgery Protocols,Протоколы ОРИТ / Хирургии
+ICU / Surgery Protocols,Протоколы
 Fill 24h shift hours,Заполнить часы смены (24 ч)
 Hourly table is already filled.,Таблица часов уже заполнена.
 Please add medications to the order table first.,Сначала добавьте препараты в таблицу назначений.
@@ -2607,7 +2607,7 @@ Sign via NCALayer (PC),Через NCALayer (ПК)
 Preparing document and waiting for NCALayer...,Подготовка документа и ожидание NCALayer...
 Document successfully signed with EDS!,Документ успешно подписан ЭЦП!
 EDS Signing (NCALayer),Подписание ЭЦП (NCALayer)
-Sign with EDS,Подписать ЭЦП
+Sign with EDS,ЭЦП
 Refresh 360° Summary,Обновить сводку 360°
 Emergency and Admission,Скорая помощь и прием
 Admission / Examination,Прием / Осмотр
@@ -2704,3 +2704,70 @@ Observation (15 / 30 / 60 min),Наблюдение (15 / 30 / 60 мин)
 "BP, HR, Temp and Diuresis Dynamics","Динамика АД, ЧСС, t° и диуреза"
 Complications,Осложнения
 No complications observed,Осложнений не наблюдалось
+Quantity,Количество
+out of {0},из {0}
+Age:,Возраст:
+"Cannot create Unavailable block: it conflicts with existing Patient Appointment(s):","Невозможно создать блок недоступности: конфликт с существующими записями пациента:"
+Cannot mark Inpatient Record as Discharged since there are unbilled services.,Невозможно выписать пациента: имеются неоплаченные услуги.
+Citizenship (Country),Гражданство (страна)
+Completed Sessions,Завершенные сеансы
+Contact:,Контакт:
+Description,Описание
+Descriptive Result,Описательный результат
+Eligibility For,Право на получение
+Escape,Выход
+"Evaluated against the result's numeric value, e.g. ""value > 239"". Takes priority over From/To when set.","Оценивается по числовому значению результата, например «value > 239». Имеет приоритет над полями От/До."
+Experimental,Экспериментальный
+"Fetched from Practitioner Schedule if ""Create Slots"" is disabled","Заполняется из расписания врача, если отключена опция «Создать слоты»"
+Foreign Passport Number,Номер иностранного паспорта
+Gender:,Пол:
+Healthcare Receptionist,Администратор регистратуры
+IIN (UID),ИИН (Уникальный идентификатор)
+"If unchecked, the item will not be available in Sales Invoices for billing but can be used in group test creation.","Если флажок снят, позиция будет недоступна в счетах на оплату, но может использоваться в групповых тестах."
+Immutable,Неизменяемый
+Inpatient Record {0} does not belong to patient {1},Карта стационара {0} не принадлежит пациенту {1}
+Insurance,Страхование
+Interactant B Type,Тип второго компонента взаимодействия
+Monday,Понедельник
+Monthly Therapy Sessions:,Ежемесячные сеансы терапии:
+No IIN (Unknown / Foreigner),Нет ИИН (Неизвестный / Иностранец)
+No active orders found for selected Patient,Активные назначения для выбранного пациента не найдены
+No active procedure orders found for the selected Patient,Активные назначения на процедуры для выбранного пациента не найдены
+Only a Pending procedure can be started,Начать можно только процедуру в статусе «Ожидает»
+Only a procedure that is In Progress can be completed,Завершить можно только процедуру в статусе «Выполняется»
+Overlaps with another Availability:,Пересекается с другим окном доступности:
+Overlaps with another Unavailability:,Пересекается с другим блоком недоступности:
+"Perform the service only if there is a need. For example ""pain"", ""on flare-up"", etc.","Выполнять услугу только при необходимости. Например, «при боли», «при обострении» и т.д."
+"Position In Queue after ""Check In""","Позиция в очереди после регистрации (Check In)"
+Quantity not available for the following items in warehouse {0}.,Недостаточное количество на складе {0} для следующих позиций.
+Sales Date,Дата продажи
+Save the Patient change before selecting a report template.,Сохраните изменения в карте пациента перед выбором шаблона отчета.
+Service Request Reason,Причина направления на услугу
+Stock Entry {0} created and,Складская проводка {0} создана и
+Total Sales,Всего продаж
+Total Therapy Sessions:,Всего сеансов терапии:
+"Video conferencing enabled for {},",Видеоконференцсвязь включена для {},
+"Will be serially suffixed to maintain uniqueness. Example: 'Ward' will be named as 'Ward-####'","Будет добавлен порядковый номер для уникальности. Например, «Палата» получит вид «Палата-####»"
+Almaty Surgery,Хирургия (Almaty Surgery)
+Anesthesia Monitoring Item,Параметр анестезиологического мониторинга
+CITO,CITO (Срочно)
+Comment / Hours,Комментарий / Часы
+Conclusion,Заключение
+Consult Time,Время консультации
+Dosage / Route,Дозировка / Путь введения
+Examinations,Обследования
+Help Tour,Обучающий тур
+ICU Hourly Monitoring Item,Показатель почасового мониторинга ОРИТ
+ICU Medication Order,Лист назначений ОРИТ
+ICU Specialist Consultation,Консультация специалиста в ОРИТ
+Infusion Rate,Скорость инфузии
+Laboratory tests,Лабораторные анализы
+Medication/Treatment Chart (24h),Лист назначений и процедур (24 ч)
+Ordering tests,Назначение анализов
+Prescribing medications,Назначение медикаментов
+Received from analyzer: {0},Получено с анализатора: {0}
+Specialists,Специалисты
+Specialty,Специальность
+Specimen {0} not found,Образец (проба) {0} не найден
+Urgency,Срочность
+specimen_id and non-empty results list are required,Требуется указать specimen_id и непустой список результатов

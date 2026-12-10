@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-05 11:19:25.659282",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_8kiq",
+  "time",
+  "heart_rate",
+  "bp_systolic",
+  "bp_diastolic",
+  "map",
+  "spo2",
+  "respiratory_rate",
+  "temperature",
+  "ventilation_mode",
+  "fio2",
+  "peep",
+  "gcs_score",
+  "rass_score"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_8kiq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Time"
+  },
+  {
+   "fieldname": "heart_rate",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Heart Rate"
+  },
+  {
+   "fieldname": "bp_systolic",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "BP Systolic"
+  },
+  {
+   "fieldname": "bp_diastolic",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "BP Diastolic"
+  },
+  {
+   "fieldname": "map",
+   "fieldtype": "Float",
+   "label": "MAP",
+   "read_only": 1
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "SpO2"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature"
+  },
+  {
+   "fieldname": "ventilation_mode",
+   "fieldtype": "Select",
+   "label": "Ventilation Mode",
+   "options": "Spontaneous\nCPAP\nSIMV\nPCV\nVCV\nBiPAP"
+  },
+  {
+   "fieldname": "fio2",
+   "fieldtype": "Float",
+   "label": "FiO2"
+  },
+  {
+   "fieldname": "peep",
+   "fieldtype": "Data",
+   "label": "PEEP"
+  },
+  {
+   "fieldname": "gcs_score",
+   "fieldtype": "Int",
+   "label": "GCS Score"
+  },
+  {
+   "fieldname": "rass_score",
+   "fieldtype": "Select",
+   "label": "RASS Score",
+   "options": "+4\n+3\n+2\n+1\n0\n-1\n-2\n-3\n-4\n-5"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-05 11:33:28.219029",
+ "modified_by": "Administrator",
+ "module": "Almaty ICU",
+ "name": "ICU Vital Log",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
