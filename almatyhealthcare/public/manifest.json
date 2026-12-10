@@ -1,0 +1,25 @@
+{
+  "name": "Almaty Healthcare — МИС",
+  "short_name": "МИС Almaty",
+  "description": "Медицинская информационная система и реанимационный модуль",
+  "start_url": "/desk/almaty-healthcare",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "/assets/almatyhealthcare/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/almatyhealthcare/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

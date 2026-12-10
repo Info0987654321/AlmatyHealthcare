@@ -16,6 +16,7 @@ app_include_js = [
     "/assets/almatyhealthcare/js/ncalayer.bundle.js",
     "/assets/almatyhealthcare/js/clinical_links.bundle.js",
     "/assets/almatyhealthcare/js/lang_switcher.js",
+    "/assets/almatyhealthcare/js/pwa_init.js",
 ]
 
 
