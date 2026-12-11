@@ -379,3 +379,5 @@ fixtures = [
 #------------------
 after_migrate = ["almatyhealthcare.seed_rk.run"]
 
+
+web_include_js = ["/assets/almatyhealthcare/js/pwa_init.js"]
