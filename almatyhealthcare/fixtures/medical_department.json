@@ -1,6 +1,7 @@
 [
  {
   "department": "Accident And Emergency Care",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.342899",
@@ -11,6 +12,7 @@
  },
  {
   "department": "Anaesthetics",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.345946",
@@ -21,6 +23,7 @@
  },
  {
   "department": "Biochemistry",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.348079",
@@ -31,6 +34,7 @@
  },
  {
   "department": "Cardiology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.356228",
@@ -41,6 +45,7 @@
  },
  {
   "department": "Diabetology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.358398",
@@ -51,6 +56,7 @@
  },
  {
   "department": "Dermatology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.360123",
@@ -61,6 +67,7 @@
  },
  {
   "department": "Diagnostic Imaging",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.362508",
@@ -71,6 +78,7 @@
  },
  {
   "department": "ENT",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.364580",
@@ -81,6 +89,7 @@
  },
  {
   "department": "Gastroenterology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.367837",
@@ -91,6 +100,7 @@
  },
  {
   "department": "General Surgery",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.370114",
@@ -101,6 +111,7 @@
  },
  {
   "department": "Gynaecology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.372291",
@@ -111,6 +122,7 @@
  },
  {
   "department": "Haematology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.374450",
@@ -121,6 +133,7 @@
  },
  {
   "department": "Maternity",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.376706",
@@ -131,6 +144,7 @@
  },
  {
   "department": "Microbiology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.379621",
@@ -141,6 +155,7 @@
  },
  {
   "department": "Nephrology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.382738",
@@ -151,6 +166,7 @@
  },
  {
   "department": "Neurology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.385699",
@@ -161,6 +177,7 @@
  },
  {
   "department": "Oncology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.388618",
@@ -171,6 +188,7 @@
  },
  {
   "department": "Orthopaedics",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.392704",
@@ -181,6 +199,7 @@
  },
  {
   "department": "Pathology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.395705",
@@ -191,6 +210,7 @@
  },
  {
   "department": "Physiotherapy",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.398343",
@@ -201,6 +221,7 @@
  },
  {
   "department": "Rheumatology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.400427",
@@ -211,6 +232,7 @@
  },
  {
   "department": "Serology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.403274",
@@ -221,6 +243,7 @@
  },
  {
   "department": "Urology",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 10:18:15.406341",
@@ -231,6 +254,7 @@
  },
  {
   "department": "Неврология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:16.266244",
@@ -241,6 +265,7 @@
  },
  {
   "department": "Кардиология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:16.864076",
@@ -251,6 +276,7 @@
  },
  {
   "department": "Урология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:17.420198",
@@ -261,6 +287,7 @@
  },
  {
   "department": "Сосудистая хирургия",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:18.069864",
@@ -271,6 +298,7 @@
  },
  {
   "department": "Терапия",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:18.796114",
@@ -281,6 +309,7 @@
  },
  {
   "department": "Гематология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:20.280566",
@@ -291,6 +320,7 @@
  },
  {
   "department": "Нефрология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:20.867923",
@@ -301,6 +331,7 @@
  },
  {
   "department": "Хозрасчетное отделение",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:21.421484",
@@ -311,6 +342,7 @@
  },
  {
   "department": "Педиатрия",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:22.701205",
@@ -321,6 +353,7 @@
  },
  {
   "department": "Реанимация и интенсивная терапия (ОАРИТ)",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:23.304996",
@@ -331,6 +364,7 @@
  },
  {
   "department": "Оперблок и Анестезиология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:11:23.514791",
@@ -341,6 +375,7 @@
  },
  {
   "department": "Приемный покой",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:14:05.920036",
@@ -351,6 +386,7 @@
  },
  {
   "department": "Поликлиника",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:14:05.924011",
@@ -360,17 +396,8 @@
   "show_in_portal": 0
  },
  {
-  "department": "Гинекология",
-  "docstatus": 0,
-  "doctype": "Medical Department",
-  "modified": "2026-11-24 13:11:22.022052",
-  "name": "Гинекология",
-  "patient_care_type": null,
-  "portal_image": null,
-  "show_in_portal": 0
- },
- {
   "department": "Лаборатория",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:43.681782",
@@ -381,6 +408,7 @@
  },
  {
   "department": "Лучевая диагностика",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:43.893259",
@@ -391,6 +419,7 @@
  },
  {
   "department": "Травматология",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:44.323866",
@@ -401,6 +430,7 @@
  },
  {
   "department": "Intensive Care Unit (ICU)",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:44.737109",
@@ -411,6 +441,7 @@
  },
  {
   "department": "Хирургия",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:06:29.207496",
@@ -421,6 +452,7 @@
  },
  {
   "department": "Отделение диагностики",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-24 13:14:05.927730",
@@ -431,6 +463,7 @@
  },
  {
   "department": "Нейрохирургия",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:44.108253",
@@ -441,10 +474,22 @@
  },
  {
   "department": "Приёмное отделение",
+  "department_warehouse": null,
   "docstatus": 0,
   "doctype": "Medical Department",
   "modified": "2026-11-26 22:20:42.953553",
   "name": "Приёмное отделение",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Гинекология",
+  "department_warehouse": null,
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-24 13:11:22.022052",
+  "name": "Гинекология",
   "patient_care_type": null,
   "portal_image": null,
   "show_in_portal": 0

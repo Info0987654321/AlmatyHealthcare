@@ -103,6 +103,12 @@ doc_events = {
     "Sales Invoice": {
         "on_submit": "almatyhealthcare.utils.medical_bridge.on_sales_invoice_submit",
         "on_cancel": "almatyhealthcare.utils.medical_bridge.on_sales_invoice_cancel"
+    },
+    "Inpatient Medication Entry": {
+        "before_validate": "almatyhealthcare.almaty_inpatient.pharmacy_stock.set_department_warehouse"
+    },
+    "ICU Intensive Care Sheet": {
+        "on_submit": "almatyhealthcare.almaty_inpatient.pharmacy_stock.create_icu_stock_issue"
     }
 }
 
