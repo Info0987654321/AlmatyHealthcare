@@ -8,3 +8,7 @@ Almaty Insurance
 Almaty Setup
 Almaty Surgery
 Almaty ICU
+Almaty Therapy
+Almaty Neurology
+Almaty Gynecology
+Almaty Urology

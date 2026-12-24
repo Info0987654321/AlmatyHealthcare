@@ -43,7 +43,7 @@
             }
         },
         refresh: function (frm) {
-            if (frm.doc.docstatus === 0) {
+            if ((frm.doc.docstatus === 0 || frm.doc.docstatus === 1)) {
                 frm.add_custom_button(__("Fill 24h shift hours"), function () {
                     if ((frm.doc.hourly_monitoring || []).length > 0) {
                         frappe.msgprint("Hourly table is already filled.");
@@ -126,9 +126,9 @@ function render_icu_med_grid(frm) {
         }).join("");
 
         // Берем название препарата из найденного поля или любого непустого строкового поля
-        let drug_name = row[med_fieldname] || row.medication || row.drug_name || row.drug_code || row.medication_name || "Нажмите, чтобы выбрать препарат";
+        let drug_name = (row[med_fieldname] || row.medication || row.drug_name || row.drug_code || row.medication_name || "Нажмите, чтобы выбрать препарат").replace(/^Стандартная\s+/i, "").replace(/\s+1Unit$/i, "");
         let dosage = [row.dosage, row.rate ? `${row.rate} мл/ч` : ""].filter(Boolean).join(" | ");
-        let del_btn = frm.doc.docstatus === 0
+        let del_btn = (frm.doc.docstatus === 0 || frm.doc.docstatus === 1)
             ? `<span class="icu-del-row" data-idx="${idx}" title="Удалить" style="cursor: pointer; color: #ef4444; float: right; font-weight: bold; padding-left: 6px;">✕</span>`
             : "";
 
@@ -149,7 +149,7 @@ function render_icu_med_grid(frm) {
         </tr>
     `;
 
-    let add_btn = frm.doc.docstatus === 0
+    let add_btn = (frm.doc.docstatus === 0 || frm.doc.docstatus === 1)
         ? `<div style="margin-bottom: 10px;">
                <button type="button" class="btn btn-xs btn-primary icu-add-med-btn">+ Добавить препарат</button>
            </div>`
@@ -158,7 +158,7 @@ function render_icu_med_grid(frm) {
     let html = `
         ${add_btn}
         <div style="overflow-x: auto; margin-bottom: 15px; border: 1px solid #cbd5e1; border-radius: 6px;">
-            <table style="width: 100%; border-collapse: collapse; background: #fff;">
+            <table ondragstart="return false;" style="width: 100%; border-collapse: collapse; background: #fff;">
                 <thead>
                     <tr>
                         <th style="padding: 6px 8px; text-align: left; font-size: 12px; border: 1px solid #cbd5e1; background: #f1f5f9; position: sticky; left: 0; z-index: 2;">
@@ -175,7 +175,7 @@ function render_icu_med_grid(frm) {
     const $wrapper = frm.fields_dict.icu_med_grid_html.$wrapper;
     $wrapper.html(html);
 
-    if (frm.doc.docstatus === 0) {
+    if ((frm.doc.docstatus === 0 || frm.doc.docstatus === 1)) {
         const open_med_dialog = (existing_row) => {
             let d = new frappe.ui.Dialog({
                 title: existing_row ? "Редактировать назначение" : "Добавить препарат",
@@ -219,27 +219,45 @@ function render_icu_med_grid(frm) {
         });
 
         // Клик по ячейке часа
-        $wrapper.find(".icu-hour-cell").on("click", function () {
-            const idx = $(this).data("idx");
-            const hour = String($(this).data("hour"));
-            const row = frm.doc.drug_prescription[idx];
-
-            let comment = row.comment || "";
-            let match = comment.match(/\[HOURS:(.*?)\]/);
-            let active_hours = match ? match[1].split(",").filter(Boolean) : [];
-
-            if (active_hours.includes(hour)) {
-                active_hours = active_hours.filter(x => x !== hour);
-            } else {
-                active_hours.push(hour);
-            }
-
-            let clean_comment = comment.replace(/\[HOURS:.*?\]/, "").trim();
-            let new_tag = active_hours.length ? `[HOURS:${active_hours.join(",")}]` : "";
-            frappe.model.set_value(row.doctype, row.name, "comment", `${clean_comment} ${new_tag}`.trim());
-
-            render_icu_med_grid(frm);
+        let is_d = false, d_mode = true, d_idx = null, d_st = null, d_cur = null;
+    const apply_rng = (idx, c1, c2, md) => {
+        const r = frm.doc.drug_prescription[idx]; if (!r) return;
+        let cm = r.comment || "", m = cm.match(/\[HOURS:(.*?)\]/);
+        let ah = m ? m[1].split(",").filter(Boolean) : [];
+        const [a, b] = [Math.min(c1, c2), Math.max(c1, c2)];
+        for (let c = a; c <= b; c++) {
+            const h = hours[c];
+            if (md) { if (!ah.includes(h)) ah.push(h); } else { ah = ah.filter(x => x !== h); }
+        }
+        let cl = cm.replace(/\[HOURS:.*?\]/, "").trim();
+        let tg = ah.length ? `[HOURS:${ah.join(",")}]` : "";
+        frappe.model.set_value(r.doctype, r.name, "comment", `${cl} ${tg}`.trim());
+        render_icu_med_grid(frm);
+    };
+    $wrapper.find(".icu-hour-cell").on("mousedown", function (e) {
+        if (e.button !== 0) return; e.preventDefault(); is_d = true;
+        d_idx = Number($(this).attr("data-idx")); d_st = hours.indexOf($(this).attr("data-hour")); d_cur = d_st;
+        const m = (frm.doc.drug_prescription[d_idx].comment || "").match(/\[HOURS:(.*?)\]/);
+        d_mode = !(m ? m[1].split(",").filter(Boolean) : []).includes(hours[d_st]);
+        $(this).css("outline", "2px solid #2563eb");
+    });
+    $(document).off("mousemove.icudrag mouseup.icudrag").on("mousemove.icudrag", function (e) {
+        if (!is_d) return;
+        const el = document.elementFromPoint(e.clientX, e.clientY), cell = el ? el.closest(".icu-hour-cell") : null;
+        if (cell && Number(cell.getAttribute("data-idx")) === d_idx) d_cur = hours.indexOf(cell.getAttribute("data-hour"));
+        const [a, b] = [Math.min(d_st, d_cur), Math.max(d_st, d_cur)];
+        $wrapper.find(`.icu-hour-cell[data-idx="${d_idx}"]`).each(function () {
+            const c = hours.indexOf($(this).attr("data-hour"));
+            $(this).css("outline", (c >= a && c <= b) ? "2px solid #2563eb" : "none");
         });
+    }).on("mouseup.icudrag", function () {
+        if (!is_d) return; is_d = false; apply_rng(d_idx, d_st, d_cur, d_mode);
+    });
+
+    
+
+        // Клик по ячейке часа
+        
     }
 }
 

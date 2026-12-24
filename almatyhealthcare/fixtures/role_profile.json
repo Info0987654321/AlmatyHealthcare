@@ -2,24 +2,12 @@
  {
   "docstatus": 0,
   "doctype": "Role Profile",
-  "modified": "2026-12-02 17:08:58.347584",
-  "name": "Клиника: Регистратор (Ресепшен)",
-  "role_profile": "Клиника: Регистратор (Ресепшен)",
+  "modified": "2026-12-24 23:17:50.411340",
+  "name": "Clinic: Doctor",
+  "role_profile": "Clinic: Doctor",
   "roles": [
    {
-    "role": "Healthcare Receptionist"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-12-02 21:24:37.898590",
-  "name": "Клиника: Медсестра",
-  "role_profile": "Клиника: Медсестра",
-  "roles": [
-   {
-    "role": "Nursing User"
+    "role": "Physician"
    },
    {
     "role": "Employee"
@@ -29,9 +17,36 @@
  {
   "docstatus": 0,
   "doctype": "Role Profile",
-  "modified": "2026-12-02 21:26:16.972617",
-  "name": "Клиника: Главврач / Администратор",
-  "role_profile": "Клиника: Главврач / Администратор",
+  "modified": "2026-12-07 18:56:20.265703",
+  "name": "Clinic: Receptionist",
+  "role_profile": "Clinic: Receptionist",
+  "roles": [
+   {
+    "role": "Healthcare Receptionist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-07 19:01:47.123806",
+  "name": "Clinic: Lab Technician",
+  "role_profile": "Clinic: Lab Technician",
+  "roles": [
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "LabTest Approver"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-07 19:17:11.562330",
+  "name": "Clinic: Chief Doctor",
+  "role_profile": "Clinic: Chief Doctor",
   "roles": [
    {
     "role": "Healthcare Administrator"
@@ -68,28 +83,160 @@
  {
   "docstatus": 0,
   "doctype": "Role Profile",
-  "modified": "2026-12-01 19:09:56.382338",
-  "name": "Клиника: Лаборант",
-  "role_profile": "Клиника: Лаборант",
+  "modified": "2026-12-24 23:17:50.395376",
+  "name": "Emergency: Doctor",
+  "role_profile": "Emergency: Doctor",
   "roles": [
    {
-    "role": "Laboratory User"
+    "role": "Emergency Doctor"
    },
    {
-    "role": "LabTest Approver"
+    "role": "Physician"
    }
   ]
  },
  {
   "docstatus": 0,
   "doctype": "Role Profile",
-  "modified": "2026-12-02 21:21:37.451929",
-  "name": "Клиника: Врач",
-  "role_profile": "Клиника: Врач",
+  "modified": "2026-12-07 19:29:04.474516",
+  "name": "Emergency: Nurse",
+  "role_profile": "Emergency: Nurse",
+  "roles": [
+   {
+    "role": "Emergency Nurse"
+   },
+   {
+    "role": "Healthcare Receptionist"
+   },
+   {
+    "role": "Nursing User"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-22 23:22:19.044108",
+  "name": "ICU: Doctor",
+  "role_profile": "ICU: Doctor",
+  "roles": [
+   {
+    "role": "ICU Doctor"
+   },
+   {
+    "role": "Physician"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-07 19:30:22.838061",
+  "name": "ICU: Nurse",
+  "role_profile": "ICU: Nurse",
+  "roles": [
+   {
+    "role": "ICU Nurse"
+   },
+   {
+    "role": "Nursing User"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-24 23:17:49.834869",
+  "name": "Surgery: Doctor",
+  "role_profile": "Surgery: Doctor",
   "roles": [
    {
     "role": "Physician"
    },
+   {
+    "role": "Surgeon"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-24 22:38:53.801991",
+  "name": "Clinic: Gynecologist",
+  "role_profile": "Clinic: Gynecologist",
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Employee"
+   },
+   {
+    "role": "Gynecologist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-24 22:38:53.849694",
+  "name": "Clinic: Neurologist",
+  "role_profile": "Clinic: Neurologist",
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Employee"
+   },
+   {
+    "role": "Neurologist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-24 22:38:53.858181",
+  "name": "Clinic: Urologist",
+  "role_profile": "Clinic: Urologist",
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Employee"
+   },
+   {
+    "role": "Urologist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-24 22:38:53.868675",
+  "name": "Clinic: Therapist",
+  "role_profile": "Clinic: Therapist",
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Employee"
+   },
+   {
+    "role": "Therapist"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-07 19:00:00.016967",
+  "name": "Clinic: Nurse",
+  "role_profile": "Clinic: Nurse",
+  "roles": [
    {
     "role": "Nursing User"
    },

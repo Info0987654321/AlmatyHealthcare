@@ -1,0 +1,51 @@
+{
+ "doctype": "DocType",
+ "name": "ICU Diary Template",
+ "module": "Almaty ICU",
+ "autoname": "field:template_name",
+ "engine": "InnoDB",
+ "field_order": [
+  "template_name",
+  "note_type",
+  "template_content"
+ ],
+ "fields": [
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Template Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "note_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Exam Type",
+   "options": "Утренний обход\nДневной осмотр\nДежурный осмотр\nЭкстренный осмотр\nОсмотр заведующего",
+   "default": "Утренний обход"
+  },
+  {
+   "fieldname": "template_content",
+   "fieldtype": "Text Editor",
+   "label": "Template Text",
+   "reqd": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Healthcare Administrator",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "Physician",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  }
+ ]
+}

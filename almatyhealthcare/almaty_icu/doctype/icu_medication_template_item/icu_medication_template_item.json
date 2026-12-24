@@ -1,0 +1,55 @@
+{
+ "doctype": "DocType",
+ "name": "ICU Medication Template Item",
+ "module": "Almaty ICU",
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "permissions": [],
+ "field_order": [
+  "medication",
+  "dosage",
+  "rate",
+  "comment",
+  "total_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "medication",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Medication",
+   "options": "Medication",
+   "reqd": 1,
+   "columns": 3
+  },
+  {
+   "fieldname": "dosage",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Dosage / Route",
+   "columns": 2
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Infusion Rate",
+   "columns": 2
+  },
+  {
+   "fieldname": "comment",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Comment / Hours",
+   "columns": 2
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Qty (Units)",
+   "columns": 1
+  }
+ ]
+}

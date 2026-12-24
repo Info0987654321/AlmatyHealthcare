@@ -14,7 +14,7 @@ app_include_js = [
     "/assets/almatyhealthcare/js/almatyhealthcare.js",
     "/assets/almatyhealthcare/js/ai_assistant.bundle.js",
     "/assets/almatyhealthcare/js/ncalayer.bundle.js",
-    "/assets/almatyhealthcare/js/clinical_links.bundle.js",
+    "clinical_links.bundle.js",
     "/assets/almatyhealthcare/js/lang_switcher.js",
     "/assets/almatyhealthcare/js/pwa_init.js",
 ]
@@ -345,30 +345,42 @@ fixtures = [
     {"dt": "Sidebar", "filters": [["app", "=", "almatyhealthcare"]]},
     {"dt": "Report", "filters": [["module", "like", "Almaty%"]]},
 
-    # 2. Права и роли ТОЛЬКО для медицинского персонала
+    # 2. Права и роли медицинского персонала (актуальный английский стандарт)
     {
         "dt": "Role",
         "filters": [["name", "in", [
-            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User"
+            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User",
+            "Gynecologist", "Neurologist", "Urologist", "Therapist",
+            "Surgeon", "OT Nurse", "ICU Doctor", "ICU Nurse",
+            "Emergency Doctor", "Emergency Nurse", "Ward Physician", "Ward Nurse"
         ]]]
     },
     {
         "dt": "Custom DocPerm",
         "filters": [["role", "in", [
-            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User"
+            "Healthcare Receptionist", "Physician", "Nursing User", "Laboratory User",
+            "Surgeon", "OT Nurse", "ICU Doctor", "ICU Nurse",
+            "Emergency Doctor", "Emergency Nurse", "Ward Physician", "Ward Nurse"
         ]]]
     },
-    {"dt": "Role Profile", "filters": [["name", "like", "Клиника:%"]]},
+    {
+        "dt": "Role Profile",
+        "filters": [["name", "in", [
+            "Clinic: Chief Doctor", "Clinic: Doctor", "Clinic: Nurse",
+            "Clinic: Lab Technician", "Clinic: Receptionist",
+            "Clinic: Gynecologist", "Clinic: Neurologist", "Clinic: Urologist", "Clinic: Therapist",
+            "Emergency: Doctor", "Emergency: Nurse",
+            "ICU: Doctor", "ICU: Nurse", "Surgery: Doctor"
+        ]]]
+    },
     {
         "dt": "Module Profile",
         "filters": [["name", "in", [
-            "Главный врач",
-            "Модули: Лаборант",
-            "Модули: Медсестра",
-            "Модули: Регистратура",
-            "Модули: Только медицина (Врач)"
+            "Clinic: Chief Doctor", "Clinic: Medical Staff", "Clinic: Lab Staff",
+            "Emergency Staff", "Emergency Doctor Staff", "ICU Staff", "Surgery Staff"
         ]]]
     },
+
 
     # 3. Медицинские справочники (без общих услуг бухгалтерии)
     "Medical Department",
@@ -376,6 +388,7 @@ fixtures = [
     "Sample Type",
     "Appointment Type",
     {"dt": "Item Group", "filters": [["name", "in", ["Services", "Laboratory", "Diagnostics"]]]},
+
     {
         "dt": "Item",
         "filters": [["item_group", "in", ["Laboratory", "Diagnostics"]]]
@@ -387,3 +400,8 @@ after_migrate = ["almatyhealthcare.seed_rk.run"]
 
 
 web_include_js = ["/assets/almatyhealthcare/js/pwa_init.js"]
+
+# Load the frontend on every path under /almatyhealthcare
+website_route_rules = [
+	{"from_route": "/almatyhealthcare/<path:app_path>", "to_route": "almatyhealthcare"},
+]

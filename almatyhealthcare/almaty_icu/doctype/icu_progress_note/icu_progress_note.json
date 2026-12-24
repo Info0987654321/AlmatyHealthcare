@@ -1,0 +1,51 @@
+{
+ "doctype": "DocType",
+ "name": "ICU Progress Note",
+ "module": "Almaty ICU",
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "permissions": [],
+ "field_order": [
+  "entry_datetime",
+  "note_type",
+  "practitioner",
+  "note_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "entry_datetime",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Date & Time",
+   "default": "Now",
+   "reqd": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "note_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Exam Type",
+   "options": "Утренний обход\nДневной осмотр\nДежурный осмотр\nЭкстренный осмотр\nОсмотр заведующего",
+   "default": "Дневной осмотр",
+   "columns": 2
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Physician",
+   "options": "Healthcare Practitioner",
+   "columns": 2
+  },
+  {
+   "fieldname": "note_text",
+   "fieldtype": "Text Editor",
+   "in_list_view": 1,
+   "label": "Clinical Note & Orders",
+   "reqd": 1,
+   "columns": 4
+  }
+ ]
+}

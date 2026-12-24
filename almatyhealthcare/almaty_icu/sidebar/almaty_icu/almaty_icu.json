@@ -1,11 +1,27 @@
 {
  "app": "almatyhealthcare",
- "creation": "2026-12-05 23:30:50.658823",
+ "creation": "2026-12-20 23:16:52.712905",
  "docstatus": 0,
  "doctype": "Sidebar",
  "header_icon": "calendar-heart",
  "idx": 0,
  "items": [
+  {
+   "added": 0,
+   "child": 0,
+   "collapsible": 1,
+   "hidden": 0,
+   "icon": "monitor",
+   "indent": 0,
+   "is_default_module": 0,
+   "keep_closed": 0,
+   "label": "ICU-monitor",
+   "link_to": "icu-monitor",
+   "link_type": "Page",
+   "open_in_new_tab": 0,
+   "show_arrow": 0,
+   "type": "Link"
+  },
   {
    "added": 0,
    "child": 0,
@@ -50,7 +66,7 @@
    "label": "ICU Beds",
    "link_to": "Healthcare Service Unit",
    "link_type": "DocType",
-   "open_in_new_tab": 1,
+   "open_in_new_tab": 0,
    "show_arrow": 0,
    "type": "Link"
   },
@@ -208,7 +224,7 @@
    "type": "Section Break"
   }
  ],
- "modified": "2026-12-07 21:15:08.270180",
+ "modified": "2026-12-21 00:02:06.533435",
  "modified_by": "Administrator",
  "module": "Almaty ICU",
  "name": "Almaty ICU",

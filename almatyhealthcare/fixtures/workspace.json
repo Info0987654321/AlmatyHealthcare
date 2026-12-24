@@ -1,7 +1,7 @@
 [
  {
   "charts": [],
-  "content": "[{\"id\": \"50ea8503ce\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Emergency Onboarding\", \"col\": 12}}, {\"id\": \"ed_header\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eEmergency Department\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"ed_sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Active Emergencies\", \"col\": 3}}, {\"id\": \"ed_sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Triage Queue\", \"col\": 3}}, {\"id\": \"ed_sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Emergency Beds\", \"col\": 3}}]",
+  "content": "[{\"id\": \"sc_pacs_link\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Almaty Hospital PACS\", \"col\": 4}}, {\"id\": \"ed_header\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eEmergency Department\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"ed_sc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Active Emergencies\", \"col\": 4}}, {\"id\": \"ed_sc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Triage Queue\", \"col\": 4}}, {\"id\": \"ed_sc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Emergency Beds\", \"col\": 4}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -15,7 +15,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:26:25.839338",
+  "modified": "2026-12-25 00:50:12.775144",
   "module": "Almaty Emergency",
   "module_onboarding": null,
   "name": "Almaty Emergency",
@@ -24,9 +24,36 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "Emergency Doctor"
+   },
+   {
+    "role": "Emergency Nurse"
+   },
+   {
+    "role": "Healthcare Receptionist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 20.0,
   "shortcuts": [
+   {
+    "color": "Green",
+    "doc_view": "List",
+    "format": "{} Vacant",
+    "icon": null,
+    "kanban_board": null,
+    "label": "Emergency Beds",
+    "link_to": "Healthcare Service Unit",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[[\"Healthcare Service Unit\",\"occupancy_status\",\"=\",\"Vacant\"],[\"Healthcare Service Unit\",\"service_unit_type\",\"=\",\"Emergency Bay\"]]",
+    "type": "DocType",
+    "url": null
+   },
    {
     "color": "Red",
     "doc_view": "List",
@@ -56,18 +83,18 @@
     "url": null
    },
    {
-    "color": "Green",
-    "doc_view": "List",
-    "format": "{} Vacant",
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
     "icon": null,
     "kanban_board": null,
-    "label": "Emergency Beds",
-    "link_to": "Healthcare Service Unit",
+    "label": "Almaty Hospital PACS",
+    "link_to": null,
     "report_ref_doctype": null,
     "restrict_to_domain": null,
-    "stats_filter": "[[\"Healthcare Service Unit\",\"occupancy_status\",\"=\",\"Vacant\"]]",
-    "type": "DocType",
-    "url": null
+    "stats_filter": null,
+    "type": "URL",
+    "url": "https://pacs.almaty.one"
    }
   ],
   "standard": 0,
@@ -99,7 +126,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:26:07.938872",
+  "modified": "2026-12-24 22:33:30.880504",
   "module": "Almaty Inpatient",
   "module_onboarding": null,
   "name": "Almaty Inpatient",
@@ -123,13 +150,16 @@
   "restrict_to_domain": null,
   "roles": [
    {
+    "role": "Ward Physician"
+   },
+   {
+    "role": "Ward Nurse"
+   },
+   {
+    "role": "Surgeon"
+   },
+   {
     "role": "Healthcare Administrator"
-   },
-   {
-    "role": "Physician"
-   },
-   {
-    "role": "Nursing User"
    }
   ],
   "sequence_id": 15.0,
@@ -211,7 +241,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:25:49.998211",
+  "modified": "2026-12-24 22:33:31.513990",
   "module": "Almaty Setup",
   "module_onboarding": null,
   "name": "Almaty Setup",
@@ -220,7 +250,14 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "Healthcare Administrator"
+   },
+   {
+    "role": "System Manager"
+   }
+  ],
   "sequence_id": 19.0,
   "shortcuts": [
    {
@@ -277,7 +314,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:25:28.305088",
+  "modified": "2026-12-24 22:33:31.619400",
   "module": "Almaty Insurance",
   "module_onboarding": null,
   "name": "Almaty Insurance",
@@ -303,7 +340,17 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "Healthcare Receptionist"
+   },
+   {
+    "role": "Accounts User"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 18.0,
   "shortcuts": [
    {
@@ -374,7 +421,7 @@
     "label": "Observations"
    }
   ],
-  "content": "[{\"id\": \"1490502802\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Diagnostics Onboarding\", \"col\": 12}}, {\"id\": \"HSlLOJpmAY\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Observations\", \"col\": 12}}, {\"id\": \"svg8yn8WQc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Diagnostic Reports\", \"col\": 3}}, {\"id\": \"3qxtkG85zc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Draft Observations\", \"col\": 3}}, {\"id\": \"IP9QdvUaX3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Service Requests\", \"col\": 3}}, {\"id\": \"DDv2Arm_nd\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Sample Collection\", \"col\": 3}}, {\"id\": \"RUdamDpLck\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"Y4JXpBH8b0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Diagnostic Report\", \"col\": 3}}, {\"id\": \"LfY6HIGIwx\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Observation\", \"col\": 3}}, {\"id\": \"NSI3pNuG0c\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sample Collection\", \"col\": 3}}, {\"id\": \"tlxVe5EZak\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 3}}]",
+  "content": "[{\"id\": \"1490502802\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Diagnostics Onboarding\", \"col\": 12}}, {\"id\": \"sc_pacs_link\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Almaty Hospital PACS\", \"col\": 4}}, {\"id\": \"HSlLOJpmAY\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Observations\", \"col\": 12}}, {\"id\": \"svg8yn8WQc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Diagnostic Reports\", \"col\": 3}}, {\"id\": \"3qxtkG85zc\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Draft Observations\", \"col\": 3}}, {\"id\": \"IP9QdvUaX3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Active Service Requests\", \"col\": 3}}, {\"id\": \"DDv2Arm_nd\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending Sample Collection\", \"col\": 3}}, {\"id\": \"RUdamDpLck\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"Y4JXpBH8b0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Diagnostic Report\", \"col\": 3}}, {\"id\": \"LfY6HIGIwx\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Observation\", \"col\": 3}}, {\"id\": \"NSI3pNuG0c\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sample Collection\", \"col\": 3}}, {\"id\": \"tlxVe5EZak\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 3}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -388,7 +435,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:24:57.883179",
+  "modified": "2026-12-25 00:25:17.953124",
   "module": "Almaty Diagnostics",
   "module_onboarding": null,
   "name": "Almaty Diagnostics",
@@ -414,7 +461,17 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": "Healthcare",
-  "roles": [],
+  "roles": [
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "LabTest Approver"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 17.0,
   "shortcuts": [
    {
@@ -472,6 +529,20 @@
     "stats_filter": null,
     "type": "Page",
     "url": null
+   },
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Almaty Hospital PACS",
+    "link_to": null,
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "https://pacs.almaty.one"
    }
   ],
   "standard": 0,
@@ -499,7 +570,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:24:36.947198",
+  "modified": "2026-12-25 00:51:18.672189",
   "module": "Almaty Rehabilitation",
   "module_onboarding": null,
   "name": "Almaty Rehabilitation",
@@ -525,7 +596,17 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 16.0,
   "shortcuts": [
    {
@@ -582,7 +663,7 @@
     "label": "Patient Appointments"
    }
   ],
-  "content": "[{\"id\": \"3edf8e2a12\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Outpatient Onboarding\", \"col\": 12}}, {\"id\": \"pxdw7O75CN\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Patient Appointments\", \"col\": 12}}, {\"id\": \"u3Sclf-QiQ\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"gFM5r4K3y2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 4}}, {\"id\": \"RMlQTL0meV\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 4}}, {\"id\": \"G41EJQwZox\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments To Bill\", \"col\": 4}}, {\"id\": \"bEnAyCZSMA\", \"type\": \"paragraph\", \"data\": {\"text\": \"Your Shortcuts\", \"col\": 12}}, {\"id\": \"4-OtW2OYnu\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"gzToa2CVJ7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vital Signs\", \"col\": 4}}, {\"id\": \"mz6BTyIeXY\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Encounter\", \"col\": 4}}, {\"id\": \"8FLib33wDK\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Invoice\", \"col\": 4}}, {\"id\": \"HnORuYex3I\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"6qdaeMOZpI\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}]",
+  "content": "[{\"id\": \"pxdw7O75CN\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Patient Appointments\", \"col\": 12}}, {\"id\": \"u3Sclf-QiQ\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"gFM5r4K3y2\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 4}}, {\"id\": \"RMlQTL0meV\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 4}}, {\"id\": \"G41EJQwZox\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments To Bill\", \"col\": 4}}, {\"id\": \"bEnAyCZSMA\", \"type\": \"paragraph\", \"data\": {\"text\": \"Your Shortcuts\", \"col\": 12}}, {\"id\": \"4-OtW2OYnu\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"gzToa2CVJ7\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Vital Signs\", \"col\": 4}}, {\"id\": \"mz6BTyIeXY\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Encounter\", \"col\": 4}}, {\"id\": \"HnORuYex3I\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"6qdaeMOZpI\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -596,7 +677,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:24:00.541680",
+  "modified": "2026-12-25 00:43:24.336156",
   "module": "Almaty Outpatient",
   "module_onboarding": null,
   "name": "Almaty Outpatient",
@@ -618,7 +699,20 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Healthcare Receptionist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 14.0,
   "shortcuts": [
    {
@@ -669,20 +763,6 @@
     "format": null,
     "icon": null,
     "kanban_board": null,
-    "label": "Sales Invoice",
-    "link_to": "Sales Invoice",
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": "[]",
-    "type": "DocType",
-    "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
     "label": "Vital Signs",
     "link_to": "Vital Signs",
     "report_ref_doctype": null,
@@ -712,7 +792,7 @@
  },
  {
   "charts": [],
-  "content": "[]",
+  "content": "[{\"id\": \"_KiS0219Gs\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"Operation Protocol\", \"col\": 4}}, {\"id\": \"sc_pacs_link\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Almaty Hospital PACS\", \"col\": 4}}, {\"id\": \"japecQqF0q\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Operation Protocol\", \"col\": 3}}, {\"id\": \"Or1JRYcBSl\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Clinical Procedure\", \"col\": 3}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -722,29 +802,88 @@
   "icon": "scissors",
   "indicator_color": "green",
   "is_hidden": 0,
-  "label": "Almaty Surgery",
+  "label": "Surgery",
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:23:21.800714",
+  "modified": "2026-12-25 00:25:18.490275",
   "module": "Almaty Surgery",
   "module_onboarding": null,
-  "name": "Almaty Surgery",
+  "name": "Surgery",
   "number_cards": [],
   "parent_page": "Almaty Healthcare",
   "public": 1,
-  "quick_lists": [],
+  "quick_lists": [
+   {
+    "document_type": "Operation Protocol",
+    "label": "Operation Protocol",
+    "quick_list_filter": "[]"
+   }
+  ],
   "restrict_to_domain": null,
-  "roles": [],
-  "sequence_id": 0.0,
-  "shortcuts": [],
+  "roles": [
+   {
+    "role": "Surgeon"
+   },
+   {
+    "role": "OT Nurse"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "sequence_id": 35.0,
+  "shortcuts": [
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Operation Protocol",
+    "link_to": "Operation Protocol",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "List",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Clinical Procedure",
+    "link_to": "Clinical Procedure",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "[]",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Almaty Hospital PACS",
+    "link_to": null,
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "https://pacs.almaty.one"
+   }
+  ],
   "standard": 0,
-  "title": "Operating Suite and Anesthesiology",
+  "title": "Surgery",
   "type": "Workspace"
  },
  {
   "charts": [],
-  "content": "[{\"id\": \"-BrLlPqwFi\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Active ICU Sheets\", \"col\": 3}}, {\"id\": \"H264Sd5vZl\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Anesthesia Records\", \"col\": 3}}, {\"id\": \"w6S1cdoEK-\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ICU Patients\", \"col\": 3}}, {\"id\": \"__hcHLrR6s\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Results\", \"col\": 3}}]",
+  "content": "[{\"id\": \"-BrLlPqwFi\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Active ICU Sheets\", \"col\": 3}}, {\"id\": \"sc_pacs_link\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Almaty Hospital PACS\", \"col\": 4}}, {\"id\": \"H264Sd5vZl\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Anesthesia Records\", \"col\": 3}}, {\"id\": \"w6S1cdoEK-\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ICU Patients\", \"col\": 3}}, {\"id\": \"__hcHLrR6s\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Results\", \"col\": 3}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -758,7 +897,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:23:04.402287",
+  "modified": "2026-12-25 00:25:18.552581",
   "module": "Almaty ICU",
   "module_onboarding": null,
   "name": "Almaty ICU",
@@ -767,7 +906,17 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": null,
-  "roles": [],
+  "roles": [
+   {
+    "role": "ICU Doctor"
+   },
+   {
+    "role": "ICU Nurse"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 33.0,
   "shortcuts": [
    {
@@ -825,6 +974,20 @@
     "stats_filter": "[]",
     "type": "DocType",
     "url": null
+   },
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Almaty Hospital PACS",
+    "link_to": null,
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "URL",
+    "url": "https://pacs.almaty.one"
    }
   ],
   "standard": 0,
@@ -838,7 +1001,7 @@
     "label": "Department wise Patient Appointments"
    }
   ],
-  "content": "[{\"id\": \"TB8qx0Si_k\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"ICU\", \"col\": 3}}, {\"id\": \"MYaROll5e5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Surgery\", \"col\": 3}}, {\"id\": \"ZK60FxDMQb\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient\", \"col\": 3}}, {\"id\": \"yYQWQ9hUu2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Emergency\", \"col\": 3}}, {\"id\": \"8kY_dAFW_R\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Outpatient\", \"col\": 3}}, {\"id\": \"3PuEIg8rq4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Diagnostics\", \"col\": 3}}, {\"id\": \"K_7_NMF8in\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Department wise Patient Appointments\", \"col\": 12}}, {\"id\": \"B0ieP_wv7A\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 3}}, {\"id\": \"Mr6_fkNNSj\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients Admitted\", \"col\": 3}}, {\"id\": \"A3Zmu5gbXC\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 3}}, {\"id\": \"voXYkDJQ9i\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments to Bill\", \"col\": 3}}, {\"id\": \"8uG-9LNI7O\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ExWEBG_jka\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"En_j_WzPsv\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"s2NQX3pIbg\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"Zz-9W-sYbO\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Service Unit\", \"col\": 4}}, {\"id\": \"AwZgbqYj8Z\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Practitioner\", \"col\": 4}}, {\"id\": \"9K0olJ6xx0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}, {\"id\": \"QjWQWuBZS2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 4}}]",
+  "content": "[{\"id\": \"K_7_NMF8in\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Department wise Patient Appointments\", \"col\": 12}}, {\"id\": \"B0ieP_wv7A\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients\", \"col\": 3}}, {\"id\": \"Mr6_fkNNSj\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Total Patients Admitted\", \"col\": 3}}, {\"id\": \"A3Zmu5gbXC\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Open Appointments\", \"col\": 3}}, {\"id\": \"voXYkDJQ9i\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Appointments to Bill\", \"col\": 3}}, {\"id\": \"8uG-9LNI7O\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"ExWEBG_jka\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003eYour Shortcuts\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"En_j_WzPsv\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"s2NQX3pIbg\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"Zz-9W-sYbO\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Service Unit\", \"col\": 4}}, {\"id\": \"AwZgbqYj8Z\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Healthcare Practitioner\", \"col\": 4}}, {\"id\": \"9K0olJ6xx0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient History\", \"col\": 4}}, {\"id\": \"QjWQWuBZS2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Dashboard\", \"col\": 4}}]",
   "custom_blocks": [],
   "docstatus": 0,
   "doctype": "Workspace",
@@ -852,7 +1015,7 @@
   "link_to": null,
   "link_type": "DocType",
   "links": [],
-  "modified": "2026-12-05 22:37:12.903861",
+  "modified": "2026-12-24 23:11:13.694275",
   "module": "Almaty Healthcare",
   "module_onboarding": null,
   "name": "Almaty Healthcare",
@@ -878,23 +1041,25 @@
   "public": 1,
   "quick_lists": [],
   "restrict_to_domain": "Healthcare",
-  "roles": [],
+  "roles": [
+   {
+    "role": "Physician"
+   },
+   {
+    "role": "Nursing User"
+   },
+   {
+    "role": "Healthcare Receptionist"
+   },
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
   "sequence_id": 13.0,
   "shortcuts": [
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "ICU",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-icu"
-   },
    {
     "color": "Orange",
     "doc_view": "",
@@ -908,20 +1073,6 @@
     "stats_filter": "{\n    \"status\": \"Open\",\n    \"company\": [\"like\", '%' + frappe.defaults.get_global_default(\"company\") + '%']\n}",
     "type": "DocType",
     "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Surgery",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-surgery"
    },
    {
     "color": "Orange",
@@ -938,20 +1089,6 @@
     "url": null
    },
    {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Inpatient",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-inpatient"
-   },
-   {
     "color": "Green",
     "doc_view": "",
     "format": "{} Vacant",
@@ -964,20 +1101,6 @@
     "stats_filter": "{\n    \"occupancy_status\": \"Vacant\",\n    \"is_group\": 0,\n    \"company\": [\"like\", \"%\" + frappe.defaults.get_global_default(\"company\") + \"%\"]\n}",
     "type": "DocType",
     "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Emergency",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-emergency"
    },
    {
     "color": null,
@@ -994,20 +1117,6 @@
     "url": null
    },
    {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Outpatient",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-outpatient"
-   },
-   {
     "color": null,
     "doc_view": "",
     "format": null,
@@ -1020,20 +1129,6 @@
     "stats_filter": null,
     "type": "Page",
     "url": null
-   },
-   {
-    "color": "Grey",
-    "doc_view": "List",
-    "format": null,
-    "icon": null,
-    "kanban_board": null,
-    "label": "Diagnostics",
-    "link_to": null,
-    "report_ref_doctype": null,
-    "restrict_to_domain": null,
-    "stats_filter": null,
-    "type": "URL",
-    "url": "/desk/almaty-diagnostics"
    },
    {
     "color": null,
@@ -1052,6 +1147,1166 @@
   ],
   "standard": 0,
   "title": "Almaty Healthcare",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\": \"hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eTherapy Department\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Encounter\", \"col\": 4}}, {\"id\": \"sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Test\", \"col\": 4}}, {\"id\": \"sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Clinical Procedure\", \"col\": 4}}, {\"id\": \"sc_6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient Record\", \"col\": 4}}, {\"id\": \"spc_1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"crd_1\", \"type\": \"card\", \"data\": {\"card_name\": \"Outpatient Care\", \"col\": 6}}, {\"id\": \"crd_2\", \"type\": \"card\", \"data\": {\"card_name\": \"Diagnostics & Procedures\", \"col\": 6}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "stethoscope",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Therapy",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Outpatient Care",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Appointment",
+    "link_count": 0,
+    "link_to": "Patient Appointment",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Encounter",
+    "link_count": 0,
+    "link_to": "Patient Encounter",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient",
+    "link_count": 0,
+    "link_to": "Patient",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Medical Record",
+    "link_count": 0,
+    "link_to": "Patient Medical Record",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Allergy",
+    "link_count": 0,
+    "link_to": "Patient Allergy",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Diagnostics & Procedures",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Lab Test",
+    "link_count": 0,
+    "link_to": "Lab Test",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Clinical Procedure",
+    "link_count": 0,
+    "link_to": "Clinical Procedure",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Vital Signs",
+    "link_count": 0,
+    "link_to": "Vital Signs",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Discharge Summary",
+    "link_count": 0,
+    "link_to": "Discharge Summary",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-12-24 23:01:16.633345",
+  "module": "Almaty Therapy",
+  "module_onboarding": null,
+  "name": "Therapy",
+  "number_cards": [],
+  "parent_page": "Almaty Healthcare",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "role": "Therapist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "sequence_id": 57.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"status\": \"Open\"}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Encounter",
+    "link_to": "Patient Encounter",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"docstatus\": 0}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Lab Test",
+    "link_to": "Lab Test",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Purple",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Clinical Procedure",
+    "link_to": "Clinical Procedure",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Inpatient Record",
+    "link_to": "Inpatient Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Therapy",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\": \"hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eNeurology Department\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Encounter\", \"col\": 4}}, {\"id\": \"sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Test\", \"col\": 4}}, {\"id\": \"sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Clinical Procedure\", \"col\": 4}}, {\"id\": \"sc_6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient Record\", \"col\": 4}}, {\"id\": \"spc_1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"crd_1\", \"type\": \"card\", \"data\": {\"card_name\": \"Outpatient Care\", \"col\": 6}}, {\"id\": \"crd_2\", \"type\": \"card\", \"data\": {\"card_name\": \"Diagnostics & Procedures\", \"col\": 6}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "brain",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Neurology",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Outpatient Care",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Appointment",
+    "link_count": 0,
+    "link_to": "Patient Appointment",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Encounter",
+    "link_count": 0,
+    "link_to": "Patient Encounter",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient",
+    "link_count": 0,
+    "link_to": "Patient",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Medical Record",
+    "link_count": 0,
+    "link_to": "Patient Medical Record",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Allergy",
+    "link_count": 0,
+    "link_to": "Patient Allergy",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Diagnostics & Procedures",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Lab Test",
+    "link_count": 0,
+    "link_to": "Lab Test",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Clinical Procedure",
+    "link_count": 0,
+    "link_to": "Clinical Procedure",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Vital Signs",
+    "link_count": 0,
+    "link_to": "Vital Signs",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Discharge Summary",
+    "link_count": 0,
+    "link_to": "Discharge Summary",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-12-24 23:01:16.513919",
+  "module": "Almaty Neurology",
+  "module_onboarding": null,
+  "name": "Neurology",
+  "number_cards": [],
+  "parent_page": "Almaty Healthcare",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "role": "Neurologist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "sequence_id": 58.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"status\": \"Open\"}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Encounter",
+    "link_to": "Patient Encounter",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"docstatus\": 0}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Lab Test",
+    "link_to": "Lab Test",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Purple",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Clinical Procedure",
+    "link_to": "Clinical Procedure",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Inpatient Record",
+    "link_to": "Inpatient Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Neurology",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\": \"hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eGynecology Department\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Encounter\", \"col\": 4}}, {\"id\": \"sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Test\", \"col\": 4}}, {\"id\": \"sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Clinical Procedure\", \"col\": 4}}, {\"id\": \"sc_6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient Record\", \"col\": 4}}, {\"id\": \"spc_1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"crd_1\", \"type\": \"card\", \"data\": {\"card_name\": \"Outpatient Care\", \"col\": 6}}, {\"id\": \"crd_2\", \"type\": \"card\", \"data\": {\"card_name\": \"Diagnostics & Procedures\", \"col\": 6}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "baby",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Gynecology",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Outpatient Care",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Appointment",
+    "link_count": 0,
+    "link_to": "Patient Appointment",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Encounter",
+    "link_count": 0,
+    "link_to": "Patient Encounter",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient",
+    "link_count": 0,
+    "link_to": "Patient",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Medical Record",
+    "link_count": 0,
+    "link_to": "Patient Medical Record",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Allergy",
+    "link_count": 0,
+    "link_to": "Patient Allergy",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Diagnostics & Procedures",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Lab Test",
+    "link_count": 0,
+    "link_to": "Lab Test",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Clinical Procedure",
+    "link_count": 0,
+    "link_to": "Clinical Procedure",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Vital Signs",
+    "link_count": 0,
+    "link_to": "Vital Signs",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Discharge Summary",
+    "link_count": 0,
+    "link_to": "Discharge Summary",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-12-24 23:01:16.229061",
+  "module": "Almaty Gynecology",
+  "module_onboarding": null,
+  "name": "Gynecology",
+  "number_cards": [],
+  "parent_page": "Almaty Healthcare",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "role": "Gynecologist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "sequence_id": 59.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"status\": \"Open\"}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Encounter",
+    "link_to": "Patient Encounter",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"docstatus\": 0}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Lab Test",
+    "link_to": "Lab Test",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Purple",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Clinical Procedure",
+    "link_to": "Clinical Procedure",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Inpatient Record",
+    "link_to": "Inpatient Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Gynecology",
+  "type": "Workspace"
+ },
+ {
+  "charts": [],
+  "content": "[{\"id\": \"hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"\\u003cspan class=\\\"h4\\\"\\u003e\\u003cb\\u003eUrology Department\\u003c/b\\u003e\\u003c/span\\u003e\", \"col\": 12}}, {\"id\": \"sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Appointment\", \"col\": 4}}, {\"id\": \"sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient Encounter\", \"col\": 4}}, {\"id\": \"sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Patient\", \"col\": 4}}, {\"id\": \"sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Lab Test\", \"col\": 4}}, {\"id\": \"sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Clinical Procedure\", \"col\": 4}}, {\"id\": \"sc_6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Inpatient Record\", \"col\": 4}}, {\"id\": \"spc_1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"crd_1\", \"type\": \"card\", \"data\": {\"card_name\": \"Outpatient Care\", \"col\": 6}}, {\"id\": \"crd_2\", \"type\": \"card\", \"data\": {\"card_name\": \"Diagnostics & Procedures\", \"col\": 6}}]",
+  "custom_blocks": [],
+  "docstatus": 0,
+  "doctype": "Workspace",
+  "external_link": null,
+  "for_user": "",
+  "hide_custom": 0,
+  "icon": "bean",
+  "indicator_color": "green",
+  "is_hidden": 0,
+  "label": "Urology",
+  "link_to": null,
+  "link_type": "DocType",
+  "links": [
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Outpatient Care",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Appointment",
+    "link_count": 0,
+    "link_to": "Patient Appointment",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Encounter",
+    "link_count": 0,
+    "link_to": "Patient Encounter",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient",
+    "link_count": 0,
+    "link_to": "Patient",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Medical Record",
+    "link_count": 0,
+    "link_to": "Patient Medical Record",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Patient Allergy",
+    "link_count": 0,
+    "link_to": "Patient Allergy",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Diagnostics & Procedures",
+    "link_count": 0,
+    "link_to": null,
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Card Break"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Lab Test",
+    "link_count": 0,
+    "link_to": "Lab Test",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Clinical Procedure",
+    "link_count": 0,
+    "link_to": "Clinical Procedure",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Vital Signs",
+    "link_count": 0,
+    "link_to": "Vital Signs",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   },
+   {
+    "dependencies": null,
+    "description": null,
+    "hidden": 0,
+    "icon": null,
+    "is_query_report": 0,
+    "label": "Discharge Summary",
+    "link_count": 0,
+    "link_to": "Discharge Summary",
+    "link_type": "DocType",
+    "onboard": 0,
+    "only_for": null,
+    "report_ref_doctype": null,
+    "type": "Link"
+   }
+  ],
+  "modified": "2026-12-24 23:01:16.574494",
+  "module": "Almaty Urology",
+  "module_onboarding": null,
+  "name": "Urology",
+  "number_cards": [],
+  "parent_page": "Almaty Healthcare",
+  "public": 1,
+  "quick_lists": [],
+  "restrict_to_domain": null,
+  "roles": [
+   {
+    "role": "Urologist"
+   },
+   {
+    "role": "Healthcare Administrator"
+   }
+  ],
+  "sequence_id": 60.0,
+  "shortcuts": [
+   {
+    "color": "Blue",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Appointment",
+    "link_to": "Patient Appointment",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"status\": \"Open\"}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Green",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient Encounter",
+    "link_to": "Patient Encounter",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": "{\"docstatus\": 0}",
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Grey",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Patient",
+    "link_to": "Patient",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Orange",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Lab Test",
+    "link_to": "Lab Test",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Purple",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Clinical Procedure",
+    "link_to": "Clinical Procedure",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   },
+   {
+    "color": "Cyan",
+    "doc_view": "",
+    "format": null,
+    "icon": null,
+    "kanban_board": null,
+    "label": "Inpatient Record",
+    "link_to": "Inpatient Record",
+    "report_ref_doctype": null,
+    "restrict_to_domain": null,
+    "stats_filter": null,
+    "type": "DocType",
+    "url": null
+   }
+  ],
+  "standard": 0,
+  "title": "Urology",
   "type": "Workspace"
  }
 ]

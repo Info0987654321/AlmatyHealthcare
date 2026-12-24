@@ -2,268 +2,175 @@
  {
   "block_modules": [
    {
-    "module": "Almaty Setup"
+    "module": "Accounts"
+   },
+   {
+    "module": "Almaty Emergency"
    },
    {
     "module": "Almaty Insurance"
    },
    {
-    "module": "Almatyhealthcare"
+    "module": "Almaty Outpatient"
    },
    {
-    "module": "EDI"
+    "module": "Almaty Rehabilitation"
    },
-   {
-    "module": "Subcontracting"
-   },
-   {
-    "module": "Bulk Transaction"
-   },
-   {
-    "module": "Telephony"
-   },
-   {
-    "module": "Communication"
-   },
-   {
-    "module": "Quality Management"
-   },
-   {
-    "module": "ERPNext Integrations"
-   },
-   {
-    "module": "Regional"
-   },
-   {
-    "module": "Maintenance"
-   },
-   {
-    "module": "Portal"
-   },
-   {
-    "module": "Assets"
-   },
-   {
-    "module": "Utilities"
-   },
-   {
-    "module": "Support"
-   },
-   {
-    "module": "Stock"
-   },
-   {
-    "module": "Manufacturing"
-   },
-   {
-    "module": "Setup"
-   },
-   {
-    "module": "Selling"
-   },
-   {
-    "module": "Projects"
-   },
-   {
-    "module": "Buying"
-   },
-   {
-    "module": "CRM"
-   },
-   {
-    "module": "Accounts"
-   },
-   {
-    "module": "Users"
-   },
-   {
-    "module": "Data"
-   },
-   {
-    "module": "Build"
-   },
-   {
-    "module": "System"
-   },
-   {
-    "module": "Flow"
-   },
-   {
-    "module": "Studio"
-   },
-   {
-    "module": "Automation"
-   },
-   {
-    "module": "Printing"
-   },
-   {
-    "module": "Integrations"
-   },
-   {
-    "module": "Desk"
-   },
-   {
-    "module": "Geo"
-   },
-   {
-    "module": "Custom"
-   },
-   {
-    "module": "Email"
-   },
-   {
-    "module": "Workflow"
-   },
-   {
-    "module": "Website"
-   },
-   {
-    "module": "Core"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Module Profile",
-  "modified": "2026-12-02 22:08:37.066609",
-  "module_profile_name": "Модули: Медсестра",
-  "name": "Модули: Медсестра"
- },
- {
-  "block_modules": [
-   {
-    "module": "Website"
-   },
-   {
-    "module": "Data"
-   },
-   {
-    "module": "Automation"
-   },
-   {
-    "module": "Integrations"
-   },
-   {
-    "module": "Setup"
-   },
-   {
-    "module": "Maintenance"
-   },
-   {
-    "module": "Custom"
-   },
-   {
-    "module": "Portal"
-   },
-   {
-    "module": "Selling"
-   },
-   {
-    "module": "Projects"
-   },
-   {
-    "module": "Manufacturing"
-   },
-   {
-    "module": "Workflow"
-   },
-   {
-    "module": "Build"
-   },
-   {
-    "module": "System"
-   },
-   {
-    "module": "Subcontracting"
-   },
-   {
-    "module": "Bulk Transaction"
-   },
-   {
-    "module": "Core"
-   },
-   {
-    "module": "CRM"
-   },
-   {
-    "module": "EDI"
-   },
-   {
-    "module": "ERPNext Integrations"
-   },
-   {
-    "module": "Flow"
-   },
-   {
-    "module": "Geo"
-   },
-   {
-    "module": "Regional"
-   },
-   {
-    "module": "Studio"
-   },
-   {
-    "module": "Utilities"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Module Profile",
-  "modified": "2026-12-01 19:35:41.334591",
-  "module_profile_name": "Главный врач",
-  "name": "Главный врач"
- },
- {
-  "block_modules": [
    {
     "module": "Almaty Setup"
    },
    {
-    "module": "EDI"
+    "module": "Almaty Surgery"
    },
    {
-    "module": "Subcontracting"
-   },
-   {
-    "module": "Bulk Transaction"
-   },
-   {
-    "module": "Telephony"
-   },
-   {
-    "module": "Communication"
-   },
-   {
-    "module": "Quality Management"
-   },
-   {
-    "module": "ERPNext Integrations"
-   },
-   {
-    "module": "Regional"
-   },
-   {
-    "module": "Maintenance"
-   },
-   {
-    "module": "Portal"
+    "module": "Almatyhealthcare"
    },
    {
     "module": "Assets"
    },
    {
-    "module": "Utilities"
+    "module": "Automation"
    },
    {
-    "module": "Support"
+    "module": "Build"
    },
    {
-    "module": "Stock"
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
    },
    {
     "module": "Manufacturing"
    },
    {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Private"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
     "module": "Setup"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Workflow"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-05 17:54:40.062606",
+  "module_profile_name": "ICU Staff",
+  "name": "ICU Staff"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Portal"
    },
    {
     "module": "Selling"
@@ -272,19 +179,10 @@
     "module": "Projects"
    },
    {
-    "module": "Buying"
+    "module": "Manufacturing"
    },
    {
-    "module": "CRM"
-   },
-   {
-    "module": "Accounts"
-   },
-   {
-    "module": "Users"
-   },
-   {
-    "module": "Data"
+    "module": "Workflow"
    },
    {
     "module": "Build"
@@ -293,50 +191,191 @@
     "module": "System"
    },
    {
-    "module": "Flow"
+    "module": "Subcontracting"
    },
    {
-    "module": "Studio"
-   },
-   {
-    "module": "Automation"
-   },
-   {
-    "module": "Printing"
-   },
-   {
-    "module": "Integrations"
-   },
-   {
-    "module": "Desk"
-   },
-   {
-    "module": "Geo"
-   },
-   {
-    "module": "Custom"
-   },
-   {
-    "module": "Email"
-   },
-   {
-    "module": "Workflow"
-   },
-   {
-    "module": "Website"
+    "module": "Bulk Transaction"
    },
    {
     "module": "Core"
    },
    {
-    "module": "Almatyhealthcare"
+    "module": "CRM"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Utilities"
    }
   ],
   "docstatus": 0,
   "doctype": "Module Profile",
-  "modified": "2026-12-02 22:04:25.634382",
-  "module_profile_name": "Модули: Только медицина (Врач)",
-  "name": "Модули: Только медицина (Врач)"
+  "modified": "2026-12-07 18:38:51.974302",
+  "module_profile_name": "Clinic: Chief Doctor",
+  "name": "Clinic: Chief Doctor"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Almaty ICU"
+   },
+   {
+    "module": "Almaty Inpatient"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almaty Outpatient"
+   },
+   {
+    "module": "Almaty Rehabilitation"
+   },
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Almaty Surgery"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Private"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Workflow"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-08 14:59:37.671721",
+  "module_profile_name": "Emergency Doctor Staff",
+  "name": "Emergency Doctor Staff"
  },
  {
   "block_modules": [
@@ -478,8 +517,428 @@
   ],
   "docstatus": 0,
   "doctype": "Module Profile",
-  "modified": "2026-11-26 13:17:09.014927",
-  "module_profile_name": "Модули: Лаборант",
-  "name": "Модули: Лаборант"
+  "modified": "2026-12-24 22:21:04.659090",
+  "module_profile_name": "Clinic: Lab Staff",
+  "name": "Clinic: Lab Staff"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almaty Outpatient"
+   },
+   {
+    "module": "Almaty Rehabilitation"
+   },
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Almaty Surgery"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Private"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Almaty ICU"
+   },
+   {
+    "module": "Almaty Inpatient"
+   },
+   {
+    "module": "Almaty Diagnostics"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-08 14:42:24.517094",
+  "module_profile_name": "Emergency Staff",
+  "name": "Emergency Staff"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "Almatyhealthcare"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-07 18:38:11.863634",
+  "module_profile_name": "Clinic: Medical Staff",
+  "name": "Clinic: Medical Staff"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Almaty Diagnostics"
+   },
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almaty Rehabilitation"
+   },
+   {
+    "module": "Almaty Emergency"
+   },
+   {
+    "module": "Almaty ICU"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Private"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-08 15:15:58.715104",
+  "module_profile_name": "Surgery Staff",
+  "name": "Surgery Staff"
  }
 ]

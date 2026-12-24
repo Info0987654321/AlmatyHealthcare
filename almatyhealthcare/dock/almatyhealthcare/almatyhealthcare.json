@@ -73,12 +73,52 @@
    "added": 0,
    "hidden": 0,
    "icon": "calendar-heart",
-   "link_to": "Almaty ICU",
+   "link_to": "ICU",
    "link_type": "Sidebar",
    "title": "ICU"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "scissors",
+   "link_to": "Surgery",
+   "link_type": "Sidebar",
+   "title": "Surgery"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "baby",
+   "link_to": "Gynecology",
+   "link_type": "Sidebar",
+   "title": "Gynecology"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "brain",
+   "link_to": "Neurology",
+   "link_type": "Sidebar",
+   "title": "Neurology"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "stethoscope",
+   "link_to": "Therapy",
+   "link_type": "Sidebar",
+   "title": "Therapy"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "bean",
+   "link_to": "Urology",
+   "link_type": "Sidebar",
+   "title": "Urology"
   }
  ],
- "modified": "2026-12-05 23:53:25.564031",
+ "modified": "2026-12-24 22:41:46.878904",
  "modified_by": "Administrator",
  "name": "almatyhealthcare",
  "owner": "Administrator",
