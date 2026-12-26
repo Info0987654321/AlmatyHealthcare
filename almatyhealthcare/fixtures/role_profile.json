@@ -29,21 +29,6 @@
  {
   "docstatus": 0,
   "doctype": "Role Profile",
-  "modified": "2026-12-07 19:01:47.123806",
-  "name": "Clinic: Lab Technician",
-  "role_profile": "Clinic: Lab Technician",
-  "roles": [
-   {
-    "role": "Laboratory User"
-   },
-   {
-    "role": "LabTest Approver"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
   "modified": "2026-12-07 19:17:11.562330",
   "name": "Clinic: Chief Doctor",
   "role_profile": "Clinic: Chief Doctor",
@@ -242,6 +227,21 @@
    },
    {
     "role": "Employee"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-07 19:01:47.123806",
+  "name": "Clinic: Lab Technician",
+  "role_profile": "Clinic: Lab Technician",
+  "roles": [
+   {
+    "role": "Laboratory User"
+   },
+   {
+    "role": "LabTest Approver"
    }
   ]
  }

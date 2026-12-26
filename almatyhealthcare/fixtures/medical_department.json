@@ -121,17 +121,6 @@
   "show_in_portal": 0
  },
  {
-  "department": "Laboratory",
-  "department_warehouse": null,
-  "docstatus": 0,
-  "doctype": "Medical Department",
-  "modified": "2026-11-26 22:20:43.681782",
-  "name": "Laboratory",
-  "patient_care_type": null,
-  "portal_image": null,
-  "show_in_portal": 0
- },
- {
   "department": "Diagnostic Imaging",
   "department_warehouse": null,
   "docstatus": 0,
@@ -292,6 +281,17 @@
   "doctype": "Medical Department",
   "modified": "2026-12-24 23:50:22.396234",
   "name": "Intensive Care Unit (ICU)",
+  "patient_care_type": null,
+  "portal_image": null,
+  "show_in_portal": 0
+ },
+ {
+  "department": "Laboratory",
+  "department_warehouse": null,
+  "docstatus": 0,
+  "doctype": "Medical Department",
+  "modified": "2026-11-26 22:20:43.681782",
+  "name": "Laboratory",
   "patient_care_type": null,
   "portal_image": null,
   "show_in_portal": 0

@@ -380,150 +380,6 @@
  {
   "block_modules": [
    {
-    "module": "Almaty Surgery"
-   },
-   {
-    "module": "Almaty Setup"
-   },
-   {
-    "module": "Almaty Insurance"
-   },
-   {
-    "module": "Almaty Rehabilitation"
-   },
-   {
-    "module": "Almaty Inpatient"
-   },
-   {
-    "module": "Almaty Emergency"
-   },
-   {
-    "module": "Almaty Outpatient"
-   },
-   {
-    "module": "Almatyhealthcare"
-   },
-   {
-    "module": "EDI"
-   },
-   {
-    "module": "Subcontracting"
-   },
-   {
-    "module": "Bulk Transaction"
-   },
-   {
-    "module": "Telephony"
-   },
-   {
-    "module": "Communication"
-   },
-   {
-    "module": "Quality Management"
-   },
-   {
-    "module": "ERPNext Integrations"
-   },
-   {
-    "module": "Regional"
-   },
-   {
-    "module": "Maintenance"
-   },
-   {
-    "module": "Portal"
-   },
-   {
-    "module": "Assets"
-   },
-   {
-    "module": "Utilities"
-   },
-   {
-    "module": "Support"
-   },
-   {
-    "module": "Stock"
-   },
-   {
-    "module": "Manufacturing"
-   },
-   {
-    "module": "Setup"
-   },
-   {
-    "module": "Selling"
-   },
-   {
-    "module": "Projects"
-   },
-   {
-    "module": "Buying"
-   },
-   {
-    "module": "CRM"
-   },
-   {
-    "module": "Accounts"
-   },
-   {
-    "module": "Users"
-   },
-   {
-    "module": "Data"
-   },
-   {
-    "module": "Build"
-   },
-   {
-    "module": "System"
-   },
-   {
-    "module": "Flow"
-   },
-   {
-    "module": "Studio"
-   },
-   {
-    "module": "Automation"
-   },
-   {
-    "module": "Printing"
-   },
-   {
-    "module": "Integrations"
-   },
-   {
-    "module": "Desk"
-   },
-   {
-    "module": "Geo"
-   },
-   {
-    "module": "Custom"
-   },
-   {
-    "module": "Email"
-   },
-   {
-    "module": "Workflow"
-   },
-   {
-    "module": "Website"
-   },
-   {
-    "module": "Core"
-   }
-  ],
-  "docstatus": 0,
-  "doctype": "Module Profile",
-  "modified": "2026-12-24 22:21:04.659090",
-  "module_profile_name": "Clinic: Lab Staff",
-  "name": "Clinic: Lab Staff"
- },
- {
-  "block_modules": [
-   {
     "module": "Accounts"
    },
    {
@@ -940,5 +796,149 @@
   "modified": "2026-12-08 15:15:58.715104",
   "module_profile_name": "Surgery Staff",
   "name": "Surgery Staff"
+ },
+ {
+  "block_modules": [
+   {
+    "module": "Almaty Surgery"
+   },
+   {
+    "module": "Almaty Setup"
+   },
+   {
+    "module": "Almaty Insurance"
+   },
+   {
+    "module": "Almaty Rehabilitation"
+   },
+   {
+    "module": "Almaty Inpatient"
+   },
+   {
+    "module": "Almaty Emergency"
+   },
+   {
+    "module": "Almaty Outpatient"
+   },
+   {
+    "module": "Almatyhealthcare"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Users"
+   },
+   {
+    "module": "Data"
+   },
+   {
+    "module": "Build"
+   },
+   {
+    "module": "System"
+   },
+   {
+    "module": "Flow"
+   },
+   {
+    "module": "Studio"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "Workflow"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Core"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Module Profile",
+  "modified": "2026-12-24 22:21:04.659090",
+  "module_profile_name": "Clinic: Lab Staff",
+  "name": "Clinic: Lab Staff"
  }
 ]

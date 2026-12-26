@@ -3,6 +3,8 @@ from frappe import _
 
 OHIF_VIEWER_URL = "https://pacs.almaty.one/ohif/viewer"
 
+
+
 ALLOWED_PACS_ROLES = {
     "System Manager",
     "Healthcare Administrator",
@@ -28,6 +30,8 @@ def on_study_received():
         frappe.throw(_("study_instance_uid is required"))
 
     viewer_link = f"{OHIF_VIEWER_URL}?StudyInstanceUIDs={study_uid}"
+
+
 
     # Укажите ваш DocType лучевой диагностики (по умолчанию Clinical Procedure)
     target_doctype = "Clinical Procedure"
