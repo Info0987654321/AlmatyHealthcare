@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026, Almaty Healthcare (https://healthcare.almaty.one)
+// For license information, please see license.txt
+
 $(document).ready(function () {
     // 1. Кнопка ИИ-помощника в правом нижнем углу
     if (!$('#almaty-ai-btn').length) {

@@ -1,4 +1,7 @@
-# Copyright (c) 2026, Tleubaev Erkin Junusbekovich and Contributors
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026, Almaty Healthcare (https://healthcare.almaty.one)
+# For license information, please see license.txt
+
 # See license.txt
 
 # import frappe

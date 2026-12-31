@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (c) 2026, Almaty Healthcare (https://healthcare.almaty.one)
+# For license information, please see license.txt
+
 from almatyhealthcare.api.mz_connector import setup_mz_connector_fields
 from almatyhealthcare.api.eds import setup_eds_fields
 import os
