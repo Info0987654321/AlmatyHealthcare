@@ -31,7 +31,14 @@
   "sec_labs",
   "lab_test_prescription",
   "specialist_consultations",
-  "amended_from"
+  "amended_from",
+  "sheet_date",
+  "status",
+  "respiratory_support",
+  "gcs_score",
+  "total_in_ml",
+  "total_out_ml",
+  "water_balance_ml"
  ],
  "fields": [
   {
@@ -180,6 +187,53 @@
    "print_hide": 1,
    "read_only": 1,
    "search_index": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "sheet_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Sheet Date",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nCompleted\nTransferred"
+  },
+  {
+   "default": "None / Spontaneous",
+   "fieldname": "respiratory_support",
+   "fieldtype": "Select",
+   "label": "Respiratory Support",
+   "options": "None / Spontaneous\nOxygen Therapy\nCPAP / NIV\nMechanical Ventilation (IVL)"
+  },
+  {
+   "default": "15",
+   "fieldname": "gcs_score",
+   "fieldtype": "Int",
+   "label": "GCS Score"
+  },
+  {
+   "fieldname": "total_in_ml",
+   "fieldtype": "Float",
+   "label": "Total Intake (ml)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_out_ml",
+   "fieldtype": "Float",
+   "label": "Total Output (ml)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "water_balance_ml",
+   "fieldtype": "Float",
+   "label": "Water Balance (ml)",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
@@ -187,7 +241,7 @@
  "is_submittable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2027-01-02 13:03:30.927978",
+ "modified": "2027-01-02 13:12:28.550310",
  "modified_by": "Administrator",
  "module": "Almaty ICU",
  "name": "ICU Intensive Care Sheet",
