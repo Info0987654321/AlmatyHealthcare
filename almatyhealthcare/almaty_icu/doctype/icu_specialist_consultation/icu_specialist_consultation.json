@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2027-01-02 13:03:30.729618",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "speciality",
+  "practitioner",
+  "practitioner_name",
+  "urgency"
+ ],
+ "fields": [
+  {
+   "fieldname": "speciality",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Speciality",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fetch_from": "practitioner.practitioner_name",
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name"
+  },
+  {
+   "fieldname": "urgency",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Urgency",
+   "options": "\u041f\u043b\u0430\u043d\u043e\u0432\u043e\n\u0421\u0440\u043e\u0447\u043d\u043e / CITO"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2027-01-02 13:03:30.729618",
+ "modified_by": "Administrator",
+ "module": "Almaty ICU",
+ "name": "ICU Specialist Consultation",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
