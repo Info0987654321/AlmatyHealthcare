@@ -15,12 +15,11 @@ frappe.router.on("change", () => {
         "healthcare-setup": "/desk/almaty-setup/almaty-setup"
     };
 
-    if (route[0] === "Workspaces" && route[1]) {
-        const key = route[1].toLowerCase();
-        if (hc_map[key]) {
-            window.history.replaceState(null, "", hc_map[key]);
-            frappe.set_route(hc_map[key]);
-        }
+    const raw_key = (route[0] === "Workspaces" ? route[1] : route[0]) || "";
+    const key = raw_key.toLowerCase();
+    if (hc_map[key]) {
+        window.history.replaceState(null, "", hc_map[key]);
+        frappe.set_route(hc_map[key]);
     }
 });
 
